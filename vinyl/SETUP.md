@@ -124,6 +124,9 @@ curl -fsSL -o ~/vinyl_helper.py https://raw.githubusercontent.com/windAGH/busyba
 
 To stop it, click the window, hold **Control** and press **C**. To start it again later: `python3 ~/vinyl_helper.py`.
 
+Run this way, it does not come back by itself after the Mac restarts or the window is closed. For that, use the line
+in step 2 (the one that ends in `--install`); the file it needs is already there.
+
 ### Never plugging in?
 
 Skip step 5. Open Vinyl's settings (in the BUSY app: your bar, then its apps, then Vinyl) and type the two values
@@ -239,6 +242,7 @@ While nothing is set up, the bar shows four notes that you turn with Start or th
 | The bar keeps showing the four notes | Does `--status` (see "After that") say that Vinyl for Mac is running? Is the bar plugged into the Mac (step 5)? Is Vinyl open on the bar? |
 | **MAC / NOT FOUND** or **OFFLINE** after you pulled the cable | Is the Mac awake (not asleep, lid open)? Are the Mac and the bar on the **same Wi-Fi**? Does `--status` say that Vinyl for Mac is running? (If you run it in a window: is the window still open?) |
 | The same, and all of that is fine | Some networks keep devices apart: guest Wi-Fi, many office, hotel and shared-building networks. Then Wi-Fi cannot work. Keep the bar on the USB cable: that always works. A VPN on the Mac can also be in the way: switch it off to try. |
+| It worked, then stopped after the Mac restarted (or a Terminal window was closed) | Vinyl for Mac was running in a window, not installed. Paste the line from step 2 (the one that ends in `--install`): it then starts by itself whenever you log in. `--status` should begin with "Vinyl for Mac, installed in your Library". |
 | It worked yesterday, not today | Your Mac may have got another address from the router. Plug the cable in once (it pairs again by itself). |
 | A Terminal window says `I cannot open port 8765` | Vinyl for Mac is already running (installed, or in another window). One is enough. |
 | The wrong thing is shown (a video instead of your music) | Pause the other player. Music wins over a video, and of two music players the one that started last. |
