@@ -817,6 +817,42 @@ function setLists(day, today, next) {
 // and read at the next start, so that the games that are being played can be asked for first - see firstLooks.
 let lastKnown = {}, lastRead = false, lastDirty = false, keepDue = 0;
 
+/** What a finished game, or one more than two hours ahead, needs to be shown at the next start without asking
+ *  for it: its plain values (a finished game does not change; one to come is looked at again later anyway). */
+const KEPT_SKIP = { at: 1, play: 1, playAt: 1, playClock: 1, word: 1, wordAt: 1, wordBy: 1, wordPlay: 1, cardPlay: 1,
+  tickFrom: 1, tickAt: 1 };
+
+function keptOf(g) {
+  if (!(g.state === "post" || (g.state === "pre" && g.start - Date.now() > 2 * 3600000))) return null;
+  const k = {};
+  for (const key in g) {
+    const v = g[key];
+    if (!KEPT_SKIP[key] && (typeof v === "number" || typeof v === "string" || typeof v === "boolean")) k[key] = v;
+  }
+  return k;
+}
+
+/** At a start: the games kept that way are on screen at once and asked for again only when they are due - the
+ *  first round asks only for the games being played and the ones about to start (one request each, about a second
+ *  or two on the bar). */
+let keptUsed = false;
+
+function useKept() {
+  keptUsed = true;
+  const now = Date.now();
+  for (let i = 0; i < gameIds.length; i++) {
+    const id = gameIds[i], k = lastKnown[id];
+    if (!k || !k[2] || games.get(id) || k[2].id !== id) continue;
+    if (k[0] === "pre" && k[1] - now < 2 * 3600000) continue;        // (by now about to start: asked for)
+    const g = {};
+    for (const key in k[2]) g[key] = k[2][key];
+    g.at = now;
+    g.play = "";
+    games.set(id, g);
+    fetched.set(id, { at: now, hold: 0 });
+  }
+}
+
 function keepDay() {
   const st = {};
   for (let i = 0; i < gameIds.length; i++) if (lastKnown[gameIds[i]]) st[gameIds[i]] = lastKnown[gameIds[i]];
@@ -1048,7 +1084,7 @@ async function loadGame(id) {
     if (before.state === "in" && g.state === "post" && /FINAL/.test(g.status)) wantSign(g, "final", null);
   }
   if (!lastKnown[id] || lastKnown[id][0] !== g.state) {  // (kept for the next start, when it changes)
-    lastKnown[id] = [g.state, g.start];
+    lastKnown[id] = [g.state, g.start, keptOf(g)];
     lastDirty = true;
   }
   if (lead(g)) g.leader = lead(g);
@@ -1331,7 +1367,8 @@ function staleGame(now) {
       if (followed(g)) late += 1e9;
       // the game on show: before all - but while the first round is still running it waits five seconds longer
       // (seven in all), so that the day's other games are not held up by it
-      if ((id === mainId || id === onScreen) && (late >= 5000 || round)) late += 3e12;
+      // the game on show first - but not while the first round runs: every game not seen yet goes before it
+      if ((id === mainId || id === onScreen) && round) late += 3e12;
     }
     if (late > worst) {
       worst = late;
@@ -1360,6 +1397,7 @@ feeds.push(async (now) => {
   if (now >= listDue || (dayKey && dayKey !== leagueDay(now))) {
     listDue = now + (gameIds.length ? 600000 : 0);                  // if it fails: again after the pause
     await loadList();
+    if (listLoaded && !keptUsed) useKept();
     listDue = Date.now() + 3 * 3600000;
     return true;
   }

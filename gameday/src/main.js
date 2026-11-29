@@ -532,6 +532,33 @@ const games = new Map();            // id -> game
 const fetched = new Map();          // id -> { at: when we last have it from, hold: do not ask again before }
 let listLoaded = false, listDue = 0;
 let lastKnown = {}, lastRead = false, lastDirty = false, keepDue = 0;
+const KEPT_SKIP = { at: 1, play: 1, playAt: 1, playClock: 1, word: 1, wordAt: 1, wordBy: 1, wordPlay: 1, cardPlay: 1,
+tickFrom: 1, tickAt: 1 };
+function keptOf(g) {
+if (!(g.state === "post" || (g.state === "pre" && g.start - Date.now() > 2 * 3600000))) return null;
+const k = {};
+for (const key in g) {
+const v = g[key];
+if (!KEPT_SKIP[key] && (typeof v === "number" || typeof v === "string" || typeof v === "boolean")) k[key] = v;
+}
+return k;
+}
+let keptUsed = false;
+function useKept() {
+keptUsed = true;
+const now = Date.now();
+for (let i = 0; i < gameIds.length; i++) {
+const id = gameIds[i], k = lastKnown[id];
+if (!k || !k[2] || games.get(id) || k[2].id !== id) continue;
+if (k[0] === "pre" && k[1] - now < 2 * 3600000) continue;        // (by now about to start: asked for)
+const g = {};
+for (const key in k[2]) g[key] = k[2][key];
+g.at = now;
+g.play = "";
+games.set(id, g);
+fetched.set(id, { at: now, hold: 0 });
+}
+}
 function keepWeek() {
 const st = {};
 for (let i = 0; i < gameIds.length; i++) if (lastKnown[gameIds[i]]) st[gameIds[i]] = lastKnown[gameIds[i]];
@@ -890,7 +917,7 @@ g.word = before.word; g.wordAt = before.wordAt;
 if (isHalf(g)) g.half_since = g.half_since || (before && before.half_since) || Date.now();
 if (!before && followed(g)) gameIndex = 0;     // the followed team's game has just arrived: it is next
 if (!lastKnown[id] || lastKnown[id][0] !== g.state) {       // (kept for the next start, when it changes)
-lastKnown[id] = [g.state, g.start];
+lastKnown[id] = [g.state, g.start, keptOf(g)];
 lastDirty = true;
 }
 try {
@@ -949,7 +976,7 @@ late = 1e12 + first[i];
 late = now - f.at - goodFor(g);
 if (late < 0) continue;
 if (followed(g)) late += 1e9;
-if ((id === mainId || id === onScreen) && (late >= 5000 || round)) late += 3e12;
+if ((id === mainId || id === onScreen) && round) late += 3e12;
 }
 if (late > worst) {
 worst = late;
@@ -976,6 +1003,7 @@ keepWeek();
 if (now >= listDue) {
 listDue = now + (gameIds.length ? 600000 : 0);                  // if it fails: again after the pause
 await loadList();
+if (listLoaded && !keptUsed) useKept();
 listDue = Date.now() + 6 * 3600000;
 return true;
 }
