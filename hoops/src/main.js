@@ -707,7 +707,7 @@ const unbind = listen("input", (event) => {
 //                                      tip-off nears, shrinking as the break runs out
 //
 // A game is "on" while it is being played and, already, in the hour before its tip-off (0 - 0 and a countdown).
-// The game clock is asked for every five seconds; between two looks the strip counts it down itself, once a second,
+// The game clock is asked for every two seconds; between two looks the strip counts it down itself, once a second,
 // towards the value it was last given - see "the game clock between two looks" below.
 //
 // The app:
@@ -750,7 +750,7 @@ let onScreen = null;                // the game on screen
 // "Today" is the league's day: it only turns over at 10:00 UTC (5 or 6 in the morning in New York), so a game that
 // runs past midnight still belongs to its evening. When today's games are all finished (or there are none), the
 // next day that has games is looked for, up to four days ahead, and its games become the "to come" part.
-// The game on show is looked at every five seconds; so that it really gets them, the other games that are being
+// The game on show is looked at every two seconds; so that it really gets them, the other games that are being
 // played are looked at once a minute while a game is on show (every 30 seconds while the carousel runs) - the bar
 // asks one thing at a time, and on a night with ten games the others would fill the line.
 // For the game the app stays on there is one more, very small request (0.6 KB) every 20 seconds: timeouts left and
@@ -980,14 +980,18 @@ async function loadGame(id) {
     last: (lp.type && lp.type.text) || "", play: String(lp.id || ""), at: Date.now(),
     run: null, runPts: 0, runSigned: 0, leader: null, scoredBy: null, scoredAt: 0,
     to_a: undefined, to_h: undefined, foul_a: undefined, foul_h: undefined, bonus_a: false, bonus_h: false,
-    timeout_by: null, ball: null, playAt: 0, playClock: "",
+    timeout_by: null, ball: null, playAt: 0, playClock: "", back: 0,
+    ida: String(t.away.team.id), idh: String(t.home.team.id),
   };
   const by = String((lp.team && lp.team.id) || "");
   const lastBy = by && by === String(t.away.team.id) ? "away" : by && by === String(t.home.team.id) ? "home" : null;
   if (/timeout/i.test(g.last) && g.state === "in") g.timeout_by = lastBy || "tv";
   const before = games.get(id);
   const same = before && before.state === "in" && before.period === g.period;
-  const fresh = !(same && before.play === g.play);
+  // a play the feed rewrites keeps its id ("offensive rebound" by one side becoming "defensive rebound" by the
+  // other, seen live 28 Nov 2026): a new type or side counts as a new play
+  g.playKey = g.play + "|" + g.last + "|" + (lastBy || "");
+  const fresh = !(same && before.playKey === g.playKey);
   g.playAt = fresh ? g.at : before.playAt;       // when this play was first seen, and the clock then
   g.playClock = fresh ? g.clock : before.playClock;
   // The timeout stays the feed's last play until the next play comes, long after the game has gone on: once the
@@ -1119,34 +1123,96 @@ function startReady() {
 }
 
 // ---------- who has the ball ----------
-// The feed does not say who has the ball; it gives the last play, and whose it was. From a play that is new at this
-// look, only what is certain is taken:
-//   a basket, or the last free throw made      -> the other team brings the ball in
-//   a rebound (defensive or offensive), a steal -> the team that got it
-//   a turnover                                 -> the other team
-//   a missed shot, a free throw with more to come -> the team that shoots
-//   anything else (a foul, a substitution, a jump ball ...) -> as it was
-// It holds for BALL_MS after that play was first seen (g.playAt); a new period starts with nobody.
-const BALL_MS = 30000;
+// The feed does not say who has the ball; it gives the last play, and whose it was, and the score. Several plays often
+// come in at once (a dunk, a timeout and four substitutions, all at the same second), and only the last one is in the
+// feed: so the score is read first - when exactly one side's has gone up since the last look, the other side brings
+// the ball in - and then the last play, if it is new and tells anything:
+//   a basket, or the last free throw made         -> the other team brings the ball in
+//   a rebound (defensive or offensive), a steal    -> the team that got it
+//   a turnover, a foul, a violation               -> the other team (not a technical or a double foul)
+//   a missed or blocked shot, a free throw with more to come, a missed last one -> the team that shoots (until the rebound)
+//   a team's timeout                              -> that team (in play only the team with the ball may call one; at a
+//                                                    dead ball it is nearly always the team about to inbound)
+//   anything else (a substitution, a jump ball, a TV timeout ...) -> as it was; but when plays came in between
+//                                                    that were never seen, those are read back (lookBack)
+// It holds until the game clock has run BALL_RUN past where it stood when the last new play came (the shot clock's
+// 24 seconds and the feed's clock being a few seconds behind); a dead ball - free throws, substitutions, a timeout -
+// does not use it up. (While the clock cannot be read: BALL_MS of the bar's own time.) A new period starts with nobody.
+// (Checked against whole games' play lists and a live recording of the real bar, 28 Nov 2026: hoops-app/test/livecheck*.)
+const BALL_MS = 30000, BALL_RUN = 300, BACK_MAX = 6;
+
+/** Who has the ball after this play by the rules above: "away" / "home", or null when the play does not tell.
+ *  type: the play's type ("Defensive Rebound"), said: its text, by: whose play it was ("away" / "home"). */
+function ballAfter(type, said, scoreValue, by) {
+  if (!by || /^no turnover/i.test(type)) return null;
+  const other = by === "away" ? "home" : "away";
+  const made = / makes /.test(said) || (scoreValue > 0 && !/ misses /.test(said));
+  if (/free throw/i.test(type)) {
+    const of = /(\d) of (\d)/.exec(type);
+    return !of ? null : of[1] !== of[2] || !made ? by : other;
+  }
+  if (/rebound|steal/i.test(type)) return by;
+  if (/turnover|traveling/i.test(type)) return other;
+  if (/timeout/i.test(type)) return by;
+  if (/goaltending/i.test(type)) return /offensive/i.test(type) ? other : by;      // defensive: the basket counts
+  if (/foul|charge|violation/i.test(type)) return /technical|double|defensive 3/i.test(type) ? null : other;
+  if (made) return other;
+  if (/ misses | blocks /.test(said)) return by;
+  return null;
+}
+
+/** The play's number in the game ("401910046573" -> 573), or -1. */
+function playSeq(g) {
+  const n = Number(String(g.play).slice(String(g.id).length));
+  return g.play && String(g.play).indexOf(String(g.id)) === 0 && n > 0 ? n : -1;
+}
 
 function setBall(g, before, fresh, lp, lastBy) {
   g.ball = before ? before.ball : null;
-  if (g.state !== "in" || !lastBy || !fresh || /^no turnover/i.test(g.last)) return;
-  const other = lastBy === "away" ? "home" : "away", said = String(lp.text || "");
-  const made = / makes /.test(said) || (lp.scoreValue > 0 && !/ misses /.test(said));
-  if (/free throw/i.test(g.last)) {
-    const of = /(\d) of (\d)/.exec(g.last);
-    if (of && of[1] !== of[2]) g.ball = lastBy;
-    else if (of && made) g.ball = other;
-  } else if (/rebound|steal/i.test(g.last)) g.ball = lastBy;
-  else if (/turnover|traveling/i.test(g.last)) g.ball = other;
-  else if (made) g.ball = other;
-  else if (/ misses /.test(said)) g.ball = lastBy;
+  g.back = 0;
+  if (g.state !== "in") return;
+  if (before) {
+    const da = g.as - before.as, dh = g.hs - before.hs;
+    if (da > 0 && dh <= 0) g.ball = "home";
+    else if (dh > 0 && da <= 0) g.ball = "away";
+  }
+  if (!fresh) return;
+  const b = ballAfter(g.last, String(lp.text || ""), lp.scoreValue, lastBy);
+  if (b) g.ball = b;
+  else if (before && playSeq(g) > playSeq(before) + 1 && playSeq(before) > 0) g.back = playSeq(before) + 1;
+}
+
+/** The last play says nothing (a substitution, ...) and plays came in between that were never seen: the ones between
+ *  are read one by one, from the last back, each a request of 2 KB, until one tells who has the ball (at most
+ *  BACK_MAX; a number the feed does not have - plays are taken back now and then - is passed over). Only for the game
+ *  on show. A play older than one already seen, or of another period, ends the search. */
+async function lookBack(g) {
+  const from = g.back, seq = playSeq(g);
+  g.back = 0;
+  for (let n = seq - 1, tries = 0; n >= from && tries < BACK_MAX; n--, tries++) {
+    let p;
+    try {
+      p = await getJsonAny(LIST_HOSTS, CORE + "/" + g.id + "/competitions/" + g.id + "/plays/" + g.id + n);
+    } catch (err) {
+      continue;
+    }
+    if (games.get(g.id) !== g || g.play !== String(g.id) + seq) return;   // a newer look has come meanwhile
+    if (p.period && p.period.number !== g.period) return;
+    const team = /teams\/(\d+)/.exec((p.team && p.team.$ref) || "");
+    const by = team && team[1] === g.ida ? "away" : team && team[1] === g.idh ? "home" : null;
+    const b = ballAfter((p.type && p.type.text) || "", String(p.text || ""), p.scoreValue, by);
+    if (b) {
+      g.ball = b;
+      return;
+    }
+  }
 }
 
 /** Whose colour the bottom line has at this moment: "a" / "h" (that team has the ball), "" (nobody is lastKnown to). */
 function ballKey(g) {
-  if (g.timeout_by || inBreak(g) || !g.ball || Date.now() - g.playAt > BALL_MS) return "";
+  if (g.timeout_by || inBreak(g) || !g.ball) return "";
+  const from = clockTenths(g.playClock), shown = clockShown(g);
+  if (from !== null && shown !== null ? from - shown > BALL_RUN : Date.now() - g.playAt > BALL_MS) return "";
   return g.ball === "away" ? "a" : "h";
 }
 
@@ -1192,7 +1258,7 @@ function followed(g) {
 /** How long a game's data stays good. */
 function goodFor(g) {
   if (g.state === "in") {
-    if (scoresUp && (g.id === mainId || g.id === onScreen)) return 5000;
+    if (scoresUp && (g.id === mainId || g.id === onScreen)) return 2000;    // the game on show: every two seconds
     const main = games.get(mainId);              // the others wait longer while a game is on show
     return scoresUp && main && main.state === "in" ? 60000 : 30000;
   }
@@ -1220,7 +1286,7 @@ function staleGame(now) {
       if (late < 0) continue;
       if (followed(g)) late += 1e9;
       // the game on show: before all - but while the first round is still running it waits five seconds longer
-      // (ten in all), so that the day's other games are not held up by it
+      // (seven in all), so that the day's other games are not held up by it
       if ((id === mainId || id === onScreen) && (late >= 5000 || round)) late += 3e12;
     }
     if (late > worst) {
@@ -1284,9 +1350,11 @@ feeds.push(async (now) => {
   if (id) {
     fetched.set(id, { at: (fetched.get(id) || { at: 0 }).at, hold: 0 });
     await loadGame(id);
-    // (the game on show: its five seconds count from when it was asked for, not from when the answer had come - but
-    // a slow answer still leaves the line free for two seconds, for the other games)
-    fetched.set(id, { at: id === mainId || id === onScreen ? Math.max(now, Date.now() - 3000) : Date.now(), hold: 0 });
+    // (the game on show: its two seconds count from when it was asked for, not from when the answer had come - but
+    // a slow answer still leaves the line free for a second, for the other games)
+    fetched.set(id, { at: id === mainId || id === onScreen ? Math.max(now, Date.now() - 1000) : Date.now(), hold: 0 });
+    const lg = games.get(id);
+    if (lg && lg.back && (id === mainId || id === onScreen)) await lookBack(lg);    // plays were skipped: who has the ball
     return true;
   }
   if (nextProbe && nextProbe <= 4 && todayDone() && now >= nextDue) {             // the next day that has games
@@ -1492,7 +1560,7 @@ function mixHex(a, b, k) {
 const LINE_X = 16, LINE_HALF = 20;
 
 // ---------- the game clock between two looks ----------
-// The feed is looked at every five seconds or so, and its own clock is a staircase: while a game runs, the value it
+// The feed is looked at every two seconds or so, and its own clock is a staircase: while a game runs, the value it
 // gives moves only every ten seconds or so, sometimes twenty, and at a whistle it gives the whistle's own value
 // (watched on live games, 27 Nov 2026). Shown as it comes, the clock stands and jumps. So the strip counts it down
 // itself, once a second - towards the feed's last value, never past it:

@@ -43,7 +43,7 @@ One NFL game at a time as a strip: both teams, the score, the quarter and a cloc
 
 ![Hoops: ten of its screens](hoops/preview.png)
 
-One NBA game at a time as a strip: the score, a clock that ticks between looks, and along the bottom the quarter's time as a line in the colour of the team with the ball, with a light running the way it attacks. Timeouts, runs, team fouls while the clock is stopped, and signs for threes, runs, lead changes and the final. The game on show is looked at every 5 seconds. [More about Hoops](hoops/)
+One NBA game at a time as a strip: the score, a clock that ticks between looks, and along the bottom the quarter's time as a line in the colour of the team with the ball, with a light running the way it attacks. Timeouts, runs, team fouls while the clock is stopped, and signs for threes, runs, lead changes and the final. The game on show is looked at every 2 seconds. [More about Hoops](hoops/)
 
 ## Stocks
 

@@ -9,7 +9,7 @@ NBA game night on your BUSY Bar. One game at a time as a score strip: both teams
 - **Timeout**: T/O takes turns with the quarter, and the dot of the timeout just called blinks. **Halftime**: Half over a countdown to the second half, an estimate.
 - **The hour before tip-off**: the game already takes its place, with 0 - 0 and a countdown.
 - **Earlier**: the tip-off time and the day in your bar's time zone. **Afterwards**: Final and the score, the loser dimmed.
-- **When the season is over**: for 30 days after the last game of the Finals, a champions' banner (a cup, the winner's mark and name) takes turns with the result of the Finals in games won. After that the card reads SEASON IS OVER / OFFSEASON, with the days to the next tip-off once known.
+- **When the season is over**: for 30 days after the last game of the Finals, a champions' banner (a cup, the winner's mark and name) takes turns with the result of the Finals in games won. Then SEASON IS OVER / OFFSEASON, with the days to the next tip-off once known.
 - Each team is a small jersey in its two colours over its three letters. The app carries no league or team logos.
 
 While a game is on, the app stays on one game: your team's if it is on, otherwise the first one. When no game is on, today's finished games and the ones to come take turns, six seconds each.
@@ -17,7 +17,7 @@ While a game is on, the app stays on one game: your team's if it is on, otherwis
 ## Controls
 
 - **Wheel**: the next or the previous game that is on.
-- **OK** (press the wheel): the teams as jerseys over their letters, or as their three letters alone in tall capitals.
+- **OK** (press the wheel): the teams as jerseys over their letters, or as their three letters alone.
 - **Start**: a look around the league: the other games that are on, the finished ones, the ones to come, and back to your game. Start again or a wheel turn goes back at once.
 - **Back**: exit.
 
@@ -31,13 +31,13 @@ A change applies within 10 seconds.
 
 ## Data and privacy
 
-- Scores come from ESPN's public scoreboard endpoints (site.api.espn.com, site.web.api.espn.com and sports.core.api.espn.com), read by the bar itself over Wi-Fi. They are unofficial, need no key and no account, and can change or stop without notice. Live numbers run some 10 to 30 seconds behind the arena.
-- The app looks at the game on show every 5 seconds. Between two looks the game clock counts down by itself, never past the value last received, so it can run a few seconds late. A sign is never made up, but one can be missing. Who has the ball is read from the last play; while unsure, the line shows both colours.
-- The app sends no personal data: only plain requests for a day's games, one game at a time, its timeouts and fouls and, after the season, the last game of the Finals and the date the next season starts. On the bar it keeps two small files: the list of the day's games and a count of failed requests.
+- Scores come from ESPN's public scoreboard endpoints (site.api.espn.com, site.web.api.espn.com and sports.core.api.espn.com), read by the bar itself over Wi-Fi. They are unofficial, need no key or account, and can change without notice. Live numbers run some 10 to 30 seconds behind the arena.
+- The app looks at the game on show every 2 seconds. Between two looks the game clock counts down by itself, never past the value last received, so it can run a few seconds late. A sign is never made up, but one can be missing. Who has the ball is read from the plays and the score, also when several plays come in at once; while unsure, the line shows both colours.
+- The app sends no personal data: only plain requests for a day's games, one game at a time, its timeouts, fouls and single plays and, after the season, the last game of the Finals and the date the next season starts. On the bar it keeps two small files: the list of the day's games and a count of failed requests.
 - This app is not affiliated with or endorsed by the NBA, its teams or ESPN. Team names and abbreviations are used only to say who is playing.
 
 ## Without a connection
 
 - The last numbers stay on screen, and the app asks again after 10, 20, 40 seconds and so on, up to every 2 minutes. A live game whose numbers are more than two and a half minutes old shows a grey quarter and --:-- for the clock.
-- If nothing could be loaded at all, a card says why: NO WI-FI when the bar is offline, NO DATA / RETRYING when it is online and the hosts do not answer.
+- If nothing could be loaded at all, a card says why: NO WI-FI when the bar is offline, NO DATA / RETRYING when the hosts do not answer.
 - With no game today or in the next four days of the season, the card reads NO GAMES / THIS WEEK.
