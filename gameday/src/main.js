@@ -1297,7 +1297,7 @@ const r0 = 4 + Math.round((step > 0 ? 80 : 0) * 63 / 100), r1 = 4 + Math.round((
 let cells = "";
 for (let i = 0; i < 64; i++) {
 const x = 4 + i;
-const inRed = red && x >= r0 && x <= r1;
+const inRed = red && (step > 0 ? x > r0 && x <= r1 : x >= r0 && x < r1);   // 20 yards = 13 of the 64 columns (not 14)
 const behind = bx !== null && step !== 0 && (x - bx) * step < 0 && (dx === null || (x - dx) * step >= 0);   // the ground this drive has covered
 const k = phase === undefined || phase === null || !behind ? 9 : mod(phase - i * step, 9);   // a bright head every
 cells += k < 3 ? (inRed ? "hgf" : "dcb")[k] : inRed ? "e" : "a";                           // 9 pixels, its tail behind
