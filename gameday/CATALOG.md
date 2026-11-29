@@ -4,13 +4,14 @@ NFL game day on your BUSY Bar. One game at a time as a score strip: both teams, 
 
 ## What you see
 
-- **During a game**: the two scores, the quarter over the game clock (now and then the down and distance, such as 2&7), three marks above each score for the timeouts left, and the field along the bottom row: an orange dot for the ball and a yellow line for the line to gain.
-- **Big plays**: a sign in the team's colour for a touchdown, a field goal, a safety, a two-point play, an interception, a lost fumble and a sack, then the player's number and name and what he did (1 YD RUSH), twice over. The home side's signs are mirrored. Only for the game the app stays on.
+- **During a game**: the two scores, the quarter over the game clock (now and then the down and distance, such as 2&7), three marks above each score for the timeouts left, and the field along the bottom row: an orange dot for the ball, a yellow line for the line to gain, and lights running to the ball from a yellow dot where the drive began.
+- **Big plays**: a sign in the team's colour for a touchdown, a field goal, a safety, a two-point play, an interception, a lost fumble and a sack, then the player's number and name and what he did (1 YD RUSH), twice over. A gain of 20 yards or more gets a short card: the player and 34 YD RUSH. The home side's are mirrored. Only for the game the app stays on.
+- **Every play**: for three seconds a word over the clock in the team's colour: Pass +12, Run -2, Pass Inc, Sack -8, Punt 42, Flag -15; the yards turn green for a first down.
 - **Red zone**: the last 20 yards of the field turn red when the ball comes near.
 - **Kick-off**: the ball's flight over the whole field, the return, and who has the ball where. **Timeout**: a team's own is a yellow T/O and its mark blinks; the officials' is a grey TV. **Halftime**: Half over an estimated countdown.
-- **The hour before kick-off**: the game already takes its place, with 0 - 0 and a countdown to the kick-off. The line along the bottom shrinks towards the middle; the clock turns orange for the last five minutes and red for the last one.
-- **Earlier**: both teams' records, the day and the kick-off time in your bar's time zone. **Afterwards**: Final (Final/OT after overtime) and the score, the loser dimmed. A game that is postponed or cancelled says so; a game stopped by the weather shows Delay.
-- **When the season is over**: for 30 days after the title game, a gold champions' banner takes turns with that game's score. After that: SEASON IS OVER / OFFSEASON, with the days to the next kick-off.
+- **The hour before kick-off**: 0 - 0 and a countdown; the line along the bottom shrinks to the middle, orange for the last five minutes, red for the last one.
+- **Earlier**: both records, the day and the kick-off time. **Afterwards**: Final and the score, the loser dimmed. Postponed, cancelled and Delay are shown.
+- **After the season**: a gold champions' banner for 30 days, then OFFSEASON with the days to the next kick-off.
 - Each team is a small pixel drawing of its mark, made by hand for this app, or its three letters in tall capitals. (The branch no-logos has the app with a plain helmet instead.)
 
 While a game is on, the app stays on one game: your team's if it is on, otherwise the first one. When no game is on, the finished games and the ones to come take turns, six seconds each.
@@ -19,7 +20,7 @@ While a game is on, the app stays on one game: your team's if it is on, otherwis
 
 - **Wheel**: the next or the previous game that is on.
 - **OK** (press the wheel): the teams as their marks, or as their three letters.
-- **Start**: a look around the league: the other games that are on, the finished ones, the ones to come, and back to your game. Start again or a wheel turn goes back at once.
+- **Start**: a look around the league and back to your game. Start again or a wheel turn goes back at once.
 - **Back**: exit.
 
 ## Settings

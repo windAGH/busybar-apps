@@ -8,8 +8,9 @@ NFL game day on your BUSY Bar. One game at a time as a score strip: both teams, 
 
 ## What you see
 
-- **During a game**: the two scores, the quarter over the game clock (now and then the down and distance, such as 2&7), three marks above each score for the timeouts left, and the field along the bottom row: an orange dot for the ball and a yellow line for the line to gain.
-- **Big plays**: a sign in the team's colour for a touchdown, a field goal, a safety, a two-point play, an interception, a lost fumble and a sack, then the player's number and name and what he did (1 YD RUSH), twice over. The home side's signs are mirrored. Only for the game the app stays on.
+- **During a game**: the two scores, the quarter over the game clock (now and then the down and distance, such as 2&7), three marks above each score for the timeouts left, and the field along the bottom row: an orange dot for the ball, a yellow line for the line to gain, and lights running to the ball from a yellow dot where the drive began.
+- **Big plays**: a sign in the team's colour for a touchdown, a field goal, a safety, a two-point play, an interception, a lost fumble and a sack, then the player's number and name and what he did (1 YD RUSH), twice over. A gain of 20 yards or more gets a short card: the player and 34 YD RUSH. The home side's are mirrored. Only for the game the app stays on.
+- **Every play**: for three seconds a word over the clock in the team's colour: Pass +12, Run -2, Pass Inc, Sack -8, Punt 42, Flag -15; the yards turn green for a first down.
 - **Red zone**: the last 20 yards of the field turn red when the ball comes near.
 - **Kick-off**: the ball's flight over the whole field, the return, and who has the ball where. **Timeout**: a team's own is a yellow T/O and its mark blinks; the officials' is a grey TV. **Halftime**: Half over an estimated countdown.
 - **The hour before kick-off**: the game already takes its place, with 0 - 0 and a countdown to the kick-off. The line along the bottom shrinks towards the middle; the clock turns orange for the last five minutes and red for the last one.

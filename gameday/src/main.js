@@ -8,7 +8,7 @@
 // (the week's games read one small request at a time, one game as a strip, the carousel, the controls, the
 // big-play signs, the season's end), then the settings and the start.
 
-const D = {"app":"io.github.windagh.gameday","team":{"ARI":"#D0103A","ATL":"#E0183C","BAL":"#7A4BD6","BUF":"#2460E8","CAR":"#10A0EA","CHI":"#FA5A12","CIN":"#FB4F14","CLE":"#FF5014","DAL":"#C4D0DE","DEN":"#FB4F14","DET":"#1E90E0","GB":"#FFB612","HOU":"#E21030","IND":"#2A66E8","JAX":"#1AA8A4","KC":"#E8162F","LAC":"#1C9BF0","LAR":"#3565F0","LV":"#C8CDD2","MIA":"#08B8BA","MIN":"#7A45D8","NE":"#D81432","NO":"#D3BC8D","NYG":"#3358DC","NYJ":"#20B06C","PHI":"#14907A","PIT":"#FFB612","SEA":"#69C828","SF":"#DC1C24","TB":"#DA1616","TEN":"#4B92DB","WSH":"#B82642","AFC":"#D81E2E","NFC":"#2452C4"},"tall":{"w":{"A":[2046,33,33,2046],"B":[2047,1057,1057,990],"C":[1022,1025,1025,1025],"D":[2047,1025,1025,1022],"E":[2047,1057,1057,1025],"F":[2047,33,33,1],"G":[1022,1025,1057,2017],"H":[2047,32,32,2047],"I":[1025,2047,1025],"J":[768,1024,1025,1023],"K":[2047,32,216,1799],"L":[2047,1024,1024,1024],"M":[2047,6,56,6,2047],"N":[2047,30,224,2047],"O":[1022,1025,1025,1022],"P":[2047,33,33,30],"Q":[1022,1025,769,1278],"R":[2047,33,225,1822],"S":[1054,1057,1057,961],"T":[1,2047,1],"U":[1023,1024,1024,1023],"V":[31,992,1024,992,31],"W":[2047,768,224,768,2047],"X":[1799,248,248,1799],"Y":[31,2016,31],"Z":[1793,1249,1049,1031]},"n":{"A":[2046,33,2046],"B":[2047,1057,990],"C":[1022,1025,1025],"D":[2047,1025,1022],"E":[2047,1057,1025],"F":[2047,33,1],"G":[1022,1025,2017],"H":[2047,32,2047],"I":[2047],"J":[768,1024,1023],"K":[2047,32,2015],"L":[2047,1024,1024],"M":[2047,30,2047],"N":[2047,1,2046],"O":[1022,1025,1022],"P":[2047,33,30],"Q":[1022,1793,2046],"R":[2047,33,2014],"S":[1054,1057,961],"T":[1,2047,1],"U":[2047,1024,2047],"V":[255,1792,255],"W":[2047,960,2047],"X":[1799,248,1799],"Y":[31,2016,31],"Z":[1793,1249,1055]}},"logo":{"ARI":[14,13,0,0],"ATL":[14,13,0,0],"BAL":[14,14,0,0],"BUF":[14,14,0,0],"CAR":[14,14,0,0],"CHI":[14,13,0,0],"CIN":[14,13,0,0],"CLE":[14,14,0,0],"DAL":[12,14,1,1],"DEN":[14,14,0,0],"DET":[14,13,0,0],"GB":[14,9,0,0],"HOU":[13,14,1,1],"IND":[12,13,1,1],"JAX":[14,14,0,0],"KC":[14,9,0,0],"LAC":[14,14,0,0],"LAR":[14,14,0,0],"LV":[12,10,1,1],"MIA":[14,14,0,0],"MIN":[14,14,0,0],"NE":[14,9,0,0],"NO":[13,9,0,1],"NYG":[14,13,0,0],"NYJ":[14,13,0,0],"PHI":[14,13,0,0],"PIT":[12,12,1,1],"SEA":[14,14,0,0],"SF":[14,9,0,0],"TB":[14,8,0,0],"TEN":[12,13,1,1],"WSH":[14,14,0,0],"AFC":[14,14,0,0],"NFC":[14,14,0,0],"XXX":[14,0]},"name":"Gameday","card":300,"roll":150,"swap":733,"sign":{"td":1300,"fg":1300,"safety":1300,"two":1300,"int":1300,"fumble":1300,"sack":1300,"who":2200,"kick":1400,"final":1300,"ot":1300},"plate":{"ARI":"#D0103A","ATL":"#E0183C","BAL":"#7A4BD6","BUF":"#2460E8","CAR":"#0557A3","CHI":"#AE2306","CIN":"#AF1B07","CLE":"#B21B07","DAL":"#888E9B","DEN":"#AF1B07","DET":"#0F4F9C","GB":"#B26506","HOU":"#E21030","IND":"#2A66E8","JAX":"#0E6A75","KC":"#E8162F","LAC":"#0D54A7","LAR":"#3565F0","LV":"#30333A","MIA":"#006E82","MIN":"#7A45D8","NE":"#D81432","NO":"#937B60","NYG":"#3358DC","NYJ":"#127B58","PHI":"#0A6461","PIT":"#B26506","SEA":"#368C17","SF":"#DC1C24","TB":"#DA1616","TEN":"#305599","WSH":"#B82642","AFC":"#D81E2E","NFC":"#2452C4"},"shade":{"ARI":"#58002B","ATL":"#5F032C","BAL":"#281B5B","BUF":"#090C62","CAR":"#001245","CHI":"#4A0007","CIN":"#4A000B","CLE":"#4B000B","DAL":"#393942","DEN":"#4A000B","DET":"#020E42","GB":"#4B1600","HOU":"#600028","IND":"#0B1062","JAX":"#022032","KC":"#620227","LAC":"#000E47","LAR":"#111066","LV":"#141419","MIA":"#002037","MIN":"#26185C","NE":"#5C0227","NO":"#3E2D27","NYG":"#13105D","NYJ":"#043431","PHI":"#01212A","PIT":"#4B1600","SEA":"#063B06","SF":"#5D0520","TB":"#5C031A","TEN":"#111541","WSH":"#4E0B2A","AFC":"#5C0624","NFC":"#0A0C53"},"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4},"smallGap":1,"xl":{"0":7,"1":4,"2":7,"3":7,"4":7,"5":7,"6":7,"7":7,"8":7,"9":7},"bold":{"0":6,"1":6,"2":6,"3":6,"4":6,"5":6,"6":6,"7":6,"8":6,"9":6},"normal":{"0":5,"1":5,"2":5,"3":5,"4":5,"5":5,"6":5,"7":5,"8":5,"9":5}};
+const D = {"app":"io.github.windagh.gameday","team":{"ARI":"#D0103A","ATL":"#E0183C","BAL":"#7A4BD6","BUF":"#2460E8","CAR":"#10A0EA","CHI":"#FA5A12","CIN":"#FB4F14","CLE":"#FF5014","DAL":"#C4D0DE","DEN":"#FB4F14","DET":"#1E90E0","GB":"#FFB612","HOU":"#E21030","IND":"#2A66E8","JAX":"#1AA8A4","KC":"#E8162F","LAC":"#1C9BF0","LAR":"#3565F0","LV":"#C8CDD2","MIA":"#08B8BA","MIN":"#7A45D8","NE":"#D81432","NO":"#D3BC8D","NYG":"#3358DC","NYJ":"#20B06C","PHI":"#14907A","PIT":"#FFB612","SEA":"#69C828","SF":"#DC1C24","TB":"#DA1616","TEN":"#4B92DB","WSH":"#B82642","AFC":"#D81E2E","NFC":"#2452C4"},"tall":{"w":{"A":[2046,33,33,2046],"B":[2047,1057,1057,990],"C":[1022,1025,1025,1025],"D":[2047,1025,1025,1022],"E":[2047,1057,1057,1025],"F":[2047,33,33,1],"G":[1022,1025,1057,2017],"H":[2047,32,32,2047],"I":[1025,2047,1025],"J":[768,1024,1025,1023],"K":[2047,32,216,1799],"L":[2047,1024,1024,1024],"M":[2047,6,56,6,2047],"N":[2047,30,224,2047],"O":[1022,1025,1025,1022],"P":[2047,33,33,30],"Q":[1022,1025,769,1278],"R":[2047,33,225,1822],"S":[1054,1057,1057,961],"T":[1,2047,1],"U":[1023,1024,1024,1023],"V":[31,992,1024,992,31],"W":[2047,768,224,768,2047],"X":[1799,248,248,1799],"Y":[31,2016,31],"Z":[1793,1249,1049,1031]},"n":{"A":[2046,33,2046],"B":[2047,1057,990],"C":[1022,1025,1025],"D":[2047,1025,1022],"E":[2047,1057,1025],"F":[2047,33,1],"G":[1022,1025,2017],"H":[2047,32,2047],"I":[2047],"J":[768,1024,1023],"K":[2047,32,2015],"L":[2047,1024,1024],"M":[2047,30,2047],"N":[2047,1,2046],"O":[1022,1025,1022],"P":[2047,33,30],"Q":[1022,1793,2046],"R":[2047,33,2014],"S":[1054,1057,961],"T":[1,2047,1],"U":[2047,1024,2047],"V":[255,1792,255],"W":[2047,960,2047],"X":[1799,248,1799],"Y":[31,2016,31],"Z":[1793,1249,1055]}},"logo":{"ARI":[14,13,0,0],"ATL":[14,13,0,0],"BAL":[14,14,0,0],"BUF":[14,14,0,0],"CAR":[14,14,0,0],"CHI":[14,13,0,0],"CIN":[14,13,0,0],"CLE":[14,14,0,0],"DAL":[12,14,1,1],"DEN":[14,14,0,0],"DET":[14,13,0,0],"GB":[14,9,0,0],"HOU":[13,14,1,1],"IND":[12,13,1,1],"JAX":[14,14,0,0],"KC":[14,9,0,0],"LAC":[14,14,0,0],"LAR":[14,14,0,0],"LV":[12,10,1,1],"MIA":[14,14,0,0],"MIN":[14,14,0,0],"NE":[14,9,0,0],"NO":[13,9,0,1],"NYG":[14,13,0,0],"NYJ":[14,13,0,0],"PHI":[14,13,0,0],"PIT":[12,12,1,1],"SEA":[14,14,0,0],"SF":[14,9,0,0],"TB":[14,8,0,0],"TEN":[12,13,1,1],"WSH":[14,14,0,0],"AFC":[14,14,0,0],"NFC":[14,14,0,0],"XXX":[14,0]},"name":"Gameday","card":300,"roll":150,"swap":733,"sign":{"td":1300,"fg":1300,"safety":1300,"two":1300,"int":1300,"fumble":1300,"sack":1300,"who":2200,"kick":1400,"final":1300,"ot":1300},"plate":{"ARI":"#D0103A","ATL":"#E0183C","BAL":"#7A4BD6","BUF":"#2460E8","CAR":"#0557A3","CHI":"#AE2306","CIN":"#AF1B07","CLE":"#B21B07","DAL":"#888E9B","DEN":"#AF1B07","DET":"#0F4F9C","GB":"#B26506","HOU":"#E21030","IND":"#2A66E8","JAX":"#0E6A75","KC":"#E8162F","LAC":"#0D54A7","LAR":"#3565F0","LV":"#30333A","MIA":"#006E82","MIN":"#7A45D8","NE":"#D81432","NO":"#937B60","NYG":"#3358DC","NYJ":"#127B58","PHI":"#0A6461","PIT":"#B26506","SEA":"#368C17","SF":"#DC1C24","TB":"#DA1616","TEN":"#305599","WSH":"#B82642","AFC":"#D81E2E","NFC":"#2452C4"},"shade":{"ARI":"#58002B","ATL":"#5F032C","BAL":"#281B5B","BUF":"#090C62","CAR":"#001245","CHI":"#4A0007","CIN":"#4A000B","CLE":"#4B000B","DAL":"#393942","DEN":"#4A000B","DET":"#020E42","GB":"#4B1600","HOU":"#600028","IND":"#0B1062","JAX":"#022032","KC":"#620227","LAC":"#000E47","LAR":"#111066","LV":"#141419","MIA":"#002037","MIN":"#26185C","NE":"#5C0227","NO":"#3E2D27","NYG":"#13105D","NYJ":"#043431","PHI":"#01212A","PIT":"#4B1600","SEA":"#063B06","SF":"#5D0520","TB":"#5C031A","TEN":"#111541","WSH":"#4E0B2A","AFC":"#5C0624","NFC":"#0A0C53"},"ink":{"ARI":"#EE2551","ATL":"#E82B4D","BAL":"#7A4BD6","BUF":"#2B65E9","CAR":"#23ABF0","CHI":"#FA5F19","CIN":"#FB5218","CLE":"#FF5014","DAL":"#C4D0DE","DEN":"#FB5218","DET":"#3099E3","GB":"#FFB714","HOU":"#EF2443","IND":"#2B67E8","JAX":"#34E0DB","KC":"#EB2940","LAC":"#239EF0","LAR":"#3565F0","LV":"#C8CDD2","MIA":"#1EF3F5","MIN":"#7A45D8","NE":"#EB2846","NO":"#D3BC8D","NYG":"#375BDD","NYJ":"#38DB8E","PHI":"#31E2C3","PIT":"#FFB714","SEA":"#7BD83C","SF":"#E52F36","TB":"#E92A2A","TEN":"#4B92DB","WSH":"#D73D5A","AFC":"#E23140","NFC":"#3967DB"},"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4},"smallGap":1,"xl":{"0":7,"1":4,"2":7,"3":7,"4":7,"5":7,"6":7,"7":7,"8":7,"9":7},"bold":{"0":6,"1":6,"2":6,"3":6,"4":6,"5":6,"6":6,"7":6,"8":6,"9":6},"normal":{"0":5,"1":5,"2":5,"3":5,"4":5,"5":5,"6":5,"7":5,"8":5,"9":5}};
 // ===== core.js =====
 const APP = D.app;
 const API = "http://localhost/api/";
@@ -621,7 +621,7 @@ return (r && r.summary) || "";
 }
 const hits = { on: true,            // setting "Big play effects"
 wait: null };                     // { kind, team, who, rank, id, at }: a sign that waits for the page loop
-const RANK = { kick: 0, sack: 1, fumble: 2, int: 2, two: 3, safety: 3, fg: 3, td: 4, ot: 5, final: 6 };
+const RANK = { kick: 0, big: 1, sack: 1, fumble: 2, int: 2, two: 3, safety: 3, fg: 3, td: 4, ot: 5, final: 6 };
 const SIGN_GAP = D.signGap || 20000;             // ms between two signs that are not points (test builds: shorter)
 function wantSign(g, kind, team, who) {
 if (!hits.on || g.id !== mainId || (!team && RANK[kind] < RANK.ot && kind !== "kick")) return;
@@ -644,15 +644,16 @@ let items = (await getJsonAny(LIST_HOSTS, base + per + "&page=" + page)).items |
 if (items.length < 4 && page > 1) {
 items = ((await getJsonAny(LIST_HOSTS, base + per + "&page=" + (page - 1))).items || []).concat(items);
 }
-const want = { td: /touchdown/i, fg: /field goal/i, safety: /safety/i, two: /two.point|2.point|touchdown/i, int: /intercept/i,
+const want = { big: /reception|rush/i, td: /touchdown/i, fg: /field goal/i, safety: /safety/i, two: /two.point|2.point|touchdown/i, int: /intercept/i,
 fumble: /fumble/i, sack: /sack/i }[s.kind];
 let play = null;
 for (let i = items.length - 1; i >= 0 && !play; i--) {
 const type = String((items[i].type && items[i].type.text) || "");
-if (want.test(type) && !(s.kind === "fg" && /missed|blocked/i.test(type))) play = items[i];
+if (want.test(type) && !(s.kind === "fg" && /missed|blocked/i.test(type)) &&
+!(s.kind === "big" && Number(items[i].statYardage) !== s.yards)) play = items[i];
 }
 if (!play) return;
-const order = { td: ["scorer", "rusher", "receiver"], fg: ["scorer", "kicker"], two: ["patScorer", "scorer"] }[s.kind] || [];
+const order = { big: ["receiver", "rusher"], td: ["scorer", "rusher", "receiver"], fg: ["scorer", "kicker"], two: ["patScorer", "scorer"] }[s.kind] || [];
 const parts = play.participants || [];
 let ref = "";
 for (let k = 0; k < order.length && !ref; k++) {
@@ -666,8 +667,9 @@ const a = await getJson(ref.replace(/^http:/, "https:").split("?")[0]);
 const name = String(a.lastName || a.displayName || "").toUpperCase().replace(/[^A-Z0-9 -]/g, "");
 if (name) who = { num: String(a.jersey || ""), name: name, first: String(a.firstName || "").charAt(0).toUpperCase() };
 }
-if (!who) who = whoOf(s.kind, { text: play.text });      // a turnover, a sack: the name in the play's own words
+if (!who) who = whoOf(s.kind === "big" ? "td" : s.kind, { text: play.text });   // a turnover, a sack: the name in the play's own words
 if (!who) return;
+if (s.who && s.who.what && !who.what) who.what = s.who.what;     // (a big play's "34 YD RUN" is already known)
 const m = /(\d+)\s*Yd\.?\s*([A-Za-z]+)/.exec(String(play.shortText || ""));
 if (m && (s.kind === "td" || s.kind === "fg")) {
 const w = m[2].toLowerCase();
@@ -720,6 +722,47 @@ first: /[A-Za-z]/.test(first) ? first.toUpperCase() : "" };
 return null;                                 // a name is a bonus: never in the way of the scores
 }
 }
+const BIG_YARDS = 20;                // a gain this long by pass or run gets the player's card
+function playYards(lp) {
+const n = Number(lp && lp.statYardage);
+if (lp && lp.statYardage !== undefined && lp.statYardage !== null && !isNaN(n)) return n;
+const text = String((lp && lp.text) || "");
+if (/for no gain/i.test(text)) return 0;
+const m = /for (-?\d+) yards?/i.exec(text);
+return m ? Number(m[1]) : null;
+}
+const WORD_MS = 3000;
+function playWord(g, before, lp) {
+const type = String(g.last || "").toLowerCase(), text = String((lp && lp.text) || "");
+if (!type || /touchdown|field goal good|safety|interception|opponent|kickoff|timeout|end |end of|two-minute|extra point|two-point|coin toss/.test(type)) return null;
+const off = before.poss || g.poss, def = off === "away" ? "home" : off === "home" ? "away" : null;
+const y = playYards(lp);
+const ys = (n) => (n > 0 ? "+" + n : String(n));
+const first = (n) => n !== null && before.distance > 0 && n >= before.distance && /^1st/.test(g.down_text) && g.poss === off;
+if (/penalty/.test(type)) {
+const m = /PENALTY on ([A-Z]{2,3})-[^,]*, [^,]*, (\d+) yards?/.exec(text);
+const by = m && m[1] === g.away ? "away" : m && m[1] === g.home ? "home" : off;
+return by ? { a: "Flag", b: m ? "-" + m[2] : "", by: by } : null;
+}
+if (/sack/.test(type)) return def ? { a: "Sack", b: y !== null ? ys(y) : "", by: def } : null;
+if (!off) return null;
+if (/incompletion/.test(type)) return { a: "Pass", b: "Inc", by: off };
+if (/pass reception|^pass$/.test(type)) return { a: "Pass", b: y !== null ? ys(y) : "", by: off, first: first(y) };
+if (/rush/.test(type)) {
+if (/ kneels/i.test(text)) return { a: "Kneel", b: "", by: off };
+return { a: "Run", b: y !== null ? ys(y) : "", by: off, first: first(y) };
+}
+if (/punt/.test(type)) {
+if (/blocked/i.test(type + text)) return { a: "Punt", b: "Block", by: off };
+const m = /punts (\d+) yards?/.exec(text);
+return { a: "Punt", b: m ? m[1] : "", by: off };
+}
+if (/field goal missed|missed field goal/.test(type)) return { a: "FG", b: "Miss", by: off };
+if (/blocked field goal/.test(type)) return { a: "FG", b: "Block", by: off };
+if (/fumble/.test(type)) return { a: "Fumb", b: y !== null ? ys(y) : "", by: off };
+if (/spike/i.test(type + text)) return { a: "Spike", b: "", by: off };
+return null;
+}
 function spot(before, g, lp) {
 if (!before || before.state !== "in") return;
 if (g.state === "post" && !off(g)) return wantSign(g, "final", null, null);        // the final whistle
@@ -745,6 +788,17 @@ who.kick = { from: from, land: Math.max(-4, Math.min(104, from + (right ? 1 : -1
 return wantSign(g, "kick", null, who);
 }
 const has = g.poss ? g[g.poss] : null, other = g.poss === "away" ? g.home : g.poss === "home" ? g.away : null;
+const yards = playYards(lp), kindOf = String(g.last || "").toLowerCase();
+if ((/pass reception/.test(kindOf) || kindOf === "rush") && yards >= BIG_YARDS && !/penalty|fumble|intercept/.test(play)) {
+const by = before.poss ? before[before.poss] : has;           // (who had the ball when the play began)
+const who = g.fakeWho || whoOf("td", lp);
+if (by && who) {
+who.what = yards + " YD " + (kindOf === "rush" ? "RUSH" : "PASS");
+wantSign(g, "big", by, who);
+if (hits.wait && hits.wait.kind === "big") hits.wait.yards = yards;
+}
+return;
+}
 if (/intercept/.test(play)) wantSign(g, "int", has, g.fakeWho || whoOf("int", lp));
 else if (/fumble/.test(play) && g.poss !== before.poss) wantSign(g, "fumble", has, g.fakeWho || whoOf("fumble", lp));
 else if (/sack/.test(play)) wantSign(g, "sack", other, g.fakeWho || whoOf("sack", lp));
@@ -759,6 +813,16 @@ const m = /^\s*([AN]FC)(?![A-Za-z])/i.exec(String(names[i] || ""));
 if (m && D.team[m[1].toUpperCase()]) return m[1].toUpperCase();
 }
 return a;
+}
+function spotOf(str, g) {
+const where = str.split(/\s+/).filter((part) => part);
+if (where.length === 2 && /^\d+$/.test(where[1])) {
+if (where[0] === g.away) return Number(where[1]);
+if (where[0] === g.home) return 100 - Number(where[1]);
+} else if (where.length === 1 && /^\d+$/.test(where[0])) {
+return Number(where[0]);
+}
+return null;
 }
 async function loadGame(id) {
 const e = await getJsonAny(GAME_HOSTS, GAME_PATH + id);
@@ -799,11 +863,30 @@ g.spot = Number(where[0]);
 }
 if (typeof fakeGame === "function") fakeGame(g, gameIds.indexOf(id));        // test builds only (test/fake.js)
 const before = games.get(id);
+const drive = ((sit.lastPlay || {}).drive || {}).start || {};
+const from = spotOf(String(drive.text || ""), g);
+if (g.fakeDriveFrom !== undefined) g.driveFrom = g.fakeDriveFrom;
+else if (from !== null && g.poss) g.driveFrom = from;
+else if (before && g.poss && before.poss === g.poss && before.period === g.period) g.driveFrom = before.driveFrom;
+else if (before && g.poss && before.state === "in" && before.poss !== g.poss && typeof g.spot === "number") g.driveFrom = g.spot;
+else g.driveFrom = null;
 if (g.timeout_by && g.state === "in") {
 g.timeout_since = before && before.play === g.play && before.timeout_since ? before.timeout_since : Date.now();
 }
 if (inBreak(g)) g.breakSince = (before && before.breakSince) || Date.now();
 setTick(g, before);                            // from where the shown clock counts down to this look's value
+const lp = g.fakeLp || sit.lastPlay || {};
+if (before && before.state === "in" && g.state === "in" && g.play && g.play !== before.play) {
+let w = null;
+try {
+w = playWord(g, before, lp);
+} catch (err) {
+w = null;                                  // a word is a bonus: never in the way of the scores
+}
+if (w) { g.word = w; g.wordAt = g.at; }
+} else if (before && before.play === g.play) {
+g.word = before.word; g.wordAt = before.wordAt;
+}
 if (isHalf(g)) g.half_since = g.half_since || (before && before.half_since) || Date.now();
 if (!before && followed(g)) gameIndex = 0;     // the followed team's game has just arrived: it is next
 if (!lastKnown[id] || lastKnown[id][0] !== g.state) {       // (kept for the next start, when it changes)
@@ -811,7 +894,7 @@ lastKnown[id] = [g.state, g.start];
 lastDirty = true;
 }
 try {
-spot(before, g, sit.lastPlay);
+spot(before, g, lp);
 } catch (err) {
 report("sign", err);                         // a sign is a bonus: never in the way of the scores
 }
@@ -1208,12 +1291,14 @@ const spot = at === undefined || at === null ? g.spot : at;
 const step = g.poss === "away" ? 1 : g.poss === "home" ? -1 : 0;
 const bx = spot === null || spot === undefined ? null : 4 + Math.round(spot * 63 / 100);
 const red = bx !== null && step !== 0 && (step > 0 ? spot >= 65 : spot <= 35);
+const dx = bx !== null && step !== 0 && typeof g.driveFrom === "number" && (bx - (4 + Math.round(g.driveFrom * 63 / 100))) * step >= 2
+? 4 + Math.round(g.driveFrom * 63 / 100) : null;
 const r0 = 4 + Math.round((step > 0 ? 80 : 0) * 63 / 100), r1 = 4 + Math.round((step > 0 ? 100 : 20) * 63 / 100);
 let cells = "";
 for (let i = 0; i < 64; i++) {
 const x = 4 + i;
 const inRed = red && x >= r0 && x <= r1;
-const behind = bx !== null && step !== 0 && (x - bx) * step < 0;         // the ground already covered
+const behind = bx !== null && step !== 0 && (x - bx) * step < 0 && (dx === null || (x - dx) * step >= 0);   // the ground this drive has covered
 const k = phase === undefined || phase === null || !behind ? 9 : mod(phase - i * step, 9);   // a bright head every
 cells += k < 3 ? (inRed ? "hgf" : "dcb")[k] : inRed ? "e" : "a";                           // 9 pixels, its tail behind
 }
@@ -1221,6 +1306,7 @@ els.push({ id: p + "f", type: "xpmbitmap", x: 4, y: 15, align: "top_left", timeo
 z_index: 1 });
 els.push(bar(p + "za", 1, 15, 3, 1, teamColour(g.away), 1), bar(p + "zh", 68, 15, 3, 1, teamColour(g.home), 1));
 if (bx === null) return;
+if (dx !== null) els.push(bar(p + "fs", dx, 15, 1, 1, "#FFE14AFF", 4));
 if (g.distance && step !== 0 && g.spot !== null) {
 const target = g.spot + g.distance * step;   // the line to gain stays put while the ball slides
 if (target > 0 && target < 100) {
@@ -1328,7 +1414,11 @@ return els;
 const down = shortDown(g.down_text);
 const showDown = down !== "" && Math.floor(Date.now() / 1000) % 8 >= 5;     // the clock mostly, the down for a moment
 const left = timeoutLeft(g);
-if (left > 0) {                                // a timeout is on: the clock and the quarter take turns on top, and
+if (g.word && Date.now() - g.wordAt < WORD_MS && left <= 0 && !/DELAY|SUSPEND/.test(g.status)) {
+const team = g.word.by === "away" ? g.away : g.home;
+els.push(text(p + "m1", g.word.a, "small", 36, -1, ((D.ink || {})[team] || GREY) + "FF", "top_mid"),
+text(p + "m2", g.word.b || clockText(g), "small", 36, 6, g.word.first ? LIVE : g.word.b ? WHITE : SOFT, "top_mid"));
+} else if (left > 0) {                         // a timeout is on: the clock and the quarter take turns on top, and
 const own = g.timeout_by === "away" || g.timeout_by === "home";
 const showQ = Math.floor(Date.now() / 1000) % 4 >= 2;
 els.push(text(p + "m1", showQ ? (g.period > 4 ? "OT" : "Q" + Math.max(1, g.period)) : clockText(g), "small", 36, -1, showQ ? LIVE : WHITE, "top_mid"),
@@ -1381,7 +1471,66 @@ const run1 = (id, name) => '{"id":"' + id + '","type":"animation","path":"animat
 '"align":"top_left","loop":false,"section":"default","timeout":20,"z_index":' + (SIGN_Z + 3) + "}";
 const SIGN_WORD = { td: "TOUCHDOWN", fg: "FIELD GOAL", safety: "SAFETY", two: "2 POINTS", int: "PICKED OFF", fumble: "FUMBLE", sack: "SACK" };
 const FILM_HOME = { td: 1, fg: 1, two: 1, safety: 1, who: 1 };      // films with a second cut for the team on the right
+function whoWords(who, kind, right, shade, up) {
+const words = [], put = (id, str, font, x, y, colour, align) => {
+words.push({ id: id + "s", type: "text", text: str, font: font, x: x + 1, y: y + 1, align: align || "top_left", color: shade,
+timeout: T, z_index: SIGN_Z + up + 6 }, { id: id, type: "text", text: str, font: font, x: x, y: y, align: align || "top_left",
+color: colour, timeout: T, z_index: SIGN_Z + up + 7 });
+};
+let room = 66, edge = right ? 67 : 4;    // columns for the writing; where it starts (or, on the right, ends)
+if (who.num) {
+const w = textWidth(who.num, "bold"), x0 = right ? 64 - w : 2;
+words.push({ id: "zz_s1", type: "rectangle", x: x0, y: 2, width: w + 6, height: 11, radius: 3, fill: "solid",
+fill_colors: [shade], border_width: 0, timeout: T, z_index: SIGN_Z + up + 5 });
+put("zz_s2", who.num, "bold", x0 + 3, 2, WHITE);
+edge = right ? x0 - 5 : w + 12;
+room = right ? edge - 2 : 70 - edge;
+}
+let name = who.first ? who.first + ". " + who.name : who.name;
+if (smallWidth(name) > room && who.first) name = who.first + "." + who.name;
+if (smallWidth(name) > room) name = who.name;
+while (name.length > 1 && smallWidth(name) > room) name = name.slice(0, -1);
+put("zz_s3", name, "small", edge, 0, WHITE, right ? "top_right" : "top_left");            // rows 1-5, and under it rows 8-12
+put("zz_s4", who.what || SIGN_WORD[kind], "small", edge, 7, "#FFFFFFB0", right ? "top_right" : "top_left");
+return words;
+}
+const BIG_STAY = 2000;
+async function playCard(s) {
+const gm = games.get(s.id) || {};
+const team = s.team, right = team === gm.home;
+for (let i = 0; i < 25 && !s.asked; i++) await sleep(100);        // (his number is being looked up)
+const who = s.who && s.who.name ? s.who : null;
+if (!who) return;
+const shade = (D.shade[team] || "#101018") + "FF";
+const plate = { id: "zz_s0", type: "rectangle", x: 0, y: 0, width: 72, height: 16, fill: "solid",
+fill_colors: [(D.plate[team] || "#4A5060") + "FF"], border_width: 0, timeout: T, z_index: SIGN_Z };
+let words;
+try {
+words = whoWords(who, s.kind, right, shade, 0);
+} catch (err) {
+return;                                      // no card rather than a wrong one
+}
+const all = [plate].concat(words);
+busy = true;
+try {
+await post(all.map((el) => wire(el, OFF, 0)));
+await post(['{"id":"zz_s8","type":"animation","path":"animations/sign_who' + (right ? "_h" : "") + '.anim","x":0,"y":0,' +
+'"align":"top_left","loop":false,"section":"default","timeout":20,"z_index":' + (SIGN_Z + 3) + "}"]);
+await post([wire(plate)]);
+await post(words.map((el) => wire(el)));
+await sleep(BIG_STAY);
+await post([cardAnim("zz_c1", "roll_up_in", 0)]);
+await sleep(D.roll - 30);
+await call("DELETE", "display/draw", JSON.stringify({ application_name: APP, element_ids: all.map((el) => el.id).concat(["zz_s8"]) }));
+await post([cardAnim("zz_c2", "roll_up_out", 0), cardAnim("zz_c1", "roll_up_in", OFF)]);
+await sleep(D.roll + 50);
+await call("DELETE", "display/draw", JSON.stringify({ application_name: APP, element_ids: ["zz_c1", "zz_c2"] }));
+} finally {
+busy = false;
+}
+}
 async function playSign(s) {
+if (s.kind === "big") return playCard(s);
 const film = (id, name) => '{"id":"' + id + '","type":"animation","path":"animations/sign_' + name + '.anim","x":0,"y":0,' +
 '"align":"top_left","loop":false,"section":"default","timeout":20,"z_index":' + (SIGN_Z + 3) + "}";
 let ids = [];                                  // what of the sign is on screen
@@ -1459,26 +1608,7 @@ if (!who) {
 if (s.team) await sleep(700);
 break;
 }
-const words = [], put = (id, str, font, x, y, colour, align) => {
-words.push({ id: id + "s", type: "text", text: str, font: font, x: x + 1, y: y + 1, align: align || "top_left", color: shade,
-timeout: T, z_index: SIGN_Z + up + 6 }, { id: id, type: "text", text: str, font: font, x: x, y: y, align: align || "top_left",
-color: colour, timeout: T, z_index: SIGN_Z + up + 7 });
-};
-let room = 66, edge = right ? 67 : 4;    // columns for the writing; where it starts (or, on the right, ends)
-if (who.num) {
-const w = textWidth(who.num, "bold"), x0 = right ? 64 - w : 2;
-words.push({ id: "zz_s1", type: "rectangle", x: x0, y: 2, width: w + 6, height: 11, radius: 3, fill: "solid",
-fill_colors: [shade], border_width: 0, timeout: T, z_index: SIGN_Z + up + 5 });
-put("zz_s2", who.num, "bold", x0 + 3, 2, WHITE);
-edge = right ? x0 - 5 : w + 12;
-room = right ? edge - 2 : 70 - edge;
-}
-let name = who.first ? who.first + ". " + who.name : who.name;
-if (smallWidth(name) > room && who.first) name = who.first + "." + who.name;
-if (smallWidth(name) > room) name = who.name;
-while (name.length > 1 && smallWidth(name) > room) name = name.slice(0, -1);
-put("zz_s3", name, "small", edge, 0, WHITE, right ? "top_right" : "top_left");            // rows 1-5, and under it rows 8-12
-put("zz_s4", who.what || SIGN_WORD[s.kind], "small", edge, 7, "#FFFFFFB0", right ? "top_right" : "top_left");
+const words = whoWords(who, s.kind, right, shade, up);
 const t1 = Date.now();
 card = "zz_s8" + r;
 if (s.team) {
