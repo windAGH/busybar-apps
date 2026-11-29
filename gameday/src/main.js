@@ -1306,14 +1306,16 @@ els.push({ id: p + "f", type: "xpmbitmap", x: 4, y: 15, align: "top_left", timeo
 z_index: 1 });
 els.push(bar(p + "za", 1, 15, 3, 1, teamColour(g.away), 1), bar(p + "zh", 68, 15, 3, 1, teamColour(g.home), 1));
 if (bx === null) return;
-if (dx !== null) els.push(bar(p + "fs", dx, 15, 1, 1, "#FFE14AFF", 4));
+if (dx !== null) els.push(bar(p + "fs", dx, 15, 1, 1, "#FFFFFFFF", 4));
 if (g.distance && step !== 0 && g.spot !== null) {
-const target = g.spot + g.distance * step;   // the line to gain stays put while the ball slides
+const target = g.spot + g.distance * step, from = target - 10 * step;
+const px = (yd) => Math.min(Math.max(4 + Math.round(yd * 63 / 100), 4), 67);
 if (target > 0 && target < 100) {
-els.push(bar(p + "fd", Math.min(Math.max(4 + Math.round(target * 63 / 100), 4), 67), 14, 1, 2, "#FFD21AFF", 5));
+els.push(bar(p + "fd", px(target), 14, 1, 2, "#FFD21AFF", 5));
+if (from >= 0 && from <= 100) els.push(bar(p + "fc", px(from), 14, 1, 2, "#FFD21AFF", 5));
 }
 }
-els.push(bar(p + "b", Math.min(Math.max(bx - 1, 4), 66), 14, 2, 2, "#FF7A1AFF", 6));
+els.push(bar(p + "b", Math.min(Math.max(bx, 4), 67), 15, 1, 1, "#FF7A1AFF", 6));    // the ball: one orange dot on the field
 }
 const PLATE_MS = 90;                // from the request that brings the plate down to the one that makes the change
 let plateN = 0;
