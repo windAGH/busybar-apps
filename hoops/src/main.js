@@ -20,6 +20,7 @@ const D = {
   "card": 300,
   "dg": {"c":[[6,9,11,13,9,9,6],[2,6,10,2,2,2,15],[6,9,1,2,4,8,15],[6,9,1,6,1,9,6],[3,5,5,9,9,15,1],[15,8,8,14,1,1,14],[6,9,8,14,9,9,6],[15,1,2,2,4,4,4],[6,9,9,6,9,9,6],[6,9,9,7,1,9,6]],"n":[[14,17,19,21,25,17,14],[4,12,20,4,4,4,31],[14,17,1,6,8,16,31],[14,17,1,6,1,17,14],[6,10,10,18,18,31,2],[31,16,16,30,1,1,30],[14,17,16,30,17,17,14],[31,1,2,4,4,8,8],[14,17,17,14,17,17,14],[14,17,17,15,1,17,14]],"one":[1,3,1,1,1,1,1]},
   "espn": {"ATL":"atl","BKN":"bkn","BOS":"bos","CHA":"cha","CHI":"chi","CLE":"cle","DAL":"dal","DEN":"den","DET":"det","GSW":"gs","HOU":"hou","IND":"ind","LAC":"lac","LAL":"lal","MEM":"mem","MIA":"mia","MIL":"mil","MIN":"min","NOP":"no","NYK":"ny","OKC":"okc","ORL":"orl","PHI":"phi","PHX":"phx","POR":"por","SAC":"sac","SAS":"sa","TOR":"tor","UTA":"utah","WAS":"wsh"},
+  "ink": {"ATL":"#FDB927","BKN":"#C8CAD0","BOS":"#3ADA76","CHA":"#7A45D8","CHI":"#E3314D","CLE":"#FDBB30","DAL":"#B8C4D0","DEN":"#FEC524","DET":"#E13245","GSW":"#FFC72C","HOU":"#C4CED4","IND":"#4367D0","LAC":"#E13245","LAL":"#7A45D8","MEM":"#F6B51E","MIA":"#F9A01B","MIL":"#EEE1C6","MIN":"#93DD36","NOP":"#D8B46A","NYK":"#FF7A1A","OKC":"#FF5A2A","ORL":"#C4CED4","PHI":"#EE2557","PHX":"#FF6A1A","POR":"#E03A3E","SAC":"#9AA6B2","SAS":"#C4CED4","TOR":"#C8A45C","UTA":"#6CAEDF","WAS":"#E92B48"},
   "line": {"ATL":"#E0283C","BKN":"#565B66","BOS":"#1E9E4E","CHA":"#12A5B8","CHI":"#DC1E3C","CLE":"#A81E4A","DAL":"#2A6BE0","DEN":"#2A4AA8","DET":"#2A50D0","GSW":"#2A55C8","HOU":"#E0183C","IND":"#FDBB30","LAC":"#2A4AA8","LAL":"#FDB927","MEM":"#5D82D0","MIA":"#B8183C","MIL":"#2C7A4B","MIN":"#2A66B0","NOP":"#27408F","NYK":"#1F6FE0","OKC":"#1A8CE0","ORL":"#1F6AE0","PHI":"#2A5FE8","PHX":"#6A3FD0","POR":"#E03A3E","SAC":"#7A45D8","SAS":"#C4CED4","TOR":"#D81E44","UTA":"#6A45D0","WAS":"#27408F"},
   "normal": {" ":4,"'":1,"-":3,"0":5,"1":5,"2":5,"3":5,"4":5,"5":5,"6":5,"7":5,"8":5,"9":5,"A":5,"B":5,"C":5,"D":5,"E":5,"F":5,"G":5,"H":5,"I":3,"J":4,"K":5,"L":4,"M":7,"N":5,"O":5,"P":5,"Q":5,"R":5,"S":5,"T":5,"U":5,"V":5,"W":7,"X":5,"Y":5,"Z":5},
   "plate": {"ATL":"#E0283C","BKN":"#565B66","BOS":"#106B40","CHA":"#7A45D8","CHI":"#DC1E3C","CLE":"#A81E4A","DAL":"#2A6BE0","DEN":"#2A4AA8","DET":"#2A50D0","GSW":"#2A55C8","HOU":"#E0183C","IND":"#2A4AA8","LAC":"#2A4AA8","LAL":"#7A45D8","MEM":"#3B498D","MIA":"#B8183C","MIL":"#2C7A4B","MIN":"#2A66B0","NOP":"#27408F","NYK":"#1F6FE0","OKC":"#0C4797","ORL":"#1F6AE0","PHI":"#2A5FE8","PHX":"#6A3FD0","POR":"#E03A3E","SAC":"#7A45D8","SAS":"#3A3D44","TOR":"#D81E44","UTA":"#6A45D0","WAS":"#27408F"},
@@ -928,7 +929,7 @@ function codeOf(c) {
 
 const lead = (g) => (g.hs > g.as ? "home" : g.as > g.hs ? "away" : null);
 let pendingSign = null;             // { kind, side, text, rank }: waits for the page loop
-const RANK = { three: 1, lead: 2, run: 3, ot: 4, final: 5 };
+const RANK = { two: 0, three: 1, lead: 2, run: 3, ot: 4, final: 5 };
 
 function wantSign(g, kind, side, text, who) {
   if (!signsOn || g.id !== mainId) return;
@@ -994,11 +995,24 @@ async function loadGame(id) {
   const fresh = !(same && before.playKey === g.playKey);
   g.playAt = fresh ? g.at : before.playAt;       // when this play was first seen, and the clock then
   g.playClock = fresh ? g.clock : before.playClock;
+  g.clockSince = same && before.clock === g.clock ? before.clockSince : g.at;   // since when the feed's clock stands
   // The timeout stays the feed's last play until the next play comes, long after the game has gone on: once the
   // clock has moved from where it stood when the timeout was called, the timeout is over.
   if (g.timeout_by && g.clock !== g.playClock) g.timeout_by = null;
   setTick(g, before);                            // from where the shown clock counts down to this look's value
   setBall(g, same ? before : null, fresh, lp, lastBy);       // who has the ball, as far as the last play tells
+  // the play in one word over the clock, for WORD_MS from when it came (playWord); "+2" / "+3" with the shooter's
+  // card (wantSign "two") when the feed's last play is the basket itself
+  const word = fresh && g.state === "in" ? playWord(g.last, String(lp.text || ""), lp.scoreValue) : null;
+  // (a play the feed rewrites comes again as fresh: its word again only if it says something else now, its card never)
+  const told = same && before.wordPlay === g.play && before.word === word && before.wordBy === lastBy;
+  if (word && lastBy && !told) { g.word = word; g.wordBy = lastBy; g.wordAt = g.at; g.wordPlay = g.play; }
+  else if (same) { g.word = before.word; g.wordBy = before.wordBy; g.wordAt = before.wordAt; g.wordPlay = before.wordPlay; }
+  g.cardPlay = same ? before.cardPlay : "";
+  if (fresh && same && word && lastBy && g.cardPlay !== g.play && lp.scoreValue === 2 && / makes /.test(String(lp.text || ""))) {
+    g.cardPlay = g.play;
+    wantSign(g, "two", lastBy, "+2", shooter(lp, by));
+  }
   if (before) {                                  // what only a second look can tell: runs, changes of lead, signs
     g.to_a = before.to_a; g.to_h = before.to_h; g.foul_a = before.foul_a; g.foul_h = before.foul_h;
     g.bonus_a = before.bonus_a; g.bonus_h = before.bonus_h;
@@ -1125,7 +1139,7 @@ function startReady() {
 // ---------- who has the ball ----------
 // The feed does not say who has the ball; it gives the last play, and whose it was, and the score. Several plays often
 // come in at once (a dunk, a timeout and four substitutions, all at the same second), and only the last one is in the
-// feed: so the score is read first - when exactly one side's has gone up since the last look, the other side brings
+// feed: so the score is read first - when exactly one side's has gone up by a basket (2 or more) since the last look, the other side brings
 // the ball in - and then the last play, if it is new and tells anything:
 //   a basket, or the last free throw made         -> the other team brings the ball in
 //   a rebound (defensive or offensive), a steal    -> the team that got it
@@ -1161,6 +1175,26 @@ function ballAfter(type, said, scoreValue, by) {
   return null;
 }
 
+/** A play in one word for the middle (the bar's small letters, at most 18 pixels: as wide as "Delay"), or null for
+ *  one that says nothing to watch (a substitution, a timeout - that has its own T/O -, the end of a period ...). */
+const WORD_MS = 3000;
+function playWord(type, said, scoreValue) {
+  const made = / makes /.test(said) || (scoreValue > 0 && !/ misses /.test(said));
+  if (/free throw/i.test(type)) return made ? "+1" : "Miss";
+  if (/ blocks /.test(said)) return "Block";
+  if (made && scoreValue >= 2) return "+" + scoreValue;
+  if (/ misses /.test(said)) return "Miss";
+  if (/^no turnover/i.test(type)) return null;
+  if (/rebound/i.test(type)) return /team/i.test(said) ? null : "Reb";
+  if (/steal/i.test(type)) return "Steal";
+  if (/turnover|traveling/i.test(type)) return "TOV";
+  if (/technical/i.test(type)) return "Tech";
+  if (/foul|charge/i.test(type)) return "Foul";
+  if (/violation|goaltending/i.test(type)) return "Viol";
+  if (/jump ball/i.test(type)) return "Jump";
+  return null;
+}
+
 /** The play's number in the game ("401910046573" -> 573), or -1. */
 function playSeq(g) {
   const n = Number(String(g.play).slice(String(g.id).length));
@@ -1173,8 +1207,14 @@ function setBall(g, before, fresh, lp, lastBy) {
   if (g.state !== "in") return;
   if (before) {
     const da = g.as - before.as, dh = g.hs - before.hs;
-    if (da > 0 && dh <= 0) g.ball = "home";
-    else if (dh > 0 && da <= 0) g.ball = "away";
+    // a basket (two points or more; one is a free throw, and after the first of two the shooters keep the ball: the
+    // free throw's own play decides that). The score often comes before its play (seen live, 28 Nov 2026): the ball's
+    // time then counts from this look, not from the last play seen - else a possession that took long had used it up
+    // already and the line stayed in both colours after the basket
+    if ((da >= 2 && dh <= 0) || (dh >= 2 && da <= 0)) {
+      g.ball = da > 0 ? "home" : "away";
+      g.playAt = g.at; g.playClock = g.clock;
+    }
   }
   if (!fresh) return;
   const b = ballAfter(g.last, String(lp.text || ""), lp.scoreValue, lastBy);
@@ -1208,9 +1248,13 @@ async function lookBack(g) {
   }
 }
 
-/** Whose colour the bottom line has at this moment: "a" / "h" (that team has the ball), "" (nobody is lastKnown to). */
+/** Whose colour the bottom line has at this moment: "a" / "h" (that team has the ball, the light runs), "" (both
+ *  colours, still). Only while the game clock runs (the author's rule, 28 Nov 2026): at a whistle, a free throw, a
+ *  timeout, a break - and whenever the feed's clock has stood longer than STAND_MS (it moves every ten seconds or so
+ *  while it runs) - the line stands in both colours. */
+const STAND_MS = 16000;
 function ballKey(g) {
-  if (g.timeout_by || inBreak(g) || !g.ball) return "";
+  if (!g.ball || clockStands(g) || Date.now() - (g.clockSince || 0) > STAND_MS) return "";
   const from = clockTenths(g.playClock), shown = clockShown(g);
   if (from !== null && shown !== null ? from - shown > BALL_RUN : Date.now() - g.playAt > BALL_MS) return "";
   return g.ball === "away" ? "a" : "h";
@@ -1764,7 +1808,10 @@ function middleOf(els, p, g) {
       text(p + "m2", clockText(g), "small", 36, 7, SOFT, "top_mid"));
     return;
   }
-  if (what === "run") {
+  if (g.word && now - g.wordAt < WORD_MS && !brk && !g.timeout_by) {     // the last play, in the colour of its team
+    els.push(text(p + "m1", g.word, "small", 36, 0, ((D.ink || {})[g.wordBy === "away" ? g.away : g.home] || "#ECEEF2") + "FF", "top_mid"),
+      text(p + "m2", clockText(g), "small", 36, 7, SOFT, "top_mid"));
+  } else if (what === "run") {
     els.push(text(p + "m1", g.run === "away" ? g.away : g.home, "small", 36, 0, WHITE, "top_mid"),
       text(p + "m2", g.runPts + "-0", "small", 36, 7, WARN, "top_mid"));
   } else if (what === "foul") {                  // away - home, like the strip; yellow = the other side shoots
@@ -1965,7 +2012,7 @@ const WHO_AFTER = 700, WHO_STAY = 1500;         // ms the word stands before the
  *  small letters: one in two parts (GILGEOUS-ALEXANDER) goes on two lines beside the number; one long word
  *  (ANTETOKOUNMPO) gets the whole width of the bottom line, under a smaller number and the word; and if that is
  *  not enough either, letters go from its end. */
-function whoEls(who, shade) {
+function whoEls(who, shade, tag) {
   const els = [];
   const line = (id, str, font, x, y, colour) => {
     els.push({ id: id + "s", type: "text", text: str, font: font, x: x + 1, y: y + 1, align: "top_left", color: shade,
@@ -1981,11 +2028,16 @@ function whoEls(who, shade) {
     return wn + 10;
   };
   let name = who.name;
-  const xl = who.num ? textWidth(who.num, "extra_large") + 10 : 3, room = 70 - xl;
+  const xl = who.num ? textWidth(who.num, "extra_large") + 10 : 3;
+  // a tag ("+2") at the right end takes its room from the name's: in a smaller font if need be - but only while the
+  // name still goes on one line that way; else the name keeps all the room and the tag is left out
+  if (tag && name && smallWidth(name) > 70 - xl - textWidth(tag, "bold") - 4) tag = "";
+  const room = 70 - xl - (tag ? textWidth(tag, "bold") + 4 : 0);
   const font = textWidth(name, "bold") <= room ? "bold" : textWidth(name, "normal") <= room ? "normal" : "small";
   if (!name || smallWidth(name) <= room) {       // one line beside the number
     const x = patch("extra_large", 14, 1);
     if (name) line("zz_w2", name, font, x, font === "small" ? 3 : 2);
+    if (tag && (name ? x + textWidth(name, font) : x) + 4 + textWidth(tag, "bold") <= 70) line("zz_w4", tag, "bold", 70 - textWidth(tag, "bold"), 2, WARN);
     return els;
   }
   let cut = -1;                                  // two lines: at the last hyphen or space that leaves both parts short enough
@@ -2005,7 +2057,43 @@ function whoEls(who, shade) {
   return els;
 }
 
+/** A basket of two: no sign, only the shooter's card - the plate in the team's colour behind a hit of white
+ *  (sign_who), his number and name, "+2" where there is room - for TWO_STAY, then the blind like every sign. Only
+ *  when the feed has named him. */
+const TWO_STAY = 1800, TWO_GAP = 6000;
+async function playCard(s, g) {
+  const team = s.side === "home" ? g.home : g.away;
+  const shade = (D.shade[team] || "#101018") + "FF";
+  const plate = [{ id: "zz_s0", type: "rectangle", x: 0, y: 0, width: 72, height: 16, fill: "solid",
+    fill_colors: [(D.plate[team] || "#4A5060") + "FF"], border_width: 0, timeout: T, z_index: SIGN_Z }];
+  let who;
+  try {
+    who = whoEls(s.who, shade, s.text);
+  } catch (err) {
+    return;                                      // no card rather than a wrong one
+  }
+  const all = plate.concat(who);
+  busy = true;
+  try {
+    await post(all.map((el) => wire(el, OFF, 0)));
+    await post(['{"id":"zz_s8","type":"animation","path":"animations/sign_who.anim","x":0,"y":0,"align":"top_left",' +
+      '"loop":false,"section":"default","timeout":20,"z_index":' + (SIGN_Z + 4) + "}"]);
+    await post(plate.map((el) => wire(el)));
+    await post(who.map((el) => wire(el)));
+    await sleep(TWO_STAY);
+    await post([cardAnim("zz_c1", "roll_up_in", 0)]);
+    await sleep(D.roll - 30);
+    await call("DELETE", "display/draw", JSON.stringify({ application_name: APP, element_ids: all.map((el) => el.id).concat(["zz_s8"]) }));
+    await post([cardAnim("zz_c2", "roll_up_out", 0), cardAnim("zz_c1", "roll_up_in", OFF)]);
+    await sleep(D.roll + 50);
+    await call("DELETE", "display/draw", JSON.stringify({ application_name: APP, element_ids: ["zz_c1", "zz_c2"] }));
+  } finally {
+    busy = false;
+  }
+}
+
 async function playSign(s, g) {
+  if (s.kind === "two") return playCard(s, g);
   const team = s.side === "home" ? g.home : s.side === "away" ? g.away : null;
   const name = s.kind === "run" ? "run_" + s.side[0] : s.kind;
   const plate = [], words = [];
@@ -2228,8 +2316,9 @@ async function hoopsPage(p, enter) {
         if (pendingSign) {                       // a sign: only over the game the app stays on, and not too often
           const s = pendingSign;
           pendingSign = null;
-          const due = s.rank >= RANK.ot || t0 - signAt >= SIGN_GAP;
-          if (due && game && s.id === game.id && !tour && t0 - s.at < 30000) {
+          const two = s.kind === "two";          // a two's card: only with the shooter's name, at once or not at all
+          const due = s.rank >= RANK.ot || t0 - signAt >= (two ? TWO_GAP : SIGN_GAP);
+          if (due && game && s.id === game.id && !tour && t0 - s.at < (two ? 6000 : 30000) && (!two || (s.who && D.sign.who))) {
             signAt = t0;
             await show(lift(gameEls(game, pp), pp, z));      // the new score is there when the sign has gone
             drawn = game;
