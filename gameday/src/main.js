@@ -1315,7 +1315,7 @@ els.push(bar(p + "fd", px(target), 14, 1, 2, "#FFD21AFF", 5));
 if (from >= 0 && from <= 100) els.push(bar(p + "fc", px(from), 14, 1, 2, "#FFD21AFF", 5));
 }
 }
-els.push(bar(p + "b", Math.min(Math.max(bx, 4), 67), 15, 1, 1, "#FF7A1AFF", 6));    // the ball: one orange dot on the field
+els.push(bar(p + "b", Math.min(Math.max(bx, 4), 67), 14, 1, 1, "#FF7A1AFF", 6));    // the ball: one orange dot, just above the grass
 }
 const PLATE_MS = 90;                // from the request that brings the plate down to the one that makes the change
 let plateN = 0;
