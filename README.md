@@ -37,7 +37,7 @@ The song playing on your Mac (Spotify, Apple Music, QQ Music, NetEase, a browser
 
 ![Gameday: ten of its screens](gameday/preview.png)
 
-One NFL game at a time as a strip: both teams, the score, the quarter and a clock that ticks between looks, the ball on the field along the bottom, timeouts, down and distance, and signs for touchdowns, field goals, turnovers and sacks with the player's number and name. The game on show is looked at every 5 seconds. [More about Gameday](gameday/)
+One NFL game at a time as a strip: both teams, the score, the quarter and a clock that ticks between looks, the ball on the field along the bottom, timeouts, down and distance, and signs for touchdowns, field goals, turnovers and sacks with the player's number and name. The game on show is looked at every 2 seconds. [More about Gameday](gameday/)
 
 ## Hoops
 

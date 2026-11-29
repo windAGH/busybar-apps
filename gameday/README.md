@@ -39,7 +39,7 @@ A change applies within 10 seconds; no restart is needed.
 ## Data and privacy
 
 - Scores come from ESPN's public scoreboard endpoints (site.api.espn.com, site.web.api.espn.com and sports.core.api.espn.com), read by the bar itself over Wi-Fi. They are unofficial, need no key or account, and can change without notice. Live numbers run 10 to 30 seconds behind the stadium.
-- The app looks at the game on show every 5 seconds, at the others less often. Between two looks the game clock counts down by itself, never past the value last received, so it can run a few seconds late. A sign is never made up, but one can be missing.
+- The app looks at the game on show every 2 seconds, at the others less often. Between two looks the game clock counts down by itself, never past the value last received, so it can run a few seconds late. A sign is never made up, but one can be missing.
 - The app sends no personal data, only plain requests for the games. On the bar it keeps two small files: the week's list of games and a count of failed requests.
 - This app is not affiliated with or endorsed by the NFL, its teams or ESPN. Team names, letters and marks are used only to say who is playing and belong to their owners.
 

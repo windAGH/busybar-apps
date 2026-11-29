@@ -842,7 +842,7 @@ return TEAMS.indexOf(g.away) !== -1 || TEAMS.indexOf(g.home) !== -1;
 function goodFor(g) {
 if (g.state === "in") {
 if (!scoresUp) return 30000;
-if (g.id === mainId || g.id === onScreen) return 5000;       // the game on show: every five seconds
+if (g.id === mainId || g.id === onScreen) return 2000;       // the game on show: every two seconds
 const main = games.get(mainId);
 return main && main.state === "in" ? 60000 : 8000;
 }
@@ -917,7 +917,7 @@ const id = staleGame(now);
 if (!id) return seasonFeed(now);               // no game needs a look: is the season over?
 fetched.set(id, { at: (fetched.get(id) || { at: 0 }).at, hold: 0 });
 await loadGame(id);
-fetched.set(id, { at: id === mainId || id === onScreen ? Math.max(now, Date.now() - 3000) : Date.now(), hold: 0 });
+fetched.set(id, { at: id === mainId || id === onScreen ? Math.max(now, Date.now() - 1000) : Date.now(), hold: 0 });
 return true;
 });
 const CHAMP_MS = 30 * 86400000;
