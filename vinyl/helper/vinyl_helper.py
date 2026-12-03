@@ -427,9 +427,46 @@ def look_apps():
     return paused or {"kind": "none"}
 
 
+# A song paused for long falls out of macOS's Now Playing (Spotify's after about a day): macOS then says "nothing",
+# though the player still holds the song and a press of play would go on with it. So when macOS says nothing, the
+# music players are asked themselves (at most every ten seconds - they answer slowly); a paused song found that way is
+# shown, and play / pause for it goes to that player directly (macOS's command would reach nobody).
+asleep = {"at": 0.0, "found": None}
+
+
+def asleep_song(now):
+    if now - asleep["at"] >= 10.0:
+        asleep["at"], asleep["found"] = now, None
+        apps = running()
+        for app in MUSIC_APPS:
+            if app in apps:
+                found = music(app)
+                if found:
+                    asleep["found"] = found
+                    break
+    return dict(asleep["found"]) if asleep["found"] else None
+
+
 def look():
     found = None if system_works is False else look_system()
-    return found if found is not None else look_apps()
+    if found is None:
+        return look_apps()
+    if found["kind"] == "none":
+        return asleep_song(time.time()) or found
+    asleep["found"] = None
+    return found
+
+
+def app_command(app, word):
+    """play / pause / toggle sent to the player itself (Spotify or Music), for a song macOS has let go of."""
+    verb = {"play": "play", "pause": "pause", "toggle": "playpause"}.get(word)
+    if not verb or app not in MUSIC_APPS:
+        return False
+    try:
+        return subprocess.run(["/usr/bin/osascript", "-e", 'tell application "%s" to %s' % (app, verb)],
+                              capture_output=True, timeout=4).returncode == 0
+    except Exception:
+        return False
 
 
 # --fake: no application is looked at. Two songs that do not exist play in turn, and what the bar asks for (pause,
@@ -956,7 +993,12 @@ def act(cmd, pretend, world):
             return bool(world)
         with Shared.lock:
             foretell(what)
-        done = player_command(what)
+        sleeping = asleep["found"]
+        if sleeping:                                  # (macOS has let go of the song: the player itself is told)
+            done = app_command(sleeping["app"], what)
+            asleep["at"] = 0.0                        # (and looked at again at once)
+        else:
+            done = player_command(what)
         if not done:
             with Shared.lock:
                 Shared.told = None                    # (it could not be sent: the next look says how things are)
