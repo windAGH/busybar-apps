@@ -18,6 +18,7 @@ const D = {
   "name": "Tailgate",
   "bold": {" ":4,"'":1,"+":6,"-":3,".":2,"0":6,"1":6,"2":6,"3":6,"4":6,"5":6,"6":6,"7":6,"8":6,"9":6,"A":6,"B":6,"C":6,"D":6,"E":5,"F":5,"G":6,"H":6,"I":4,"J":5,"K":6,"L":5,"M":9,"N":7,"O":6,"P":6,"Q":6,"R":6,"S":6,"T":6,"U":6,"V":7,"W":10,"X":6,"Y":6,"Z":6},
   "card": 300,
+  "cd": {"r":[[62,127,99,99,99,99,99,99,99,127,62],[6,14,30,6,6,6,6,6,6,31,31],[62,127,99,3,7,30,56,112,96,127,127],[62,127,99,3,30,30,3,3,99,127,62],[6,14,30,54,102,102,127,127,6,6,6],[127,127,96,96,126,127,3,3,99,127,62],[62,127,99,96,126,127,99,99,99,127,62],[127,127,3,6,6,12,12,24,24,24,24],[62,127,99,99,62,127,99,99,99,127,62],[62,127,99,99,99,127,63,3,99,127,62]],"t":["#FFF4DE","#FEF1D6","#FEECCB","#FDE6BF","#FCDFB0","#FBD8A1","#F9D191","#F8C980","#F7C16E","#F5B95B","#F4B048"],"w":[7,5,7,7,7,7,7,7,7,7]},
   "halftime": 20,
   "ink": {"AAMU":"#FFFFFF","ACU":"#CBCDCD","AF":"#FFFFFF","AKR":"#C5B783","ALA":"#FFFFFF","ALCN":"#CA47E1","ALST":"#FFFFFF","APP":"#E1C247","APSU":"#C8CDD2","ARIZ":"#E1476D","ARK":"#FFFFFF","ARMY":"#D3BC8D","ARST":"#E14765","ASU":"#E1B847","AUB":"#E17847","BALL":"#FFFFFF","BAY":"#E1B147","BC":"#D55366","BCU":"#E1B247","BGSU":"#E17847","BOIS":"#E17247","BRWN":"#E14760","BRY":"#BFA069","BTLR":"#47B7E1","BUCK":"#E18947","BUF":"#4792E1","BYU":"#FFFFFF","CAL":"#FFC72C","CAM":"#E18847","CARK":"#C9CCCF","CCSU":"#477CE0","CCU":"#47DEE1","CHSO":"#DED090","CHST":"#47E1B8","CIN":"#FFFFFF","CIT":"#7BADD3","CLEM":"#E18747","CLT":"#FFFFFF","CMU":"#FFC82E","COLG":"#FFFFFF","COLO":"#CFB87C","COLU":"#9BCBEB","CONN":"#FFFFFF","COR":"#FFFFFF","CP":"#FFFFFF","CSU":"#C8C372","DART":"#47E1A2","DAV":"#E14747","DAY":"#FFFFFF","DEL":"#E1C647","DRKE":"#479FE1","DSU":"#E14751","DUKE":"#FFFFFF","DUQ":"#FFFFFF","ECU":"#FDC82F","EIU":"#479FE1","EKU":"#FFFFFF","ELON":"#BEA66A","EMU":"#FFFFFF","ETAM":"#FFC72C","ETSU":"#FFC72C","EWU":"#FFFFFF","FAMU":"#47E18E","FAU":"#FFFFFF","FIU":"#D5A853","FLA":"#E16747","FOR":"#FFFFFF","FRES":"#FFFFFF","FSU":"#C3657B","FUR":"#955FC9","GASO":"#FFFFFF","GAST":"#FFFFFF","GRAM":"#E1C447","GT":"#FFFFFF","GTWN":"#574FD9","GWEB":"#DD4B5A","HAMP":"#47A3E1","HARV":"#FFFFFF","HAW":"#47E1A8","HC":"#FFFFFF","HCU":"#4799E1","HOU":"#FFFFFF","HOW":"#E1475D","IDHO":"#E1B947","IDST":"#E18847","ILL":"#E17E47","ILST":"#E14758","INST":"#47ADE1","IOWA":"#E1C447","ISU":"#F1BE48","IU":"#FFFFFF","JKST":"#FFFFFF","JMU":"#CBB677","JXST":"#FFFFFF","KENN":"#FDBB30","KENT":"#E1B747","KSU":"#E2E3E4","KU":"#478AE1","LAF":"#AB9B7D","LAM":"#E14758","LEH":"#B79F71","LIB":"#DF494E","LIN":"#B8A770","LIU":"#69B3E7","LOU":"#FFFFFF","LSU":"#E1C147","LT":"#D4545B","M-OH":"#FFFFFF","MASS":"#FFFFFF","MCN":"#4798E1","MD":"#FFFFFF","ME":"#6CACE4","MEM":"#CCCCCC","MER":"#FF7F29","MERC":"#C8CDD2","MIA":"#E18347","MICH":"#E1C147","MINN":"#FFCC33","MISS":"#E14758","MIZ":"#E1B447","MONM":"#C8CDD2","MONT":"#CCCCCC","MORE":"#E1C847","MORG":"#4798E1","MOST":"#FFFFFF","MRMK":"#E1B247","MRSH":"#47E17F","MRST":"#E14760","MSST":"#FFFFFF","MSU":"#FFFFFF","MTST":"#C19C67","MTSU":"#4794E1","MUR":"#E1B747","MVSU":"#D94F55","NAU":"#E1C647","NAVY":"#B5A67C","NCAT":"#E1B047","NCCU":"#FFFFFF","NCSU":"#FFFFFF","ND":"#E1BB47","NDSU":"#47E1B4","NEB":"#E1475C","NEV":"#C9CDCF","NHVN":"#FFFFFF","NICH":"#E14761","NIU":"#E14760","NMSU":"#FFFFFF","NORF":"#E1B247","NU":"#FFFFFF","NWST":"#7A5DCB","ODU":"#FFFFFF","OHIO":"#FFFFFF","OKST":"#E17F47","ORE":"#D9D9D9","ORST":"#E17447","OSU":"#C8CBD0","OU":"#FFFFFF","PENN":"#FFFFFF","PITT":"#E1B147","PRES":"#4781E0","PRIN":"#E18147","PRST":"#EBEBEB","PSU":"#FFFFFF","PUR":"#CEB888","PV":"#955FC9","RICE":"#FFFFFF","RICH":"#E14752","RMU":"#DE4959","RUTG":"#FFFFFF","SAC":"#CDB97D","SAM":"#FFFFFF","SC":"#E14754","SCST":"#4787E1","SDAK":"#E1476E","SDST":"#E1C547","SDSU":"#E1475E","SELA":"#64C482","SEMO":"#E14760","SFA":"#FFFFFF","SHSU":"#FFFFFF","SHU":"#E1476E","SIU":"#FFFFFF","SJSU":"#E1B147","SMU":"#5E75CA","SOU":"#58B6E7","STAN":"#FFFFFF","STBK":"#C8CDD2","STET":"#47E1B4","STMN":"#FFFFFF","STO":"#C8CDD2","SUU":"#E1474C","SYR":"#E16247","TA&M":"#FFFFFF","TAR":"#FFFFFF","TCU":"#FFFFFF","TEM":"#FFFFFF","TENN":"#E19547","TEX":"#E18D47","TLSA":"#D0B787","TNST":"#FFFFFF","TNTC":"#FFFFFF","TOL":"#FFFFFF","TOW":"#FFC229","TROY":"#FFFFFF","TTU":"#FFFFFF","TULN":"#47E1B1","TXSO":"#C9CDCF","TXST":"#B59B73","UAB":"#5BCD88","UALB":"#C9CDCF","UAPB":"#E1B947","UCD":"#CBCCCD","UCF":"#B8A670","UCLA":"#5185D7","UGA":"#FFFFFF","UIW":"#E14760","UK":"#FFFFFF","UL":"#FFFFFF","ULM":"#E1B447","UNA":"#FFFFFF","UNC":"#FFFFFF","UNCO":"#FFFFFF","UND":"#CCCDCB","UNH":"#4795E1","UNI":"#E1C247","UNLV":"#CDCBCB","UNM":"#CACCCE","UNT":"#FFFFFF","URI":"#5AB3E8","USA":"#477DE1","USC":"#FFC72C","USD":"#75BEE9","USF":"#47E1B1","USM":"#FFC72C","USU":"#FFFFFF","UTAH":"#FFFFFF","UTC":"#E1B647","UTEP":"#FFFFFF","UTM":"#FFFFFF","UTSA":"#E17147","UTU":"#FFFFFF","UVA":"#E16747","UWF":"#4797E1","VAL":"#E19F47","VAN":"#FFFFFF","VILL":"#47BBE1","VMI":"#E1475F","VT":"#E16747","W&M":"#FFFFFF","WAG":"#C9CDCF","WAKE":"#CEB888","WASH":"#8460C7","WCU":"#FFFFFF","WEB":"#FFFFFF","WGA":"#E1474C","WIS":"#FFFFFF","WIU":"#E1BF47","WKU":"#FFFFFF","WMU":"#CB895D","WOF":"#F0F0F0","WSU":"#FFFFFF","WVU":"#E1B747","WYO":"#E1B747","YALE":"#FFFFFF","YSU":"#E1475D"},
   "league": "college-football",
@@ -1599,16 +1600,27 @@ function seasonEls(g, p) {
 /** The days to the next season (12/04): the number large in warm white, "DAYS TO / KICKOFF" beside it, over a
  *  dark night with lights glowing in from the top corners and a little grass (animations/season.anim). */
 function countdownEls(p, days, what) {
+  // 12/05: our own upright digits (D.cd), exactly as tall as the two lines of words beside them - rows 2-12 - with
+  // no offset shadow: the bar's extra_large digits sat a row high and their shadow made them look crooked.
   days = Math.max(1, days);
-  const num = String(days), one = days === 1 ? "DAY TO" : "DAYS TO";
-  const nw = textWidth(num, "extra_large"), tw = Math.max(smallWidth(one), smallWidth(what));
-  const x0 = 36 - ((nw + 5 + tw) >> 1), x1 = x0 + nw + 5;
+  const num = String(days), one = days === 1 ? "DAY TO" : "DAYS TO", keys = "abcdefghijk";
+  const lines = ["", "", "", "", "", "", "", "", "", "", ""];
+  for (let i = 0; i < num.length; i++) {
+    const d = num.charCodeAt(i) - 48, w = D.cd.w[d], glyph = D.cd.r[d];
+    for (let y = 0; y < 11; y++) {
+      for (let x = w - 1; x >= 0; x--) lines[y] += glyph[y] >> x & 1 ? keys[y] : ".";
+      if (i < num.length - 1) lines[y] += ".";
+    }
+  }
+  const nw = lines[0].length, tw = Math.max(smallWidth(one), smallWidth(what));
+  const x0 = 36 - ((nw + 4 + tw) >> 1), x1 = x0 + nw + 4;
+  let data = "! XPM2\n" + nw + " 11 12 1\n. c none\n";
+  for (let y = 0; y < 11; y++) data += keys[y] + " c " + D.cd.t[y] + "\n";
   return [{ id: p + "bg", type: "animation", path: "animations/season.anim", x: 0, y: 0, align: "top_left", loop: true,
     section: "default", timeout: STILL, z_index: 0, _w: 72, _solid: true },
-  text(p + "m0", num, "extra_large", x0 + 1, 2, "#2A1A08FF", "top_left", 2),
-  text(p + "m1", num, "extra_large", x0, 1, "#FFE6C2FF", "top_left", 3),
-  text(p + "m2", one, "small", x1, 2, "#C9D4E4FF", "top_left", 3),
-  text(p + "m3", what, "small", x1, 8, WHITE, "top_left", 3)];
+  { id: p + "m1", type: "xpmbitmap", x: x0, y: 2, align: "top_left", timeout: STILL, z_index: 3, data: data + lines.join("\n") },
+  text(p + "m2", one, "small", x1, 0, "#C9D4E4FF", "top_left", 3),
+  text(p + "m3", what, "small", x1, 6, WHITE, "top_left", 3)];
 }
 
 function allGames() {

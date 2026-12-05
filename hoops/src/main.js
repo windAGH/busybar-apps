@@ -18,6 +18,7 @@ const D = {
   "alias": {"GS":"GSW","NO":"NOP","NY":"NYK","SA":"SAS","UTAH":"UTA","WSH":"WAS"},
   "bold": {" ":4,"'":1,"+":6,"-":3,".":2,"0":6,"1":6,"2":6,"3":6,"4":6,"5":6,"6":6,"7":6,"8":6,"9":6,"A":6,"B":6,"C":6,"D":6,"E":5,"F":5,"G":6,"H":6,"I":4,"J":5,"K":6,"L":5,"M":9,"N":7,"O":6,"P":6,"Q":6,"R":6,"S":6,"T":6,"U":6,"V":7,"W":10,"X":6,"Y":6,"Z":6},
   "card": 300,
+  "cd": {"r":[[62,127,99,99,99,99,99,99,99,127,62],[6,14,30,6,6,6,6,6,6,31,31],[62,127,99,3,7,30,56,112,96,127,127],[62,127,99,3,30,30,3,3,99,127,62],[6,14,30,54,102,102,127,127,6,6,6],[127,127,96,96,126,127,3,3,99,127,62],[62,127,99,96,126,127,99,99,99,127,62],[127,127,3,6,6,12,12,24,24,24,24],[62,127,99,99,62,127,99,99,99,127,62],[62,127,99,99,99,127,63,3,99,127,62]],"t":["#FFF4DE","#FEF1D6","#FEECCB","#FDE6BF","#FCDFB0","#FBD8A1","#F9D191","#F8C980","#F7C16E","#F5B95B","#F4B048"],"w":[7,5,7,7,7,7,7,7,7,7]},
   "dg": {"c":[[6,9,11,13,9,9,6],[2,6,10,2,2,2,15],[6,9,1,2,4,8,15],[6,9,1,6,1,9,6],[3,5,5,9,9,15,1],[15,8,8,14,1,1,14],[6,9,8,14,9,9,6],[15,1,2,2,4,4,4],[6,9,9,6,9,9,6],[6,9,9,7,1,9,6]],"n":[[14,17,19,21,25,17,14],[4,12,20,4,4,4,31],[14,17,1,6,8,16,31],[14,17,1,6,1,17,14],[6,10,10,18,18,31,2],[31,16,16,30,1,1,30],[14,17,16,30,17,17,14],[31,1,2,4,4,8,8],[14,17,17,14,17,17,14],[14,17,17,15,1,17,14]],"one":[1,3,1,1,1,1,1]},
   "espn": {"ATL":"atl","BKN":"bkn","BOS":"bos","CHA":"cha","CHI":"chi","CLE":"cle","DAL":"dal","DEN":"den","DET":"det","GSW":"gs","HOU":"hou","IND":"ind","LAC":"lac","LAL":"lal","MEM":"mem","MIA":"mia","MIL":"mil","MIN":"min","NOP":"no","NYK":"ny","OKC":"okc","ORL":"orl","PHI":"phi","PHX":"phx","POR":"por","SAC":"sac","SAS":"sa","TOR":"tor","UTA":"utah","WAS":"wsh"},
   "ink": {"ATL":"#FDB927","BKN":"#C8CAD0","BOS":"#3ADA76","CHA":"#7A45D8","CHI":"#E3314D","CLE":"#FDBB30","DAL":"#B8C4D0","DEN":"#FEC524","DET":"#E13245","GSW":"#FFC72C","HOU":"#C4CED4","IND":"#4367D0","LAC":"#E13245","LAL":"#7A45D8","MEM":"#F6B51E","MIA":"#F9A01B","MIL":"#EEE1C6","MIN":"#93DD36","NOP":"#D8B46A","NYK":"#FF7A1A","OKC":"#FF5A2A","ORL":"#C4CED4","PHI":"#EE2557","PHX":"#FF6A1A","POR":"#E03A3E","SAC":"#9AA6B2","SAS":"#C4CED4","TOR":"#C8A45C","UTA":"#6CAEDF","WAS":"#E92B48"},
@@ -1893,16 +1894,27 @@ let champFirst = 0;                 // when the champions' banner was first show
 /** The days to the next season (12/04): the number large in warm white, "DAYS TO / TIP-OFF" beside it, over a dark
  *  arena with lights glowing in from the top corners and the warm wood of the court (animations/season.anim). */
 function countdownEls(p, days, what) {
+  // 12/05: our own upright digits (D.cd), exactly as tall as the two lines of words beside them - rows 2-12 - with
+  // no offset shadow: the bar's extra_large digits sat a row high and their shadow made them look crooked.
   days = Math.max(1, days);
-  const num = String(days), one = days === 1 ? "DAY TO" : "DAYS TO";
-  const nw = textWidth(num, "extra_large"), tw = Math.max(smallWidth(one), smallWidth(what));
-  const x0 = 36 - ((nw + 5 + tw) >> 1), x1 = x0 + nw + 5;
+  const num = String(days), one = days === 1 ? "DAY TO" : "DAYS TO", keys = "abcdefghijk";
+  const lines = ["", "", "", "", "", "", "", "", "", "", ""];
+  for (let i = 0; i < num.length; i++) {
+    const d = num.charCodeAt(i) - 48, w = D.cd.w[d], glyph = D.cd.r[d];
+    for (let y = 0; y < 11; y++) {
+      for (let x = w - 1; x >= 0; x--) lines[y] += glyph[y] >> x & 1 ? keys[y] : ".";
+      if (i < num.length - 1) lines[y] += ".";
+    }
+  }
+  const nw = lines[0].length, tw = Math.max(smallWidth(one), smallWidth(what));
+  const x0 = 36 - ((nw + 4 + tw) >> 1), x1 = x0 + nw + 4;
+  let data = "! XPM2\n" + nw + " 11 12 1\n. c none\n";
+  for (let y = 0; y < 11; y++) data += keys[y] + " c " + D.cd.t[y] + "\n";
   return [{ id: p + "bg", type: "animation", path: "animations/season.anim", x: 0, y: 0, align: "top_left", loop: true,
     section: "default", timeout: STILL, z_index: 0, _w: 72, _solid: true },
-  text(p + "m0", num, "extra_large", x0 + 1, 2, "#2A1A08FF", "top_left", 2),
-  text(p + "m1", num, "extra_large", x0, 1, "#FFE6C2FF", "top_left", 3),
-  text(p + "m2", one, "small", x1, 2, "#C9D4E4FF", "top_left", 3),
-  text(p + "m3", what, "small", x1, 8, WHITE, "top_left", 3)];
+  { id: p + "m1", type: "xpmbitmap", x: x0, y: 2, align: "top_left", timeout: STILL, z_index: 3, data: data + lines.join("\n") },
+  text(p + "m2", one, "small", x1, 0, "#C9D4E4FF", "top_left", 3),
+  text(p + "m3", what, "small", x1, 6, WHITE, "top_left", 3)];
 }
 
 /** One of the pages of the season's end (seasonItems). */
