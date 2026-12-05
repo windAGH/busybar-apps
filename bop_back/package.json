@@ -1,7 +1,7 @@
 {
   "name": "bop_back",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A rhythm game for the BUSY Bar: a little act plays a phrase, a count, then you play it back with Start.",
   "author": "Dennis Zhang",
   "license": "MIT",
