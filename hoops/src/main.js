@@ -19,7 +19,7 @@ const D = {
   "bold": {" ":4,"'":1,"+":6,"-":3,".":2,"0":6,"1":6,"2":6,"3":6,"4":6,"5":6,"6":6,"7":6,"8":6,"9":6,"A":6,"B":6,"C":6,"D":6,"E":5,"F":5,"G":6,"H":6,"I":4,"J":5,"K":6,"L":5,"M":9,"N":7,"O":6,"P":6,"Q":6,"R":6,"S":6,"T":6,"U":6,"V":7,"W":10,"X":6,"Y":6,"Z":6},
   "card": 300,
   "cd": {"r":[[62,127,99,99,99,99,99,99,99,127,62],[6,14,30,6,6,6,6,6,6,31,31],[62,127,99,3,7,30,56,112,96,127,127],[62,127,99,3,30,30,3,3,99,127,62],[6,14,30,54,102,102,127,127,6,6,6],[127,127,96,96,126,127,3,3,99,127,62],[62,127,99,96,126,127,99,99,99,127,62],[127,127,3,6,6,12,12,24,24,24,24],[62,127,99,99,62,127,99,99,99,127,62],[62,127,99,99,99,127,63,3,99,127,62]],"t":["#FFF4DE","#FEF1D6","#FEECCB","#FDE6BF","#FCDFB0","#FBD8A1","#F9D191","#F8C980","#F7C16E","#F5B95B","#F4B048"],"w":[7,5,7,7,7,7,7,7,7,7]},
-  "dg": {"c":[[6,9,11,13,9,9,6],[2,6,10,2,2,2,15],[6,9,1,2,4,8,15],[6,9,1,6,1,9,6],[3,5,5,9,9,15,1],[15,8,8,14,1,1,14],[6,9,8,14,9,9,6],[15,1,2,2,4,4,4],[6,9,9,6,9,9,6],[6,9,9,7,1,9,6]],"n":[[14,17,19,21,25,17,14],[4,12,20,4,4,4,31],[14,17,1,6,8,16,31],[14,17,1,6,1,17,14],[6,10,10,18,18,31,2],[31,16,16,30,1,1,30],[14,17,16,30,17,17,14],[31,1,2,4,4,8,8],[14,17,17,14,17,17,14],[14,17,17,15,1,17,14]],"one":[1,3,1,1,1,1,1]},
+  "dg": {"c":[[6,9,9,9,9,9,6],[4,12,4,4,4,4,14],[6,9,1,2,4,8,15],[14,1,1,6,1,1,14],[3,5,9,9,15,1,1],[15,8,14,1,1,9,6],[6,8,8,14,9,9,6],[15,1,1,2,2,4,4],[6,9,9,6,9,9,6],[6,9,9,7,1,1,6]],"n":[[14,17,19,21,25,17,14],[4,12,20,4,4,4,31],[14,17,1,6,8,16,31],[14,17,1,6,1,17,14],[6,10,10,18,18,31,2],[31,16,16,30,1,1,30],[14,17,16,30,17,17,14],[31,1,2,4,4,8,8],[14,17,17,14,17,17,14],[14,17,17,15,1,17,14]],"one":[1,3,1,1,1,1,1]},
   "espn": {"ATL":"atl","BKN":"bkn","BOS":"bos","CHA":"cha","CHI":"chi","CLE":"cle","DAL":"dal","DEN":"den","DET":"det","GSW":"gs","HOU":"hou","IND":"ind","LAC":"lac","LAL":"lal","MEM":"mem","MIA":"mia","MIL":"mil","MIN":"min","NOP":"no","NYK":"ny","OKC":"okc","ORL":"orl","PHI":"phi","PHX":"phx","POR":"por","SAC":"sac","SAS":"sa","TOR":"tor","UTA":"utah","WAS":"wsh"},
   "ink": {"ATL":"#FDB927","BKN":"#C8CAD0","BOS":"#3ADA76","CHA":"#7A45D8","CHI":"#E3314D","CLE":"#FDBB30","DAL":"#B8C4D0","DEN":"#FEC524","DET":"#E13245","GSW":"#FFC72C","HOU":"#C4CED4","IND":"#4367D0","LAC":"#E13245","LAL":"#7A45D8","MEM":"#F6B51E","MIA":"#F9A01B","MIL":"#EEE1C6","MIN":"#93DD36","NOP":"#D8B46A","NYK":"#FF7A1A","OKC":"#FF5A2A","ORL":"#C4CED4","PHI":"#EE2557","PHX":"#FF6A1A","POR":"#E03A3E","SAC":"#9AA6B2","SAS":"#C4CED4","TOR":"#C8A45C","UTA":"#6CAEDF","WAS":"#E92B48"},
   "line": {"ATL":"#E0283C","BKN":"#565B66","BOS":"#1E9E4E","CHA":"#12A5B8","CHI":"#DC1E3C","CLE":"#A81E4A","DAL":"#2A6BE0","DEN":"#2A4AA8","DET":"#2A50D0","GSW":"#2A55C8","HOU":"#E0183C","IND":"#FDBB30","LAC":"#2A4AA8","LAL":"#FDB927","MEM":"#5D82D0","MIA":"#B8183C","MIL":"#2C7A4B","MIN":"#2A66B0","NOP":"#27408F","NYK":"#1F6FE0","OKC":"#1A8CE0","ORL":"#1F6AE0","PHI":"#2A5FE8","PHX":"#6A3FD0","POR":"#E03A3E","SAC":"#7A45D8","SAS":"#C4CED4","TOR":"#D81E44","UTA":"#6A45D0","WAS":"#27408F"},
@@ -1658,7 +1658,7 @@ function cap(els, id, code, side, strong) {
 const ROOM = [[15, 26], [45, 56]];
 
 /** A score as a bitmap in the bar's own digits (D.dg, read off the bar's fonts): the normal font while both
- *  scores are under 100; from 100 the condensed one with every 1 slim, at most twelve columns wide - what there
+ *  scores are under 100; from 100 our narrow 4-wide ones (D.dg.c) with every 1 slim, at most twelve columns wide - what there
  *  is. Centred in its room, the odd pixel on the mark's side. Rows 5-11, the middle of the strip's height: the
  *  team's letters (rows 10-14) never leave their mark's 14 columns, so the two do not meet. */
 const made = {};                    // pictures that cost the bar time to put together, by what is in them
@@ -2060,7 +2060,9 @@ function gameEls(g, p) {
       els.push(text(p + "m1", "Tip", "small", 36, 0, LIVE, "top_mid"),
         text(p + "m2", Math.floor(left / 60) + ":" + pad2(left % 60), "small", 36, 7, hot || WHITE, "top_mid"));
     } else {
-      els.push(text(p + "m1", "Soon", "small", 36, 4, LIVE, "top_mid"));     // due, and the feed has not started it yet
+      // (12/05: the countdown under it is moved away in the same request - left to the delete after it, it stood
+      // under the word for a moment)
+      els.push(text(p + "m2", "-", "small", OFF, 7, LIVE), text(p + "m1", "Soon", "small", 36, 4, LIVE, "top_mid"));     // due, and the feed has not started it yet
     }
     els.push(score(p + "sa", 0, 0, "d", false), score(p + "sh", 0, 1, "d", false));
     midLine(els, p, 0);                          // (the faint track)
@@ -2103,7 +2105,8 @@ function gameEls(g, p) {
       els.push(text(p + "m1", "Half", "small", 36, 0, LIVE, "top_mid"),
         text(p + "m2", Math.floor(sec / 60) + ":" + pad2(sec % 60), "small", 36, 7, SOFT, "top_mid"));
     } else {
-      els.push(text(p + "m1", "Half", "small", 36, 4, LIVE, "top_mid"));
+      // (its countdown moved away in the same request, as for "Soon")
+      els.push(text(p + "m2", "-", "small", OFF, 7, LIVE), text(p + "m1", "Half", "small", 36, 4, LIVE, "top_mid"));
     }
     return els;
   }

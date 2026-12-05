@@ -1188,11 +1188,33 @@ got.kick = utc((await getJsonAny(LIST_HOSTS, base + (year + 1) + "/types/2")).st
 }
 return got;
 }
+async function loadCollegeSeason() {
+const now = seasonNow(), y = new Date(now).getUTCFullYear();
+const base = "/v2/sports/football/leagues/college-football/seasons/";
+const at = async (year, type, key) => {
+try {
+return utc((await getJsonAny(LIST_HOSTS, base + year + "/types/" + type))[key]) || 0;
+} catch (err) {
+if (/404/.test(String(err))) return 0;     // not in the feed (yet)
+throw err;                                 // no answer: asked again later, nothing decided on a guess
+}
+};
+let kick = await at(y, 2, "startDate");
+if (kick && now >= kick) return null;          // this year's season has started: on, or its bowls
+if (!kick) {                                   // January: last year's bowls first
+const over = await at(y - 1, 3, "endDate");
+if (!over || now < over) return null;
+let d = 1;
+while (new Date(Date.UTC(y, 7, d)).getUTCDay() !== 6) d++;
+kick = Date.UTC(y, 7, d + 21, 7);            // the fourth Saturday of August, midnight on the west coast
+}
+return { win: "", names: ["", "", ""], year: y - 1, at: 0, kick: kick, game: null };
+}
 async function seasonFeed(now) {
-if (COLLEGE || now < seasonDue || !quiet()) return false;       // (college: no champions' banner yet)
+if (now < seasonDue || !quiet()) return false;
 seasonDue = now + 600000;                      // if it fails: again in ten minutes, without the whole app backing off
 try {
-season = await loadSeason();
+season = COLLEGE ? await loadCollegeSeason() : await loadSeason();
 seasonDue = Date.now() + 6 * 3600000;
 } catch (err) {
 report("season", err);
@@ -1541,7 +1563,7 @@ function gameEls(g, p, phase, at) {
 if (g && g.kind === "load") return loadEls(p); // the place of the games still to come
 if (g && g.kind) return seasonEls(g, p);       // a page of the season's end, not a game
 if (!g) {                                      // nothing to show: say why
-if (listLoaded && gameIds.length === 0 && (seasonAsked || COLLEGE) && !seasonItems()) {   // (not before we know whether the season
+if (listLoaded && gameIds.length === 0 && seasonAsked && !seasonItems()) {   // (not before we know whether the season
 return [image(p + "cd", "images/card_noweek.png", 0, 0, 0, 72)];        // "NO GAMES / THIS WEEK"
 }
 if (offline && fails > 0 && games.size === 0) {
@@ -1566,7 +1588,7 @@ if (left > 0) {
 els.push(text(p + "m1", "Kick", "small", 36, -1, LIVE, "top_mid"),
 text(p + "m2", Math.floor(left / 60) + ":" + pad2(left % 60), "small", 36, 6, hot || WHITE, "top_mid"));
 } else {
-els.push(text(p + "m1", "Soon", "small", 36, 4, LIVE, "top_mid"));     // due, and the feed has not started it yet
+els.push(text(p + "m2", "-", "small", OFF, 6, LIVE), text(p + "m1", "Soon", "small", 36, 4, LIVE, "top_mid"));     // due, and the feed has not started it yet
 }
 const room = rooms(g);
 els.push(scoreEl(p + "sa", "0", centred(5, room[0], true), 5, "d"),
@@ -1590,6 +1612,8 @@ const ampm = lt.getUTCHours() < 12 ? "AM" : "PM";
 const ra_ = g.rank_a ? "#" + g.rank_a : g.rec_a || "", rh_ = g.rank_h ? "#" + g.rank_h : g.rec_h || "";   // (college: the rank)
 const dw = smallWidth(day), d0 = 36 - (dw >> 1), wa = smallWidth(ra_), wh = smallWidth(rh_);
 const ra = [logoSpan(g.away, 0)[1] + 2, d0 - 2], rh = [d0 + dw + 1, logoSpan(g.home, 58)[0] - 2];
+if (wa < ra[1] - ra[0] + 1) ra[1]--;
+if (wh < rh[1] - rh[0] + 1) rh[0]++;
 if (ra_ && rh_ && wa <= ra[1] - ra[0] + 1 && wh <= rh[1] - rh[0] + 1) {
 els.push(text(p + "ra", ra_, "small", centred(wa, ra, true), -1, g.rank_a ? SOFT : FAINT),
 text(p + "rh", rh_, "small", centred(wh, rh, false), -1, g.rank_h ? SOFT : FAINT));
@@ -1616,7 +1640,7 @@ section: "n" + Math.max(1, Math.min(32, Math.ceil(32 * left / HALFTIME_MS))), ti
 text(p + "m1", "Half", "small", 36, -1, LIVE, "top_mid"),
 text(p + "m2", Math.floor(sec / 60) + ":" + pad2(sec % 60), "small", 36, 6, SOFT, "top_mid"));
 } else {
-els.push(text(p + "m1", "Half", "small", 36, 4, LIVE, "top_mid"));
+els.push(text(p + "m2", "-", "small", OFF, 6, LIVE), text(p + "m1", "Half", "small", 36, 4, LIVE, "top_mid"));
 }
 return els;
 }
@@ -1638,7 +1662,9 @@ text(p + "m2", g.period > 4 ? otName(g.period) : "Q" + Math.max(1, g.period), "s
 } else {
 const old = Date.now() - g.at > STALE_MS;    // no fresh numbers for a while: the quarter goes grey, the clock blank
 const quarter = g.period > 4 ? otName(g.period) : "Q" + Math.max(1, g.period);
-if (downStays && down !== "" && !old) {      // the down keeps the lower row; above it the clock, and for two
+if (!old && (g.status === "STATUS_END_PERIOD" || /^end /i.test(g.last) && (g.clock === "0:00" || g.clock === "00:00"))) {
+els.push(text(p + "m1", "End", "small", 36, -1, LIVE, "top_mid"), text(p + "m2", quarter, "small", 36, 6, SOFT, "top_mid"));
+} else if (downStays && down !== "" && !old) {      // the down keeps the lower row; above it the clock, and for two
 const showQ = Math.floor(Date.now() / 1000) % 8 >= 6;                    // seconds in eight the quarter
 els.push(text(p + "m1", showQ ? quarter : clockText(g), "small", 36, -1, showQ ? LIVE : inBreak(g) ? SOFT : WHITE, "top_mid"),
 text(p + "m2", down, "small", 36, 6, DOWN, "top_mid"));
@@ -1680,7 +1706,9 @@ const run1 = (id, name) => '{"id":"' + id + '","type":"animation","path":"animat
 '"align":"top_left","loop":false,"section":"default","timeout":20,"z_index":' + (SIGN_Z + 3) + "}";
 const SIGN_WORD = { td: "TOUCHDOWN", fg: "FIELD GOAL", safety: "SAFETY", two: "2 POINTS", int: "PICKED OFF", fumble: "FUMBLE", sack: "SACK" };
 const FILM_HOME = { td: 1, fg: 1, two: 1, safety: 1, who: 1 };      // films with a second cut for the team on the right
-function whoWords(who, kind, right, shade, up) {
+function whoWords(who, kind, right, shade, up, team) {
+const ink = ((D.gilt || {})[team] || [])[0];   // (a gilded plate: the name in gold)
+const nameInk = ink ? ink + "FF" : WHITE;
 const words = [], put = (id, str, font, x, y, colour, align) => {
 words.push({ id: id + "s", type: "text", text: str, font: font, x: x + 1, y: y + 1, align: align || "top_left", color: shade,
 timeout: T, z_index: SIGN_Z + up + 6 }, { id: id, type: "text", text: str, font: font, x: x, y: y, align: align || "top_left",
@@ -1707,7 +1735,7 @@ while (what.indexOf(" ") > 0 && smallWidth(what) > room) what = what.slice(0, wh
 while (what.length > 1 && smallWidth(what) > room) what = what.slice(0, -1);
 const tight = who.first ? who.first + "." + who.name : who.name;
 if (textWidth(tight, "bold") <= room && smallWidth(what) <= room) {
-put("zz_s3", tight, "bold", edge, -1, WHITE, align);            // rows 1-7, and under it rows 9-13
+put("zz_s3", tight, "bold", edge, -1, nameInk, align);            // rows 1-7, and under it rows 9-13
 put("zz_s4", what, "small", edge, 8, "#E4F1FFFF", align);
 return words;
 }
@@ -1715,9 +1743,16 @@ let name = full;
 if (smallWidth(name) > room && who.first) name = who.first + "." + who.name;
 if (smallWidth(name) > room) name = who.name;
 while (name.length > 1 && smallWidth(name) > room) name = name.slice(0, -1);
-put("zz_s3", name, "small", edge, 0, WHITE, align);               // rows 1-5, and under it rows 8-12
+put("zz_s3", name, "small", edge, 0, nameInk, align);               // rows 1-5, and under it rows 8-12
 put("zz_s4", what, "small", edge, 7, "#E4F1FFFF", align);
 return words;
+}
+function giltEdges(team, up) {
+const g = (D.gilt || {})[team];
+if (!g) return [];
+const line = (id, y, colour) => ({ id: id, type: "rectangle", x: 0, y: y, width: 72, height: 1, fill: "solid",
+fill_colors: [colour + "FF"], border_width: 0, timeout: T, z_index: SIGN_Z + up + 1 });
+return [line("zz_e0", 0, g[1]), line("zz_e1", 15, g[2])];
 }
 const BIG_STAY = 2000;
 async function playCard(s) {
@@ -1731,17 +1766,18 @@ const plate = { id: "zz_s0", type: "rectangle", x: 0, y: 0, width: 72, height: 1
 fill_colors: [(D.plate[team] || "#4A5060") + "FF"], border_width: 0, timeout: T, z_index: SIGN_Z };
 let words;
 try {
-words = whoWords(who, s.kind, right, shade, 0);
+words = whoWords(who, s.kind, right, shade, 0, team);
 } catch (err) {
 return;                                      // no card rather than a wrong one
 }
-const all = [plate].concat(words);
+const edges = giltEdges(team, 0);
+const all = [plate].concat(edges, words);
 busy = true;
 try {
 await post(all.map((el) => wire(el, OFF, 0)));
 await post(['{"id":"zz_s8","type":"animation","path":"animations/sign_who' + (right ? "_h" : "") + '.anim","x":0,"y":0,' +
 '"align":"top_left","loop":false,"section":"default","timeout":20,"z_index":' + (SIGN_Z + 3) + "}"]);
-await post([wire(plate)]);
+await post([wire(plate)].concat(edges.map((el) => wire(el))));
 await post(words.map((el) => wire(el)));
 await sleep(BIG_STAY);
 await post([cardAnim("zz_c1", "roll_up_in", 0)]);
@@ -1813,8 +1849,10 @@ fill_colors: [(D.plate[team] || "#4A5060") + "FF"], border_width: 0, timeout: T,
 const shade = (D.shade[team] || "#101018") + "FF";
 const up = s.team ? 0 : 8;                 // (after a kick-off the card lies above the field)
 let names = [], card = "";                 // the writing of the last "who it was", and its film
-await post([wire(plate, OFF, 0)]);
+const edges = giltEdges(team, up);
+await post([wire(plate, OFF, 0)].concat(edges.map((el) => wire(el, OFF, 0))));
 ids.push("zz_s0");
+for (let i = 0; i < edges.length; i++) ids.push(edges[i].id);
 for (let r = 0; r < rounds; r++) {
 let word = "";
 if (s.team) {                            // the word comes down
@@ -1823,7 +1861,7 @@ word = "zz_s7" + r;
 await del(names);                      // (the writing lies above the films)
 await post([film(word, flip(s.kind))]);
 ids.push(word);
-if (r === 0) await post([wire(plate)]);
+if (r === 0) await post([wire(plate)].concat(edges.map((el) => wire(el))));
 if (card) await del([card]);
 await sleep(D.sign[s.kind] + 600 - (Date.now() - t0));        // the word has landed and holds
 for (let i = 0; i < 25 && !s.asked; i++) await sleep(100);     // ... a little longer while he is looked up
@@ -1833,14 +1871,14 @@ if (!who) {
 if (s.team) await sleep(700);
 break;
 }
-const words = whoWords(who, s.kind, right, shade, up);
+const words = whoWords(who, s.kind, right, shade, up, team);
 const t1 = Date.now();
 card = "zz_s8" + r;
 if (s.team) {
 await post([film(card, flip("who"))]); // its first frames are white: the change underneath is not seen
 } else {                                 // after the kick-off: above the field
 await post(['{"id":"' + card + '","type":"animation","path":"animations/sign_' + flip("who") + '.anim","x":0,"y":0,' +
-'"align":"top_left","loop":false,"section":"default","timeout":20,"z_index":' + (SIGN_Z + up + 3) + "}", wire(plate)]);
+'"align":"top_left","loop":false,"section":"default","timeout":20,"z_index":' + (SIGN_Z + up + 3) + "}", wire(plate)].concat(edges.map((el) => wire(el))));
 }
 ids.push(card);
 if (word) await del([word]);
