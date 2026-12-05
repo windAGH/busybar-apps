@@ -1,7 +1,7 @@
 {
   "name": "baggage_claim",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "An airport's baggage belts on the BUSY Bar, seen from above: luggage of every kind rides past, and now and then something that is not luggage.",
   "author": "Dennis Zhang",
   "license": "MIT",
