@@ -8,7 +8,7 @@
 // the rules (a field from a number, the ember's flight, what breaks and what falls: whole numbers only), then the
 // app (the title, the guide, aiming, the flight, the pages between, the settings), then the start.
 
-const D = {"app":"io.github.windagh.ember","name":"Ember","snap":233,"load":300,"fx":{"ice":500,"stone":550,"crack":300,"pop":550,"fizz":450,"thud":250,"skip":300},"wipe":200,"clear":550,"open":400,"frost":500,"thaw":300,"title":1500,"ice":"! XPM2\n4 3 7 1\n. c none\na c #38A4F0\nb c #78D4FC\nc c #C0F0FF\nd c #F4FFFF\ne c #1868CC\nf c #0C348C\nabcd\neabc\nfeab","stone":"! XPM2\n4 3 6 1\n. c none\na c #605C7C\nb c #8080A0\nc c #A4A0C0\nd c #403C58\ne c #24203C\nabcc\ndbab\nedaa","crack":"! XPM2\n4 3 10 1\n. c none\na c #605C7C\nb c #8080A0\nc c #FF982C\nd c #A4A0C0\ne c #403C58\nf c #FFC054\ng c #FFE8A0\nh c #24203C\ni c #FF8424\nabcd\nefgb\nhiaa","to":"! XPM2\n4 5 2 1\n. c none\n# c #8088A0\n#...\n##..\n###.\n##..\n#...","next":"! XPM2\n4 5 2 1\n. c none\n# c #D6DCE8\n#...\n##..\n###.\n##..\n#...","back":"! XPM2\n5 7 2 1\n. c none\n# c #FFFFFF\n...##\n..##.\n.##..\n##...\n.##..\n..##.\n...##","guide":[51,4],"press":"! XPM2\n5 5 3 1\n. c none\na c #ACB0B8\nb c #686870\naaaaa\n.aaa.\n..a..\n.....\nbbbbb","spare":[[10,6,2],11,-6],"sl":[9,2],"fxs":{"ice":[8,8],"stone":[8,8],"crack":[6,5],"pop":[13,10],"fizz":[5,8],"thud":[8,4],"skip":[5,5]},"titleX":10,"titleFork":3,"sim":{"gx":42,"lx":22.5,"ly":7.5,"g":26,"fast":1536,"rest":239,"hop":154,"shots":[[[0,0],[663,-165],[765,-191],[866,-216],[968,-241],[1070,-267],[1172,-292],[1274,-318],[1376,-343],[1478,-368],[1580,-394],[1682,-419],[1783,-445],[1885,-470],[1987,-495]],[[0,0],[388,-431],[413,-459],[438,-486],[462,-514],[486,-540],[511,-568],[536,-595],[561,-623],[585,-650],[610,-677],[634,-705],[659,-732],[683,-759],[708,-786]]],"dots":[[[0,0,0,0,0,0,0,0,0,0],[25,7,28,7,30,7,33,8,36,9],[26,6,29,6,32,7,35,8,38,9],[26,6,30,6,33,7,36,7,40,8],[27,6,31,6,34,6,38,7,42,8],[27,6,31,6,36,6,40,6,44,7],[28,6,32,6,37,6,41,6,46,7],[28,6,33,5,38,5,43,6,48,6],[29,6,34,5,39,5,45,5,50,6],[29,6,35,5,41,5,47,5,52,5],[30,5,36,5,42,4,48,4,54,5],[30,5,37,4,43,4,50,4,56,4],[31,5,38,4,45,4,52,3,59,4],[31,5,39,4,46,3,53,3,61,3],[32,5,39,4,47,3,55,3,63,3]],[[0,0,0,0,0,0,0,0,0,0],[24,5,25,4,27,4,28,4,30,4],[24,5,26,4,27,3,29,3,30,3],[24,5,26,4,28,3,29,3,31,3],[24,5,26,4,28,3,30,2,31,2],[24,5,26,3,28,2,30,2,32,2],[24,5,26,3,28,2,30,1,32,1],[25,4,27,3,29,2,31,1,33,1],[25,4,27,3,29,1,31,1,34,0],[25,4,27,2,29,1,32,0,34,0],[25,4,27,2,30,1,32,0,35,-1],[25,4,28,2,30,0,33,-1,35,-2],[25,4,28,2,30,0,33,-1,36,-2],[25,4,28,1,31,0,33,-2,36,-3],[25,4,28,1,31,-1,34,-2,37,-3]]],"levels":14,"count":8192,"band":"c8cb6d0c4a22e3e2232c3353c31e7a390508b0ca221b21c301593187a9e9c24aece6313d870e63b1e3d86d60b3ec5380932602530d180bc33383b1e7532e759a9219b960dd2a1b81a5d188a33db6a7b35e671dc3ab3d393963619e1e0733e9b7389e677ba731581b2b72109d0378db04e3cbed919143c35e7e2005d5195abcee02a3d6b11a5570b5bd803595571ead529670cb735b3cb9659907d5c10d683a6da9ac05966dc648b98b73aadaed93963cad5451b0bd4630c591431d84e2d0182d806dd995472e2505ee037889b317143333a553956a162cd9e116ed048e70b57b36d84707c8c1153998d367036ddaab99d5373e265390e38b12dd663939bae985c055990868a5489cde9b7bc9ec93dd22195c018b91104a2a734c70b6941abec1cbcad552dd0bc29ddb384ad6c495d64149638dc57d048a26a4c189db69e4482ae79d0d957b693c287814e8da6aec9000e7dbe40ae401131913ac26cddc736beb7c434de776452c078663a431d5ba41575a616d7b1a1d990a1510c1977a7ecb079c6e3e8d9c0860ec7cec5c901878ec4d7621503dd45336775e8082ceb25128041d93c8e05ca7283973c267e2d43c807ccb07614b304940d554b227704bc9a9e9b7b1e8674b261a42e7d69294e1e303133b0b8a3a29c66b9ce1496cad99eced81975316882ea53608ece948148a9082ee2626cce6a320e9b81b54da041013de6269514e2354ce856a88b513925d618376374a4bdbee8558c4d7d917d5916512d7c7698adec0694e71656182bacc7cb6e4b94d2827a139de12b82de54b9b85d50bb78a2248dd2b4b48e3ea04213ab7d81d569d163052dd388b7a3bd444577510717b61a9ca096134a34114083744db0305ca6a593d0ce96c54e9218aea1286a4935753c7a8a69870d0aa101a80451aaa5edabccdca0b308a36e081727337b8e1d7d6ae267c01dd693e8a7caa10e85bc8571cad31e34170149a4453d4dde79e509a72cd351b652b95175cca0667a44c5230b556aececa57d457ccda6963700a64dd99e4a0de7c2e69bcaab8a5026744d2868474c8a643c62275e45eae0551e0ee471b1b8b8d79c24d47847ad44d1ae605b1b5601c51e1b82eedb885ed70bb0e8216361894565b14dd20d1812deda155370e14d1c6b8ae843b17ea744cd5cd22b158abd99be8a268a7176c9822be3a8ac6ce71a63546d6baeca02d3ce2bab5a31c4483b09d060d1922a0c9dcdad718764cce511821d0345eb9e9818ad992b92c1055b56c3c87a5479e499b074ab163874e9e690de109a9d344bdd34d9a4a1436949ee715d0a64d5c34195601e03a585d659069ed3d935da8c4589d98ea169a980d8010d0bc4c71505900ec1cac011750d1a2c98e510a400ae8d1e721a47b99588d53dab4b1ab2760209b34eb02db82349d1a9c9aa389100069d58db991adad788a86326da5243b04456be1ad25b3e4728389b287d4ab763d12c009d901ceb416eebe690b3e0ba0da3b1d2bd6d24c845d5dcdb91abe55a0a877092d61086a9655b6956165527bbc177c6934d0357589daa510a4d2c99c534bb129d2db4d95068beb12ecc579d71514ac3d8a3b41bd53a9ab447ca2958bb7a366e83be846175493986cb607bc2475600315d1024c0164bd4669b41c42b2d578185dd8080bb0d6a71b3b0a38799744b7678613599e6d73a544b669143b383ae2087b46599c076ac4e2b9e2bca8d7a980658ad14d28c6c5d404dac08cd60550b5d4e2ed11553248b7843ea2631246b9c1cd92cd342282ac178b651cee80d14b8c67d3d368787055e987264ae2851b7269069b065b32cbd523168dedb03c4d31a98811479d9606b0ce2d1652382188e7016eb0715baec8cb73ebd698b594c2a76093c495a2cc08cc6c2ca7c5913c079e87694a1d31ea5687b0cca2079ad4a90c1b207bee20449222783dc7b99c73d97e8282594b9344a8e862ad71c58c179271e0025b2c3bb9bae0ac0b76a52ea83029bc194c84ae00ba37021c1d64003b5c063ce7cb2ee767ee63db0c568722a8004d3823e02096dd02809780085859c92cd62d4495750b7ca5c21be2c8605cb47b138348b8194cc025728dbb2a1ebcc3c8d6150582e47109576332a9e9b43981a8bba28b0289725e527bd39981a4ab4b52a5935b2e75d3ba5d3b469ba042caae0dc1051c52d7b5ae979b72782b9cd8044e1061690b5b396853ad642c9e9254e34b5674a00127363785a0882a2333e0d72b4433b06278e4e7b3cd6cac7461ca53872248a8b8c400ab15dda6a9ac1650d365b84eb155a6a262d8e5049162881639c0027d287387c51c4546e2197d40e5349e4b8e5cbb561be1d4879e808b62d4b9ab3a653d523ba5a42c0e46a09197322b15d7a8d4251c1a8b94967e25885ba83205121b25c9274e90b48c90ca54b5212418559183ac00d8b5088582c02ad14b82114c0042d166a342cee505de216473e7e457ce81c733b90d46b6685e4529601e853b043ba154a933280232832d3319dcbe9a06497637e7c74b760442cb528d13d090e062874671954e10dc5c92655d5d072161535724a42a0c867a14a5b220b23528349433a5b135c549d989b676b6301d9b12e359680e5da3adce1104c10e372087607ae8032414a811b7c385b94cc4ad2d34a265c83b48c25dc3325874bd05a15532eb44a9847c653351c0a1433a69aae163677211153b5131c8ccd35886a96a5ba285c726102ad1cea30c7653942d3955e3baecd0ed630433d6e0d4c11eb82bcd0455c415cae5d4e8c9897e237e91058be6c6172b3873855ccb3c82d0ec37e0752a01408e4bbe098d506e4ab5035058392e35db0353e9dcd5bd5e084a80e7da2980c6c14506024d63a36c355abb352ea4cda24b207eeb73956a596e3dbd97765c8e0ad5477a2879505730ae1820486e08495e27d54937976adc51b449c07a87e340e6e5736cb34545bbee00e638886ddecb6533323063e4252c68a9db07ea17d82db0222a58d2c5178aa8c339cb5d4d32ab382b72c72819522a7ce5da4e3d718e8932034c37d4e9cb9c74e8477ec5104ae093b28e873a3584807709ac986450b68dc778d7e52c5064be236ee37dadde7c5381d2aedbd414384674a90a7a9e7c1a584d487c7e87c553ce85a1951c7059ad302a660324515e7e5eb4a70e4a912eb72a5e484503ece06b9ceb6613de0754de1d8b454a1624b4e7a417bc4b782038c044597a5cb8a69527e75e5922c2ed3a5c78b6b61ee1a58359c15b8256dde9a17271ad91de25d5e57cb44c8de39a61d80ddba128bda4b05b6c31e906184bc6ca2328d20ecc2cd62a3e0221ad4d1051b1b660276dd5b9c06bbde5d101977423412b724c48734ab164b01472d179283161c59ae66d03a6b7e7645cd3a3e0489d59ec68be3628092c82bba702b39aab9e0c188bec4a1463820eeed9d46cc0a4ea03d8e298e8805aa0c7c57dd7ca3e32e53d320205c842db08eab4ec38966732d7ebde21235ba6bd80ee912b829ea48a404c4a20b26a85bbe85da6d0dda1344439e3ca5e9a44d86221aaa517db57be5c057da8163a4023cc1b9ba886edd7ed238c73a8bd6e974d60c2b6206e97257d2e1c8c870de9312b2307cdd6b7567309a76ab6406348deadbe63a294e8d0526c380d6c1c4a9ae6e3403e26cd8e5de1aa4022a82b1ac3d3a98cd6e4427e4122513d31beda6b32889809ec56734583886603c49d565aa74761045710dc8ac5cc3ac706d0d08dda245782122e46a427c67bae823433a16a303e6870488c9157a8e2e07b7949880dee6e612483dc1332be060e8ab1ce809cdb0d71617d982a947b2eab5629c6373c8918ac30743702d8e5a19470e73ee544a121d73a44c32a88490bb8c1ecd1053de329443ae46104d92dde957dd2a0bb2e112b482cecb3ee0c906824104e690762a038cd26d9eaecc1d77ee42b7c0623c907c1e604d671a2a7268791ebb71cca17bd6b9198129572a4b4e07794d8b5042308d4a2ca8e899aa1d47597304c4c6b922b76aa2348d25c9033862d6c24538075a64c3c8722a3d81676849eabd8b8993d28c1d514ee9663a8adc8027b20685cbb247d2cee815b949a8ea167b60248ec0cd25660d903704521714402e41152ac0682b4ae8d16836c13205186764808b25c2912628616bc1e51b5241c272b71b149664a4423e45614ba24768c6143a3236ac698e23e78496d8666659ea10aa5202a79083bd0e877a6a9689442128bb000dac254ab9c0c40e4ac1e546211aeec9e63d0c5562592c90233c2b38a2c6b176be93cc944d5cd7b9a941b8b350c934ae4751d569439c55d9d99d79c563458b64cd8c6891669c10b9b3434d9a371ea381e6706be767387aec6cdae1a039a316971115ea7d6d97b661cb0046b8d99d026ce4ade4905a6d9c81a3771b0d6270a3cc8bd614a5a91ec48501b9324b866b8e392150c25885870dee40165baea22c41793d8bc0a279c56aa18a714b3e6c20c6ec009ae567eb58c0ec540571d77d0a3531323c110e12c5369a1aeaa0aaac50299232c94d6787178361db2b6c2eb280c707bcc6acc88e199c2808b21eab9b69d998b157c51788824c6a2c84d069996bccccce85458d77d26170c43714333cb127c37e7804e8719c9e871ec3d82e77b9dd2e9ae1242e11614d24a9ae76bb6c8221163c1783e60d5b89cba9396d3189239126b7a4a712867be1392b6240413aa40ea4926447bbe1164329967be84a6be44341145dda55577e545deeb972a0777b2aa9c0521bc78b9654eb835de070432374087008799b7db6c820c381aba5619753779e889114c193e3abcd8a380962815007c064a2ab8e27d9dac73bc009c56246ec0615becbccb9beb20b245668ba9ed8230eda20b8ab5c45990882e3403cc8861177e31795ec02b8c109e8ae64d70c12c054155a86d676b85e788b871b92693d73b6b4146e08ce2e563138374917657d0b9da7046a35437593664dd1ec3d5801c371e0d04cb58898863bc316582a4be55499cae69aab9e2204b8316c92bd16da7da215ddc6725ce208eed2396ea7d8b3503d19757582136e352b136d49c0676ddc01d07671b63eb2b691a602428e5c2206c3a04c234cc1bebd7a5c35774e1012d061728d2ae1a629c71088be707c92d086bbcc8e5de2884c9a294a6ca5b2937845a4566c46695774e0272d9940997ba64a0560e4a4de864ae7743d785ab5974e8901156155890e5344dc4a4a6193234bc1c537165692bee762e9da8e3556cb24d773cc482adb0dda11489974472295706d4c7cbc2db6e16abe0d64716d2192a9965b4d0eaaa1de2dd33ce203e391d1d50e85a278157d32eaa67a59031263eb874cc9edc6d9303b8b919c01c9a7d3e82651e0255472c2ea27b88a9dc4d39ec9cd93ba4a70c63564977dc2d39dc3878e2e9a00c4bbe3ce175e1492e02c80a5c011b543879b70422cae3eae078c0c828b151ed6a09bd34cb11dd231879b2476c315abe9b8054e5293bd3aad6597bd3b2ae99767480019b55c354100c6b516bc6071b9708da616b3675b2a18a3a9610d09deb106bb4a7617bad9beb51ed9d54a168a7013e431bb5a16d0c9cb3c1926cd43a3a644e319bc5a77a7d43e2c16ace206dce7e775ebe99a00962d520333bbe043590b6b7c4776360b264c7c43d79d01e67496e69414b649597403939aad9a95a1eba56c3520bcae8d9ebe6c6d7d591bbd51033960624795d71799d4be03b5d42a29dccadd8db00c82ccb1865a55e9153e9bb957267d2adc8971561164c97ab6b973e3a20e8be65170603e01aec"},"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4},"smallGap":1,"xl":{"0":7,"1":4,"2":7,"3":7,"4":7,"5":7,"6":7,"7":7,"8":7,"9":7},"bold":{"0":6,"1":6,"2":6,"3":6,"4":6,"5":6,"6":6,"7":6,"8":6,"9":6,"A":6,"B":6,"C":6,"D":6,"E":5,"F":5,"G":6,"H":6,"I":4,"J":5,"K":6,"L":5,"M":9,"N":7,"O":6,"P":6,"Q":6,"R":6,"S":6,"T":6,"U":6,"V":7,"W":10,"X":6,"Y":6,"Z":6,"+":6,"-":3,"!":2},"normal":{"0":5,"1":5,"2":5,"3":5,"4":5,"5":5,"6":5,"7":5,"8":5,"9":5}};
+const D = {"app":"io.github.windagh.ember","name":"Ember","snap":233,"load":300,"fx":{"ice":500,"stone":550,"crack":300,"pop":550,"fizz":450,"thud":250,"skip":300},"wipe":200,"clear":550,"open":400,"frost":500,"thaw":300,"title":1500,"sky":16000,"pt":700,"shn":2400,"ice":"! XPM2\n4 3 7 1\n. c none\na c #38A4F0\nb c #78D4FC\nc c #C0F0FF\nd c #F4FFFF\ne c #1868CC\nf c #0C348C\nabcd\neabc\nfeab","stone":"! XPM2\n4 3 6 1\n. c none\na c #605C7C\nb c #8080A0\nc c #A4A0C0\nd c #403C58\ne c #24203C\nabcc\ndbab\nedaa","crack":"! XPM2\n4 3 10 1\n. c none\na c #605C7C\nb c #8080A0\nc c #FF982C\nd c #A4A0C0\ne c #403C58\nf c #FFC054\ng c #FFE8A0\nh c #24203C\ni c #FF8424\nabcd\nefgb\nhiaa","to":"! XPM2\n4 5 2 1\n. c none\n# c #8088A0\n#...\n##..\n###.\n##..\n#...","next":"! XPM2\n4 5 2 1\n. c none\n# c #D6DCE8\n#...\n##..\n###.\n##..\n#...","back":"! XPM2\n5 7 2 1\n. c none\n# c #FFFFFF\n...##\n..##.\n.##..\n##...\n.##..\n..##.\n...##","guide":[51,4],"press":"! XPM2\n5 5 3 1\n. c none\na c #ACB0B8\nb c #686870\naaaaa\n.aaa.\n..a..\n.....\nbbbbb","spare":[[10,6,2],11,-6],"sl":[9,2],"fxs":{"ice":[8,8],"stone":[8,8],"crack":[6,5],"pop":[13,10],"fizz":[5,8],"thud":[8,4],"skip":[5,5]},"titleX":10,"titleFork":3,"ptAt":[6,5],"sim":{"gx":42,"lx":22.5,"ly":7.5,"g":26,"fast":1536,"rest":239,"hop":154,"shots":[[[0,0],[663,-165],[765,-191],[866,-216],[968,-241],[1070,-267],[1172,-292],[1274,-318],[1376,-343],[1478,-368],[1580,-394],[1682,-419],[1783,-445],[1885,-470],[1987,-495]],[[0,0],[388,-431],[413,-459],[438,-486],[462,-514],[486,-540],[511,-568],[536,-595],[561,-623],[585,-650],[610,-677],[634,-705],[659,-732],[683,-759],[708,-786]]],"dots":[[[0,0,0,0,0,0,0,0,0,0],[25,7,28,7,30,7,33,8,36,9],[26,6,29,6,32,7,35,8,38,9],[26,6,30,6,33,7,36,7,40,8],[27,6,31,6,34,6,38,7,42,8],[27,6,31,6,36,6,40,6,44,7],[28,6,32,6,37,6,41,6,46,7],[28,6,33,5,38,5,43,6,48,6],[29,6,34,5,39,5,45,5,50,6],[29,6,35,5,41,5,47,5,52,5],[30,5,36,5,42,4,48,4,54,5],[30,5,37,4,43,4,50,4,56,4],[31,5,38,4,45,4,52,3,59,4],[31,5,39,4,46,3,53,3,61,3],[32,5,39,4,47,3,55,3,63,3]],[[0,0,0,0,0,0,0,0,0,0],[24,5,25,4,27,4,28,4,30,4],[24,5,26,4,27,3,29,3,30,3],[24,5,26,4,28,3,29,3,31,3],[24,5,26,4,28,3,30,2,31,2],[24,5,26,3,28,2,30,2,32,2],[24,5,26,3,28,2,30,1,32,1],[25,4,27,3,29,2,31,1,33,1],[25,4,27,3,29,1,31,1,34,0],[25,4,27,2,29,1,32,0,34,0],[25,4,27,2,30,1,32,0,35,-1],[25,4,28,2,30,0,33,-1,35,-2],[25,4,28,2,30,0,33,-1,36,-2],[25,4,28,1,31,0,33,-2,36,-3],[25,4,28,1,31,-1,34,-2,37,-3]]],"levels":14,"count":8192,"band":"c8cb6d0c4a22e3e2232c3353c31e7a390508b0ca221b21c301593187a9e9c24aece6313d870e63b1e3d86d60b3ec5380932602530d180bc33383b1e7532e759a9219b960dd2a1b81a5d188a33db6a7b35e671dc3ab3d393963619e1e0733e9b7389e677ba731581b2b72109d0378db04e3cbed919143c35e7e2005d5195abcee02a3d6b11a5570b5bd803595571ead529670cb735b3cb9659907d5c10d683a6da9ac05966dc648b98b73aadaed93963cad5451b0bd4630c591431d84e2d0182d806dd995472e2505ee037889b317143333a553956a162cd9e116ed048e70b57b36d84707c8c1153998d367036ddaab99d5373e265390e38b12dd663939bae985c055990868a5489cde9b7bc9ec93dd22195c018b91104a2a734c70b6941abec1cbcad552dd0bc29ddb384ad6c495d64149638dc57d048a26a4c189db69e4482ae79d0d957b693c287814e8da6aec9000e7dbe40ae401131913ac26cddc736beb7c434de776452c078663a431d5ba41575a616d7b1a1d990a1510c1977a7ecb079c6e3e8d9c0860ec7cec5c901878ec4d7621503dd45336775e8082ceb25128041d93c8e05ca7283973c267e2d43c807ccb07614b304940d554b227704bc9a9e9b7b1e8674b261a42e7d69294e1e303133b0b8a3a29c66b9ce1496cad99eced81975316882ea53608ece948148a9082ee2626cce6a320e9b81b54da041013de6269514e2354ce856a88b513925d618376374a4bdbee8558c4d7d917d5916512d7c7698adec0694e71656182bacc7cb6e4b94d2827a139de12b82de54b9b85d50bb78a2248dd2b4b48e3ea04213ab7d81d569d163052dd388b7a3bd444577510717b61a9ca096134a34114083744db0305ca6a593d0ce96c54e9218aea1286a4935753c7a8a69870d0aa101a80451aaa5edabccdca0b308a36e081727337b8e1d7d6ae267c01dd693e8a7caa10e85bc8571cad31e34170149a4453d4dde79e509a72cd351b652b95175cca0667a44c5230b556aececa57d457ccda6963700a64dd99e4a0de7c2e69bcaab8a5026744d2868474c8a643c62275e45eae0551e0ee471b1b8b8d79c24d47847ad44d1ae605b1b5601c51e1b82eedb885ed70bb0e8216361894565b14dd20d1812deda155370e14d1c6b8ae843b17ea744cd5cd22b158abd99be8a268a7176c9822be3a8ac6ce71a63546d6baeca02d3ce2bab5a31c4483b09d060d1922a0c9dcdad718764cce511821d0345eb9e9818ad992b92c1055b56c3c87a5479e499b074ab163874e9e690de109a9d344bdd34d9a4a1436949ee715d0a64d5c34195601e03a585d659069ed3d935da8c4589d98ea169a980d8010d0bc4c71505900ec1cac011750d1a2c98e510a400ae8d1e721a47b99588d53dab4b1ab2760209b34eb02db82349d1a9c9aa389100069d58db991adad788a86326da5243b04456be1ad25b3e4728389b287d4ab763d12c009d901ceb416eebe690b3e0ba0da3b1d2bd6d24c845d5dcdb91abe55a0a877092d61086a9655b6956165527bbc177c6934d0357589daa510a4d2c99c534bb129d2db4d95068beb12ecc579d71514ac3d8a3b41bd53a9ab447ca2958bb7a366e83be846175493986cb607bc2475600315d1024c0164bd4669b41c42b2d578185dd8080bb0d6a71b3b0a38799744b7678613599e6d73a544b669143b383ae2087b46599c076ac4e2b9e2bca8d7a980658ad14d28c6c5d404dac08cd60550b5d4e2ed11553248b7843ea2631246b9c1cd92cd342282ac178b651cee80d14b8c67d3d368787055e987264ae2851b7269069b065b32cbd523168dedb03c4d31a98811479d9606b0ce2d1652382188e7016eb0715baec8cb73ebd698b594c2a76093c495a2cc08cc6c2ca7c5913c079e87694a1d31ea5687b0cca2079ad4a90c1b207bee20449222783dc7b99c73d97e8282594b9344a8e862ad71c58c179271e0025b2c3bb9bae0ac0b76a52ea83029bc194c84ae00ba37021c1d64003b5c063ce7cb2ee767ee63db0c568722a8004d3823e02096dd02809780085859c92cd62d4495750b7ca5c21be2c8605cb47b138348b8194cc025728dbb2a1ebcc3c8d6150582e47109576332a9e9b43981a8bba28b0289725e527bd39981a4ab4b52a5935b2e75d3ba5d3b469ba042caae0dc1051c52d7b5ae979b72782b9cd8044e1061690b5b396853ad642c9e9254e34b5674a00127363785a0882a2333e0d72b4433b06278e4e7b3cd6cac7461ca53872248a8b8c400ab15dda6a9ac1650d365b84eb155a6a262d8e5049162881639c0027d287387c51c4546e2197d40e5349e4b8e5cbb561be1d4879e808b62d4b9ab3a653d523ba5a42c0e46a09197322b15d7a8d4251c1a8b94967e25885ba83205121b25c9274e90b48c90ca54b5212418559183ac00d8b5088582c02ad14b82114c0042d166a342cee505de216473e7e457ce81c733b90d46b6685e4529601e853b043ba154a933280232832d3319dcbe9a06497637e7c74b760442cb528d13d090e062874671954e10dc5c92655d5d072161535724a42a0c867a14a5b220b23528349433a5b135c549d989b676b6301d9b12e359680e5da3adce1104c10e372087607ae8032414a811b7c385b94cc4ad2d34a265c83b48c25dc3325874bd05a15532eb44a9847c653351c0a1433a69aae163677211153b5131c8ccd35886a96a5ba285c726102ad1cea30c7653942d3955e3baecd0ed630433d6e0d4c11eb82bcd0455c415cae5d4e8c9897e237e91058be6c6172b3873855ccb3c82d0ec37e0752a01408e4bbe098d506e4ab5035058392e35db0353e9dcd5bd5e084a80e7da2980c6c14506024d63a36c355abb352ea4cda24b207eeb73956a596e3dbd97765c8e0ad5477a2879505730ae1820486e08495e27d54937976adc51b449c07a87e340e6e5736cb34545bbee00e638886ddecb6533323063e4252c68a9db07ea17d82db0222a58d2c5178aa8c339cb5d4d32ab382b72c72819522a7ce5da4e3d718e8932034c37d4e9cb9c74e8477ec5104ae093b28e873a3584807709ac986450b68dc778d7e52c5064be236ee37dadde7c5381d2aedbd414384674a90a7a9e7c1a584d487c7e87c553ce85a1951c7059ad302a660324515e7e5eb4a70e4a912eb72a5e484503ece06b9ceb6613de0754de1d8b454a1624b4e7a417bc4b782038c044597a5cb8a69527e75e5922c2ed3a5c78b6b61ee1a58359c15b8256dde9a17271ad91de25d5e57cb44c8de39a61d80ddba128bda4b05b6c31e906184bc6ca2328d20ecc2cd62a3e0221ad4d1051b1b660276dd5b9c06bbde5d101977423412b724c48734ab164b01472d179283161c59ae66d03a6b7e7645cd3a3e0489d59ec68be3628092c82bba702b39aab9e0c188bec4a1463820eeed9d46cc0a4ea03d8e298e8805aa0c7c57dd7ca3e32e53d320205c842db08eab4ec38966732d7ebde21235ba6bd80ee912b829ea48a404c4a20b26a85bbe85da6d0dda1344439e3ca5e9a44d86221aaa517db57be5c057da8163a4023cc1b9ba886edd7ed238c73a8bd6e974d60c2b6206e97257d2e1c8c870de9312b2307cdd6b7567309a76ab6406348deadbe63a294e8d0526c380d6c1c4a9ae6e3403e26cd8e5de1aa4022a82b1ac3d3a98cd6e4427e4122513d31beda6b32889809ec56734583886603c49d565aa74761045710dc8ac5cc3ac706d0d08dda245782122e46a427c67bae823433a16a303e6870488c9157a8e2e07b7949880dee6e612483dc1332be060e8ab1ce809cdb0d71617d982a947b2eab5629c6373c8918ac30743702d8e5a19470e73ee544a121d73a44c32a88490bb8c1ecd1053de329443ae46104d92dde957dd2a0bb2e112b482cecb3ee0c906824104e690762a038cd26d9eaecc1d77ee42b7c0623c907c1e604d671a2a7268791ebb71cca17bd6b9198129572a4b4e07794d8b5042308d4a2ca8e899aa1d47597304c4c6b922b76aa2348d25c9033862d6c24538075a64c3c8722a3d81676849eabd8b8993d28c1d514ee9663a8adc8027b20685cbb247d2cee815b949a8ea167b60248ec0cd25660d903704521714402e41152ac0682b4ae8d16836c13205186764808b25c2912628616bc1e51b5241c272b71b149664a4423e45614ba24768c6143a3236ac698e23e78496d8666659ea10aa5202a79083bd0e877a6a9689442128bb000dac254ab9c0c40e4ac1e546211aeec9e63d0c5562592c90233c2b38a2c6b176be93cc944d5cd7b9a941b8b350c934ae4751d569439c55d9d99d79c563458b64cd8c6891669c10b9b3434d9a371ea381e6706be767387aec6cdae1a039a316971115ea7d6d97b661cb0046b8d99d026ce4ade4905a6d9c81a3771b0d6270a3cc8bd614a5a91ec48501b9324b866b8e392150c25885870dee40165baea22c41793d8bc0a279c56aa18a714b3e6c20c6ec009ae567eb58c0ec540571d77d0a3531323c110e12c5369a1aeaa0aaac50299232c94d6787178361db2b6c2eb280c707bcc6acc88e199c2808b21eab9b69d998b157c51788824c6a2c84d069996bccccce85458d77d26170c43714333cb127c37e7804e8719c9e871ec3d82e77b9dd2e9ae1242e11614d24a9ae76bb6c8221163c1783e60d5b89cba9396d3189239126b7a4a712867be1392b6240413aa40ea4926447bbe1164329967be84a6be44341145dda55577e545deeb972a0777b2aa9c0521bc78b9654eb835de070432374087008799b7db6c820c381aba5619753779e889114c193e3abcd8a380962815007c064a2ab8e27d9dac73bc009c56246ec0615becbccb9beb20b245668ba9ed8230eda20b8ab5c45990882e3403cc8861177e31795ec02b8c109e8ae64d70c12c054155a86d676b85e788b871b92693d73b6b4146e08ce2e563138374917657d0b9da7046a35437593664dd1ec3d5801c371e0d04cb58898863bc316582a4be55499cae69aab9e2204b8316c92bd16da7da215ddc6725ce208eed2396ea7d8b3503d19757582136e352b136d49c0676ddc01d07671b63eb2b691a602428e5c2206c3a04c234cc1bebd7a5c35774e1012d061728d2ae1a629c71088be707c92d086bbcc8e5de2884c9a294a6ca5b2937845a4566c46695774e0272d9940997ba64a0560e4a4de864ae7743d785ab5974e8901156155890e5344dc4a4a6193234bc1c537165692bee762e9da8e3556cb24d773cc482adb0dda11489974472295706d4c7cbc2db6e16abe0d64716d2192a9965b4d0eaaa1de2dd33ce203e391d1d50e85a278157d32eaa67a59031263eb874cc9edc6d9303b8b919c01c9a7d3e82651e0255472c2ea27b88a9dc4d39ec9cd93ba4a70c63564977dc2d39dc3878e2e9a00c4bbe3ce175e1492e02c80a5c011b543879b70422cae3eae078c0c828b151ed6a09bd34cb11dd231879b2476c315abe9b8054e5293bd3aad6597bd3b2ae99767480019b55c354100c6b516bc6071b9708da616b3675b2a18a3a9610d09deb106bb4a7617bad9beb51ed9d54a168a7013e431bb5a16d0c9cb3c1926cd43a3a644e319bc5a77a7d43e2c16ace206dce7e775ebe99a00962d520333bbe043590b6b7c4776360b264c7c43d79d01e67496e69414b649597403939aad9a95a1eba56c3520bcae8d9ebe6c6d7d591bbd51033960624795d71799d4be03b5d42a29dccadd8db00c82ccb1865a55e9153e9bb957267d2adc8971561164c97ab6b973e3a20e8be65170603e01aec"},"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4,"#":5},"smallGap":1,"xl":{"0":7,"1":4,"2":7,"3":7,"4":7,"5":7,"6":7,"7":7,"8":7,"9":7},"bold":{"A":6,"B":6,"C":6,"D":6,"E":5,"F":5,"G":6,"H":6,"I":4,"J":5,"K":6,"L":5,"M":9,"N":7,"O":6,"P":6,"Q":6,"R":6,"S":6,"T":6,"U":6,"V":7,"W":10,"X":6,"Y":6,"Z":6,"0":6,"1":6,"2":6,"3":6,"4":6,"5":6,"6":6,"7":6,"8":6,"9":6,"+":6,"-":3," ":4,"'":1,".":2,"!":2},"normal":{"0":5,"1":5,"2":5,"3":5,"4":5,"5":5,"6":5,"7":5,"8":5,"9":5},"sd":{"w":[5,3,5,5,5,5,5,5,5,5],"r":[[14,27,27,27,27,27,14],[3,7,3,3,3,3,7],[14,27,3,6,12,24,31],[30,3,3,14,3,3,30],[3,7,11,19,31,3,3],[31,24,30,3,3,27,14],[14,24,24,30,27,27,14],[31,3,3,6,6,12,12],[14,27,27,14,27,27,14],[14,27,27,15,3,3,14]],"t":{"w":["#FFFFFF","#FFFCF7","#FFF7ED","#FFF2E1","#FFEDD5","#FFE8C8","#FFE2BA"],"d":["#6E6E70","#6D6C6C","#6C6A67","#6B6762","#6A645C","#696156","#685E50"],"g":["#FFECA0","#FDE492","#FADA7F","#F7CE6A","#F3C254","#F0B53C","#ECA824"],"l":["#96783A","#927437","#8C6E33","#85682E","#7F6229","#775B24","#70541E"]}},"cd":{"w":[7,5,7,7,7,7,7,7,7,7],"r":[[62,127,99,99,99,99,99,99,99,127,62],[6,14,30,6,6,6,6,6,6,31,31],[62,127,99,3,7,30,56,112,96,127,127],[62,127,99,3,30,30,3,3,99,127,62],[6,14,30,54,102,102,127,127,6,6,6],[127,127,96,96,126,127,3,3,99,127,62],[62,127,99,96,126,127,99,99,99,127,62],[127,127,3,6,6,12,12,24,24,24,24],[62,127,99,99,62,127,99,99,99,127,62],[62,127,99,99,99,127,63,3,99,127,62]],"t":["#FFF4DE","#FEF1D6","#FEECCB","#FDE6BF","#FCDFB0","#FBD8A1","#F9D191","#F8C980","#F7C16E","#F5B95B","#F4B048"]}};
 // ===== core.js =====
 const APP = D.app;
 const API = "http://localhost/api/";
@@ -160,6 +160,40 @@ function image(id, path, x, y, z, w) {
 return { id: id, type: "image", path: path, x: x, y: y, align: "top_left", timeout: STILL, z_index: z, _w: w,
 _solid: w !== undefined };
 }
+const digitsMade = new Map();
+function digitsWide(s) {
+let w = s.length - 1;
+for (let i = 0; i < s.length; i++) w += s[i] === ":" ? 2 : D.sd.w[s.charCodeAt(i) - 48] || 5;
+return w;
+}
+function digitsEl(id, s, x, y, tone, z) {
+const key = s + tone;
+let data = digitsMade.get(key);
+if (!data) {
+const lines = ["", "", "", "", "", "", ""], keys = "abcdefg";
+for (let i = 0; i < s.length; i++) {
+const d = s.charCodeAt(i) - 48, colon = s[i] === ":";
+const w = colon ? 2 : D.sd.w[d], rows = colon ? [0, 3, 3, 0, 3, 3, 0] : D.sd.r[d];
+for (let r = 0; r < 7; r++) {
+for (let k = w - 1; k >= 0; k--) lines[r] += rows[r] >> k & 1 ? keys[r] : ".";
+if (i < s.length - 1) lines[r] += ".";
+}
+}
+data = "! XPM2\n" + lines[0].length + " 7 8 1\n. c none\n";
+for (let r = 0; r < 7; r++) data += keys[r] + " c " + D.sd.t[tone][r] + "\n";
+data += lines.join("\n");
+if (digitsMade.size > 16) digitsMade.clear();
+digitsMade.set(key, data);
+}
+return { id: id, type: "xpmbitmap", x: x, y: y, align: "top_left", timeout: T, z_index: z === undefined ? 4 : z, data: data };
+}
+function clockEls(p, hour, ampm, y, faint) {
+const hh = hour.split(":")[0], mm = hour.split(":")[1];
+const hw = digitsWide(hour), x0 = 36 - ((hw + 2 + smallWidth(ampm)) >> 1);
+const cx = x0 + digitsWide(hh) + 1;
+return [digitsEl(p + "m2", hh, x0, y, "w"), digitsEl(p + "mc", ":", cx, y, "w"), digitsEl(p + "mm", mm, cx + 3, y, "w"),
+text(p + "m3", ampm, "small", x0 + hw + 2, y, faint)];
+}
 function span(el) {
 let w = el._w;
 if (w === undefined) {
@@ -209,6 +243,7 @@ const got = await call("POST", "display/draw",
 if (!got.ok) {
 errs.draw++;
 report("draw", got.status + " " + got.text.slice(0, 80));
+if (got.status !== 400) unsure();
 }
 return got.ok;
 }
@@ -284,6 +319,7 @@ if (ctl.held !== markOn || markOn) await mark();
 if (labelEnd) await unlabel();
 const now = Date.now(), lost = unanswered;
 let batch = [];
+let refused = false;
 const flush = async () => {
 if (batch.length === 0) return;
 const sent = batch;
@@ -293,6 +329,8 @@ const at = Date.now();
 for (let i = 0; i < sent.length; i++) {
 live.set(sent[i].el.id, { s: sent[i].s, t: at, el: sent[i].el });
 }
+} else {
+refused = true;
 }
 };
 for (let i = 0; i < els.length; i++) {
@@ -303,9 +341,10 @@ if (old && old.s === s && now - old.t < 400 * el.timeout) continue;
 batch.push({ el: el, s: s });
 if (batch.length === 4) await flush();       // (four: the pieces of a strip's middle go in one request)
 if (unanswered !== lost) return;             // the bar is not answering: this pass is over, the next one starts afresh
+if (refused) return;                         // the screen is another app's: so is the rest; the next pass sends all
 }
 await flush();
-if (partial || unanswered !== lost) return;
+if (partial || unanswered !== lost || refused) return;
 const keep = new Set();
 for (let i = 0; i < els.length; i++) keep.add(els[i].id);
 const stale = [];
@@ -759,6 +798,7 @@ for (let u = r + 1; u < 4; u++) if (st.grid[k * 4 + u]) st.drop[k] = st.t + 2;
 const GOLD = "#FFB838FF", SOFTW = "#D6DCE8FF", GREY = "#8088A0FF";
 const LEVELS = SIM.levels, COUNT = SIM.count;
 const TOP_Z = 2000000000;           // above every page: what covers the screen while a page is exchanged
+const Z_SKY = 1, Z_PTS = 2;       // 12/05: the stars' film over the backdrop; the points (under the pieces, with the score)
 const Z_HUD = 2, Z_HINT = 3, Z_PIECE = 4, Z_GEM = 5, Z_SLING = 6, Z_DOT = 7, Z_TRAIL = 8, Z_BALL = 9, Z_FX = 10;
 const GEM_PTS = 3, EMBER_PTS = 3, ONE_PTS = 5, MOST = 999;   // a gem, an ember left over, a round cleared with one shot
 const FRAME = 33;                   // ms a frame of the flight is given
@@ -879,6 +919,17 @@ live.set(el.id, { s: s, t: now, el: el });
 }
 if (parts.length) await postAll(parts, 8);
 }
+function due(els) {
+const seen = new Map(), now = Date.now();
+let n = 0;
+for (let i = 0; i < els.length; i++) {
+const el = els[i], s = wire(el), old = seen.get(el.id) || live.get(el.id);
+if (old && old.s === s && now - old.t < 400 * el.timeout && !(el.type === "animation" && !el.loop)) continue;
+n++;
+seen.set(el.id, { s: s, t: now });
+}
+return n;
+}
 async function under(els) {
 const fresh = [];
 for (let i = 0; i < els.length; i++) if (!live.has(els[i].id)) fresh.push(wire(els[i], OFF, 0));
@@ -954,14 +1005,14 @@ el.z_index = ZB + z;
 return el;
 };
 function titleEls(held, card) {
-const els = [tt(rect("bg", 0, 0, 72, 16, "#000000FF", 0), 0)];
+const els = [tt(rect("bg", 0, 0, 72, 16, "#000000FF", 0), 0), tt(film("sky", "sky", 0, 0, 0), 2)];
 if (!held) return els;
 els.push(tt(film("hold", "title_hold", 0, 0, 0), 1), tt(film("em", "ember", D.titleFork - 4, 3, 0), 2),
 tt(film("ok", "ok", 33, 0, 0), 8),           // the mark under Start: play (it bobs; above the cards' ground)
 tt(bitmap("gp", D.press, 59, 0, 0), 7),      // at the knob: the press mark (it stands still here), and under it what a press gives
 tt(words("gd", "GUIDE", "small", D.guide[0], D.guide[1], GREY, "top_left", 0), 7));
 const cx = D.titleX - 2, cy = 8;
-if (card) els.push(tt(rect("bk", cx - 1, 3, 43, 13, "#000000FF", 0), 4));
+if (card) els.push(tt(film("bk", "tcard", cx - 1, 3, 0), 4));        // (the bare sky where the word stands)
 if (card === 1) {                  // what Back does here: BACK, a mark, EXIT
 els.push(tt(words("c1", "BACK", "small", cx, cy, GREY, "top_left", 0), 5), tt(bitmap("ca", D.to, cx + 21, cy + 2, 0), 5),
 tt(words("c2", "EXIT", "small", cx + 27, cy, GREY, "top_left", 0), 5));
@@ -1074,7 +1125,24 @@ el.timeout = 3;
 return el;
 }
 function fieldEls(what) {
-return [g(film("bg", "bg", 0, 0, 0), 0), scoreEl(), slingEl(what)].concat(queueEls());
+return [g(film("bg", "bg", 0, 0, 0), 0), g(film("sky", "sky", 0, 0, 0), Z_SKY), scoreEl(), slingEl(what), pointsEl(-1)].concat(queueEls());
+}
+let ptTurn = 0;
+function pointsY(c) {
+const k = c >> 2, r = c & 3;
+let top = -1;
+for (let q = 3; q >= 0 && top < 0; q--) {
+const p = st.grid[k * 4 + q];
+if (p && !pc[p].gone) top = q;
+}
+const start = top > r ? cellY(k * 4 + top) - 7 : cellY(c) - D.ptAt[1] + 4;
+return Math.max(0, start - 4);
+}
+function pointsEl(c, n) {
+if (c < 0) return g(film("v", "pt", 0, 0, 0), Z_PTS, false);                       // waiting (it loops, unseen)
+const el = g(film("v", n ? "pc" : "pt", cellX(c) - D.ptAt[0], pointsY(c), 0, false), Z_PTS);
+el.section = n ? "c" + Math.min(19, n) : "g" + (1 + (ptTurn = 1 - ptTurn));
+return el;
 }
 function sceneEls() {
 const els = fieldEls("aim").concat(dotEls(true));
@@ -1135,6 +1203,7 @@ for (let p = 1; p < pc.length; p++) pc[p].dy = 0;
 }
 async function newGame() {
 games++;
+bestBefore = best;
 score = shown = 0;
 round = 1;
 await readSettings();
@@ -1272,7 +1341,8 @@ async function fly() {
 const b = st.b, hx = [], hy = [];
 hinted = true;
 shots++;
-let chain = 0;                                   // pieces that went without the ember touching them
+let chain = 0, chainAt = -1;                    // pieces that went without the ember touching them, the last one's place
+let ptWait = null, ptHeld = false;              // a gem's +3, if it would have cost the frame one more request
 fire(st, arc, level);
 await put([slingEl("off"), g(film("sn", arc ? "snb" : "sna", D.sl[0], D.sl[1], 0, false), Z_SLING), ballEl()].concat(dotEls(false), hintEls(false)));
 let t0 = Date.now(), done = 0, jolted = [], lastGem = 0, settled = false, calm = 0;
@@ -1303,11 +1373,16 @@ const p = e[1], c = e[4];
 pc[p].gone = true;
 out.push(pieceEl(p), fxEl(e[2] === ICE ? "ice" : e[2] === GEM ? "pop" : "stone", cellX(c), cellY(c)));
 if (e[2] === GEM) {
+ptWait = pointsEl(c);
+ptHeld = false;
 score = Math.min(MOST, score + GEM_PTS);
 gain += GEM_PTS;
 lastGem = Date.now();
 }
-if (e[3] !== 0) chain++;
+if (e[3] !== 0) {
+chain++;
+chainAt = c;                             // (where the collapse's points will rise)
+}
 if (e[3] === 0) {
 stop = e[2] === GEM ? 60 : 45;
 jolt(c >> 2, b.vx < 0 ? -1 : 1, jolted, out);
@@ -1360,6 +1435,12 @@ if (shown < score) {
 shown++;
 out.push(scoreEl());
 }
+if (ptWait) {                                  // the +3 rides in a request the frame sends anyway (or one frame later)
+if (ptHeld || due(out) % 8 !== 0) {
+out.push(ptWait);
+ptWait = null;
+} else ptHeld = true;
+}
 await put(out);
 if (stop) {                                    // a hit: everything stands still for a moment
 await sleep(stop);
@@ -1380,11 +1461,12 @@ if (stopped) return;
 st.b.on = false;
 st.ev.length = 0;
 await put([ballEl(), g(rect("t0", 0, 0, 1, 1, TAIL[0], 0), Z_TRAIL, false), g(rect("t1", 0, 0, 1, 1, TAIL[1], 0), Z_TRAIL, false),
-g(rect("t2", 0, 0, 1, 1, TAIL[2], 0), Z_TRAIL, false), g(rect("up", 0, 0, 3, 1, "#FFB838B0", 0), Z_BALL, false)]);
+g(rect("t2", 0, 0, 1, 1, TAIL[2], 0), Z_TRAIL, false), g(rect("up", 0, 0, 3, 1, "#FFB838B0", 0), Z_BALL, false)].concat(ptWait ? [ptWait] : []));
 if (chain >= 2) {                                // a collapse: a little extra, counted on in gold
 score = Math.min(MOST, score + chain);
 gain += chain;
 scoreHot = true;
+if (chainAt >= 0) await put([pointsEl(chainAt, chain)]);
 }
 while (shown < score && !stopped) {
 shown++;
@@ -1484,20 +1566,29 @@ el.z_index = ZB + z;
 return el;
 };
 let overStage = 0, overShown = 0, wasBest = false;
+let bestBefore = 0;                 // the best score as the game began (keep() raises `best` already when a round is cleared)
 function overEls() {
 const els = [oo(film("bg", "cold", 0, 0, 0), 0)];
-if (overStage >= 1) els.push(oo(words("l1", "SCORE", "small", 2, -1, GREY, "top_left", 0), 1), oo(words("n1", String(overShown), "bold", 2, 6, WHITE, "top_left", 0), 1));
+const gold = wasBest && overStage >= 2;         // (12/05: a new best - the score itself turns gold, and BEST with it)
+if (overStage >= 1) els.push(oo(words("l1", "SCORE", "small", 2, -1, GREY, "top_left", 0), 1), oo(words("n1", String(overShown), "bold", 2, 6, gold ? GOLD : WHITE, "top_left", 0), 1));
 if (overStage >= 2) {
 const far = bestRound > 0 && Math.floor((Date.now() - since) / 2600) % 2 === 1;
 const label = far ? "ROUND" : "BEST", n = String(far ? bestRound : best);
-els.push(oo(words("l2", label, "small", 70 - smallWidth(label), -1, GREY, "top_left", 0), 1),
+els.push(oo(words("l2", label, "small", 70 - smallWidth(label), -1, gold && !far ? GOLD : GREY, "top_left", 0), 1),
 oo(words("n2", n, "small", 70 - smallWidth(n), 8, far ? SOFTW : wasBest ? GOLD : SOFTW, "top_left", 0), 1));
 }
 if (overStage >= 3) els.push(oo(film("ok", "ok", 33, 0, 0), 1), oo(words("ag", "AGAIN?", "small", score >= 100 ? 25 : 23, 8, GOLD, "top_left", 0), 1));
+if (overStage >= 4) return els.concat(sheenEls());
 return els;
 }
+function sheenEls() {
+const s = String(score), out = [];
+for (let i = 0; i < s.length && i < 3; i++) out.push(oo(film("h" + i, "shn", 2 + 7 * i, 7, 0, false), 2));
+for (let i = 0; i < out.length; i++) out[i].section = "d" + s[i] + i;
+return out;
+}
 async function gameOver() {
-wasBest = score > best;
+wasBest = score > bestBefore;                    // (12/05: was `score > best`, which a round cleared had already raised)
 keep();
 busy = true;
 try {
@@ -1535,6 +1626,10 @@ await sleep(350);
 overStage = 3;
 since = Date.now();
 await put(overEls());
+if (wasBest && !stopped) {                       // (a request of its own: AGAIN? is not kept waiting by a new film)
+overStage = 4;
+await put(sheenEls());
+}
 }
 async function overStep() {
 const k = keys();

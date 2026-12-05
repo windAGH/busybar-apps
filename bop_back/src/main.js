@@ -9,7 +9,7 @@
 // of five pages shown the first time the app is used (images/bk_<n>.png: the player turns them), the start.
 // Nothing is made on a beat: a round moves or exchanges pictures that exist (see TIMING below).
 
-const D = {"app":"io.github.windagh.bop_back","acts":[{"k":"cat","n":"CAT","c":"#FF963CFF"},{"k":"forge","n":"FORGE","c":"#FFAA32FF"},{"k":"frog","n":"FROG","c":"#96E850FF"},{"k":"peck","n":"PECK","c":"#FF6050FF"},{"k":"pop","n":"POP","c":"#FFD650FF"}],"rh":[[[8,90,"x.x.x.x.",0,1],[8,90,"x.x.x...",1,1],[8,90,"x...x.x.",2,1],[8,90,"x.x...x.",3,1],[8,90,"..x.x.x.",4,1]],[[8,96,"x.x.xxx.",5,2],[8,96,"xxx.x.x.",6,2],[8,96,"x.xxx.x.",7,2],[8,96,"x.x.x.xx",8,2],[8,96,"xxx.xxx.",9,2]],[[8,104,"x..x..x.",10,3],[8,104,"x..xx.x.",11,3],[8,104,"x.xx..x.",12,3],[8,104,"x.x..xx.",13,3],[8,104,"x..x.xx.",14,3]],[[8,112,"xx.xx.x.",15,4],[8,112,"x..x.x.x",16,4],[8,112,"xxx..xx.",17,4],[8,112,"x.xx.xx.",18,4],[8,112,".xx.x.x.",19,4]],[[8,108,"x.x.x.x.x.xxx...",20,5],[8,108,"x..x..x.x.x.x...",21,5],[8,108,"x.xxx...x.xx..x.",22,5],[8,108,"x.x.xx..x.xx.x..",23,5],[8,108,"xxx.x...xxx.x...",24,5]],[[16,100,"x...x.xxx...x...",25,6],[16,100,"xx..x...xx..x...",26,6],[16,100,"x...xx..x...xx..",27,6],[16,100,"x.x.xx..x...x...",28,6],[16,100,"x...x...xx.xx...",29,6]],[[8,124,"x.xxx.xx",30,7],[8,124,"xx.x.xx.",31,7],[8,124,"xxx.xx.x",32,7],[8,124,"x..xxx.x",33,7],[8,124,".x.xx.x.",34,7]],[[8,130,"x.xx.x..x.x.xx..",35,8],[8,130,"x..x..x.x..xx.x.",36,8],[8,130,"xx.x..x.xx.x....",37,8],[8,130,"x.x.xx.x..x.x.x.",38,8],[16,112,"x..xx.x.x..xx.x.",39,8]]],"signs":{"superb":567,"ok":300,"again":700,"over":700},"book":5,"titleW":33,"marks":{"start":["..#..",".###.","#####"],"press":["#####",".###.","..#..",".....","#####"],"turn":["..#.#..",".##.##.","###.###",".##.##.","..#.#.."]},"gag":750,"logo":1667,"dimFrom":4,"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4},"smallGap":1};
+const D = {"app":"io.github.windagh.bop_back","acts":[{"k":"cat","n":"CAT","c":"#FF963CFF"},{"k":"forge","n":"FORGE","c":"#FFAA32FF"},{"k":"frog","n":"FROG","c":"#96E850FF"},{"k":"peck","n":"PECK","c":"#FF6050FF"},{"k":"pop","n":"POP","c":"#FFD650FF"}],"rh":[[[8,90,"x.x.x.x.",0,1],[8,90,"x.x.x...",1,1],[8,90,"x...x.x.",2,1],[8,90,"x.x...x.",3,1],[8,90,"..x.x.x.",4,1]],[[8,96,"x.x.xxx.",5,2],[8,96,"xxx.x.x.",6,2],[8,96,"x.xxx.x.",7,2],[8,96,"x.x.x.xx",8,2],[8,96,"xxx.xxx.",9,2]],[[8,104,"x..x..x.",10,3],[8,104,"x..xx.x.",11,3],[8,104,"x.xx..x.",12,3],[8,104,"x.x..xx.",13,3],[8,104,"x..x.xx.",14,3]],[[8,112,"xx.xx.x.",15,4],[8,112,"x..x.x.x",16,4],[8,112,"xxx..xx.",17,4],[8,112,"x.xx.xx.",18,4],[8,112,".xx.x.x.",19,4]],[[8,108,"x.x.x.x.x.xxx...",20,5],[8,108,"x..x..x.x.x.x...",21,5],[8,108,"x.xxx...x.xx..x.",22,5],[8,108,"x.x.xx..x.xx.x..",23,5],[8,108,"xxx.x...xxx.x...",24,5]],[[16,100,"x...x.xxx...x...",25,6],[16,100,"xx..x...xx..x...",26,6],[16,100,"x...xx..x...xx..",27,6],[16,100,"x.x.xx..x...x...",28,6],[16,100,"x...x...xx.xx...",29,6]],[[8,124,"x.xxx.xx",30,7],[8,124,"xx.x.xx.",31,7],[8,124,"xxx.xx.x",32,7],[8,124,"x..xxx.x",33,7],[8,124,".x.xx.x.",34,7]],[[8,130,"x.xx.x..x.x.xx..",35,8],[8,130,"x..x..x.x..xx.x.",36,8],[8,130,"xx.x..x.xx.x....",37,8],[8,130,"x.x.xx.x..x.x.x.",38,8],[16,112,"x..xx.x.x..xx.x.",39,8]]],"signs":{"superb":567,"ok":300,"again":700,"over":1367},"book":5,"titleW":33,"marks":{"start":["..#..",".###.","#####"],"press":["#####",".###.","..#..",".....","#####"],"turn":["..#.#..",".##.##.","###.###",".##.##.","..#.#.."]},"gag":750,"logo":1667,"dimFrom":4,"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4,"#":5},"smallGap":1};
 // ===== beat.js =====
 const HIT_MS = 120;                 // Relaxed (the default): a press this near its hit counts ...
 const PERFECT_MS = 60;              // ... and this near is perfect
@@ -464,7 +464,7 @@ newGame();
 mode = "card";
 }
 }
-const g = { hearts: HEARTS, shown: HEARTS, passed: 0, act: 0, rhythm: null, last: -1, again: false, newBest: false };
+const g = { hearts: HEARTS, shown: HEARTS, passed: 0, act: 0, rhythm: null, last: -1, again: false, newBest: false, streak: 0, superb: false };
 function newGame() {
 g.hearts = g.shown = D.hearts ? Math.max(1, Math.min(HEARTS, D.hearts)) : HEARTS;
 g.passed = 0;
@@ -472,6 +472,7 @@ g.rhythm = null;
 g.again = false;
 g.newBest = false;
 g.last = -1;
+g.streak = 0;
 }
 function levelNow() {
 let level = 1;
@@ -494,9 +495,14 @@ save();
 }
 const HEART_X = [22, 32, 42];
 let pre = [];                       // what the card made for the round, out of sight (the round's page takes it over)
+const STREAK_FROM = 2;              // SUPERB rounds in a row: from two on, the card shows a gold star and "X n"
 function cardEls(n, hearts) {
 const els = [rect("bg", 0, 0, 72, 16, BLACK, 0), text("r", "ROUND " + n, "bold", 36, -1, WHITE, "top_mid")];
 for (let i = 0; i < HEARTS; i++) els.push(image("h" + i, i < hearts ? "heart" : "heart_off", HEART_X[i], 8, 2));
+if (g.streak >= STREAK_FROM) {
+const s = "X" + Math.min(g.streak, 99), left = 70 - smallWidth(s);      // (top_right at 71 ends in column 69)
+els.push(image("s", "streak", left - 8, 9, 2), text("k", s, "small", 71, 8, "#FFCC40FF", "top_right"));
+}
 return tag(els, "c");
 }
 async function roundCard() {
@@ -509,7 +515,7 @@ await draw("card", cardEls(g.passed + 1, g.shown));
 const cardAt = Date.now();
 const E = roundEls(D.acts[g.act].k, g.rhythm[3], 64 / g.rhythm[2].length);
 const park = (part) => part[1].replace(/"x":-?\d+/, '"x":' + OFF);
-const warm = [E.contact(false), E.pose("ia"), E.pose("up"), E.pose("rec"), E.pose("hit"), E.says("watch"), E.says("3"), E.says("2"), E.says("1"),
+const warm = [E.contact(false, "g"), E.contact(false, "p"), E.pose("ia"), E.pose("up"), E.pose("rec"), E.pose("hit"), E.says("watch"), E.says("3"), E.says("2"), E.says("1"),
 E.says("go"), E.lamp(0, true), E.lamp(0, false), E.notes(true), E.notes(false)];
 pre = ["p_ht", "p_sc", "p_pn", "p_cu", "p_rl"];
 for (let i = 0; i < warm.length && !stopped; i++) {
@@ -544,7 +550,7 @@ await sleep(520);
 g.shown = g.hearts;
 live.clear();                                  // (the hearts were changed by hand: the next page takes all of it away)
 for (let i = 0; i < HEARTS; i++) loose.push("c_h" + i);
-loose.push("c_bg", "c_r");
+loose.push("c_bg", "c_r", "c_s", "c_k");
 await nap(Math.max(250, CARD_MS - (Date.now() - cardAt)));
 if (backs) {
 keys();
@@ -562,10 +568,14 @@ const img = (id, name, x, y, z) => [id, '{"id":"' + id + '","type":"image","path
 let level = 1;
 for (let l = 0; l < D.rh.length; l++) for (let i = 0; i < D.rh[l].length; i++) if (D.rh[l][i][3] === n) level = l + 1;
 const dim = D.dimFrom && level >= D.dimFrom;
+let cg = "p";                     // the contact picture's grade: <act>_hp (perfect) / <act>_hg (a hit)
 return {
 dim: dim,
 pose: (name) => img("p_sc", act + "_" + name, 0, 0, 2),                       // the act: columns 0-35
-contact: (on) => img("p_ht", act + "_hit", on ? 0 : OFF, 0, 50),             // the answer to a press: moved on
+contact: (on, grade) => {
+if (grade) cg = grade;
+return img("p_ht", act + "_h" + cg, on ? 0 : OFF, 0, 65);
+},
 says: (what) => img("p_pn", "pn_" + (what || "watch"), what ? 33 : OFF, 0, 60),   // the ONE prompt: watch, 3, 2, 1, go
 lamp: (k, white) => img("p_cu", "cu" + pitch + (white ? "_w" : "_a"), k === "park" ? (pitch === 8 ? -2 : 0) : k < 0 ? OFF : 4 + k * pitch, 13, 70),
 mark: (id, k, kind) => img(id, "mk" + pitch + "_" + kind, k < 0 ? OFF : 4 + k * pitch, 13, 80),
@@ -709,7 +719,7 @@ const me = res[best];
 me.done = true;
 me.d = Math.round(bd);
 me.perfect = Math.abs(bd) <= perfectMs;
-parts.push(contact(true));
+parts.push(contact(true, late ? null : me.perfect ? "p" : "g"));       // (still showing: it keeps its picture)
 const then = [contact(false), mark("p_m" + best, me.k, me.perfect ? "p" : "g")];
 if (gagged) then.push(pose("up"));
 if (late) then.push(late);
@@ -802,6 +812,7 @@ offs.push(res[i].d);
 }
 const N = res.length, need = Math.max(1, Math.floor(PASS_SHARE * N)), penalty = Math.max(0, strays - FREE_STRAYS);
 const pass = got - penalty >= need, superb = got === N && penalty === 0 && perfect >= Math.ceil(SUPERB_SHARE * N);
+g.superb = superb;
 offs.sort((x, y) => x - y);
 const median = offs.length ? offs[offs.length >> 1] : 0;
 let moved = false;
@@ -854,6 +865,7 @@ return;
 }
 keys();
 if (got === "pass") {
+g.streak = g.superb ? g.streak + 1 : 0;
 g.passed++;
 g.again = false;
 if (g.passed % BONUS_EVERY === 0 && g.hearts < HEARTS) g.hearts++;
@@ -868,6 +880,7 @@ endGame();
 mode = "title";
 }
 } else {
+g.streak = 0;
 g.again = true;
 g.hearts--;
 mode = g.hearts > 0 ? "card" : "over";
@@ -891,8 +904,11 @@ mode = "card";
 }
 let overTurn = 0, overHint = false;
 const dimmed = (c, dim) => c.slice(0, 7) + (dim ? "50" : "FF");
+let overFilm = false;
 function overEls(score, hint, dim) {
-const els = [rect("bg", 0, 0, 72, 16, BLACK, 0), film("sg", "sign_over", 0, 0, 2, false)];
+const els = [rect("bg", 0, 0, 72, 16, BLACK, 0)];
+if (overFilm) els.push(film("cu", "curtain", 0, 0, 2, false), film("sg", "sign_over", 0, 0, 3, false));
+else els.push(image("ss", "over_still", 0, 0, 2));
 if (hint) {
 els.push(text("hi", "PRESS START", "small", 36, 8, dimmed(WHITE, dim), "top_mid"));
 } else if (score !== null) {
@@ -905,9 +921,11 @@ async function gameOver() {
 if (onPage !== "over") {
 st.rounds += g.passed;
 save();
+overFilm = true;
 await draw("over", overEls(null));
 snd("fail");
 await sleep(D.signs.over + 500);
+overFilm = false;                              // (the still takes the films' place with the score)
 const steps = Math.min(g.passed, 8);
 for (let i = 0; i <= steps; i++) {             // the score counts up
 await show(overEls(steps ? Math.round(g.passed * i / steps) : 0));

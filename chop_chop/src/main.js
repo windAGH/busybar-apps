@@ -8,7 +8,7 @@
 // the animations), then the bar (its API, clock, controls, drawing), then the app (what is kept, the settings, the
 // guide, the pages, a round, the judging, the end of a game, the five best), then the start.
 
-const D = {"app":"io.github.windagh.chop_chop","name":"Chop Chop","foods":[{"n":"LOAF","h":8,"k":27,"pal":"a c #FBE9BC\nb c #F9E4B4\nc c #F8E0AE\nd c #F5DCA7\ne c #F3D9A0\nf c #F4CA91\ng c #ECA860\nh c #F29034\ni c #E28A39\nj c #DB7829\nk c #CE6F24\nl c #B3753D\nm c #BC6420\nn c #B06424\no c #B7601E\np c #AC5C1E\nq c #9D531A\nr c #845322\ns c #8E4B18\nt c #7A5325\nu c #844515\nv c #7A4014\nw c #723C12\nx c #6A3912\ny c #5C310F\nz c #4B280C","v":[{"L":35,"rows":["...xtttttttttttttttttttttttttttt...","..hiifgiiihhhfghhhhhhfghhhhhhffhh..",".ijjfgkkkkkifgjkjjjifgjjjjjifgjjhh.","zmoggooooolfgmmmmmkfgmmmmkjfgkkkkjz","vpllqqqqqpllqqqqqpllpppppnilopoomks","ssruuuuuussuussssssssssssqqsqqqqqpp","vxxxxxxxxxwwwwwwwwwwwwvvvvvvvvvvvuq","zzzzzzzzyyyyyyyyyyyyyyyyyyyyyyyyyzz"]},{"L":47,"rows":["...ytttttttttttttttttttttttttttttttttttttttx...","..hiifgiiiiihfghhhhhhfghhhhhhfghhhhhhffhhhhhh..",".ikjfgkkkkkjfgkkkkkifgjjjjjifgjjjjjifgjjjjjhgf.","zmoggppppolfgoooookfgmmmmmkfgmmmmmjfgkkkkkjfefz","vqllqqqqqqllqqqqqpllpqqpppllpppppnilpppponiglkl","ssruuuuuuusuuuuuussssssssssssssssqqsssqqqqqqqpn","vxxxxxxxxxxxxxwwwwwwwwwwwwwwwvvvvvvvvvvvvvvvuuq","zzzzzzzzzzyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyzz"]}],"face":["","c","ae","ace","nbdn","nacdn","nabcen","nabcden","naabcden"],"plain":1,"tint":["#FFC460FF","#B06424FF"],"cr":"#FFECBE"},{"n":"BAGUETTE","h":6,"k":27,"pal":"a c #FCEDC3\nb c #FAE7B9\nc c #F7E0AE\nd c #F6C276\ne c #EEAA50\nf c #F3A23B\ng c #DF9F4C\nh c #E78D2A\ni c #D68A30\nj c #CF7E25\nk c #C47828\nl c #BE7A2E\nm c #BB7223\nn c #B36D20\no c #A7661F\np c #995D1C\nq c #7E6536\nr c #7F5F2B\ns c #865C24\nt c #8F5619\nu c #885218\nv c #764714\nw c #64451B\nx c #673E12\ny c #633C11\nz c #482D0E","v":[{"L":59,"rows":[".......zwrrrrqqrrrrrrrqqrrrrrrrqqrrrrrrrqqrrrrrrrqwz.......","...wgefffffecdffffffecdffffffecdffffffecdffffffecdfffegw...",".lijjjkkkjgdgjjjjjjedgjjjjjiedgjjjiiiedghhhhhhedghhhhhhffi.","ztpppooonggnoooooldgnonnnnldgmnnnnnldglmmmmmldglmmmmmmmmnny","..zxvvvussuuuuuuussuuuuuutpptttttttppttttttpopppppppttuvz..",".....zzzyyyyyyyyyyyyyyyyyyyxxxxxxxxxxxxxxxxxxxxxxxxyzz....."]},{"L":41,"rows":[".......zwrrrrqqrrrrrrrqqrrrrrrrqwz.......","...wgefffffecdffffffecdffffffecdfffegw...",".liijjjjjjedgjjjjjiedgjjiiihedghhhhhhffi.","ztpppooonggnooonnldgmnnnnnldglmmmmmmmmnny","..zxvvvussuuuuuutpptttttttpptttpptttuvz..",".....zzzyyyyyyyyyyyxxxxxxxxxxxxxxyzz....."]}],"face":["","b","ac","abc","kack","kabck","kabbck"],"plain":0,"tint":["#FFD678FF","#C47828FF"],"cr":"#FFECBE"},{"n":"CUCUMBER","h":5,"k":26,"pal":"a c #F0FFD0\nb c #C4EEA0\nc c #8AD49A\nd c #89D099\ne c #88CE97\nf c #88CA96\ng c #5EAC5F\nh c #5EA95E\ni c #5DA85D\nj c #5DA55C\nk c #2C9642\nl c #1D9039\nm c #1B8A37\nn c #1A8435\no c #1A7E33\np c #1C7231\nq c #146B29\nr c #136729\ns c #166128\nt c #116027\nu c #0F5121\nv c #0E4C1E\nw c #0E4A1D\nx c #0D471D\ny c #0C431A","v":[{"L":47,"rows":[".sjjjjjjjjjjjjiiiiiiiiihhhhhhhhhgggggggggggggp.","pfffffffffffffffffffeefeeeeeddddddddddcccccccep","pppoooooooooooonnonnnnonnmnommmmnmmllnllllmlllo","wttttttttttttttrrtrrrrtrrrrtqqqqrqqqqrqqqqqqqqu",".yxyyyyxyyyyxyxxxwxxxxvwwwwvwwwvvvvvvuvvvvuuvy."]},{"L":55,"rows":[".sjjjjjjjjjjjjjjjiiiiiiiiiihhhhhhhhhhhgggggggggggggggp.","pfffffffffffffffffffffffeeeeeeeeedddddddddddcccdcccccep","pppoooopooooooooooonnnonnnnonmmmnmmmmnmmmlnmlllnllllmlo","wttttttttttttttttttrrrtrrrrtrrrrrqqqqrqqqqrqqqqrqqqqqqu",".yxyyyyxyyyyxyyyxxxxxxvwxxwvwwwwvwwwwvvvvvvvvvvuvvvuuy."]}],"face":["","a","bb","bab","kaak","kbabk"],"plain":1,"tint":["#78E26EFF","#22963EFF"],"cr":"#C4EEA0"},{"n":"AUBERGINE","h":8,"k":26,"pal":"a c #F5F1C6\nb c #F2EEC2\nc c #EFEBBD\nd c #EBE7B8\ne c #E8E4B4\nf c #D3B5E8\ng c #C59CE1\nh c #B68BD3\ni c #639B69\nj c #B177D8\nk c #9E65C5\nl c #725F83\nm c #2B5930\nn c #823CB4\no c #7A3FA2\np c #7435A0\nq c #6A3390\nr c #632A8A\ns c #542D71\nt c #532374\nu c #502270\nv c #451D60\nw c #3F1B57\nx c #301B3F\ny c #230F31","v":[{"L":39,"rows":[".....................xvqnkjjjjjjjjjjo..","...............xskjjhggffffffffffffffg.","....mmmmsokjhggffffffgghhhjjjjjjjjjjhgl","...iiiiihgghhhkkknoooppppppppppppppppok","..ymmsrqqqrrrrrrrrrrrrrrrrrrrrrrrrrrrrr","mmmmmmvuuuuuuuuuuuuuuuuuuutttttttttttux","yyymmmmmxwwwwwwwwwwwwwwvvvvvvvvvvvvvvw.","............yyyyyyyyyyyxxxxxxxxxxxxxy.."]},{"L":29,"rows":["................wqnjjjjjjjo..","...........wqjjggffffffffffg.","...mmmqkjhgffffgghhjjjjjjjhgl","..iiiihghhkknooopppppppppppok","..mmsqqqrrrrrrrrrrrrrrrrrrrrr","mmmmvuuuuuuuuuuuuuuttttttttux","yymmmmxwwwwwwwwwwvvvvvvvvvvw.",".........yyyyyyyyxxxxxxxxxy.."]}],"face":["","c","ae","ace","nbdn","nbcen","nacden","nabcden","nabcdeen"],"plain":0,"tint":["#C482F0FF","#7A34AAFF"],"cr":"#F0ECC4"},{"n":"FISH","h":7,"k":27,"pal":"a c #EDF5FA\nb c #ECF4FA\nc c #EBF4FA\nd c #E6EEF5\ne c #E2EAF0\nf c #FFAA88\ng c #CCDDEC\nh c #BCD2E8\ni c #B6CFE7\nj c #A1CFF2\nk c #A4C5E3\nl c #A1ABB4\nm c #83C4F1\nn c #58A4DF\no c #FF7A5C\np c #5F93C7\nq c #548CC8\nr c #748897\ns c #4F8DC9\nt c #4B88C5\nu c #4784C2\nv c #467EB3\nw c #4E7292\nx c #456077\ny c #304557\nz c #1F2F3E","v":[{"L":55,"rows":["........zyyvvvvvvvvxyyzz.............................yw","...yqsstttuuuuuuuuuuuuttssssqpwwyyz.............zwmmmmm",".stuuqyxqptquuqpqqpptqpttqtuqtuttuututssvwyzzynnnnnnnw.","kiiihhrlhiihlkhhihhiihhihhihhiihiihiiiikkikkkkjjjjjjr..",".ebbabbaabaaigabbabbaabaabbaabaabbabbbddhlryyxnnnnnnnw.","...xgedbbbbbhgbbbbbbbbbbbdddeellxxy.............zwmmmmm","........yxxllllllllrxxyz.............................yw"]},{"L":41,"rows":["......zywvvvvvxyzz.....................zw","..yqsstuuvuuuuuuttsssqvwyz..........xmmmm","zttuwzqtpvtppqqpqtqquttuutuusswyzzunnnnw.","kiiikxihhpkhhihhihhiihiihhiiikkikkjjjjr..","zcbbabbableacbabbaabaabbabbbddlryylnnnnw.","..xedbbbbkebbbbbbbbdeeilxy..........xmmmm","......yxrlllllrxyz.....................zw"]}],"face":["","f","oo","ofo","qffe","qofoe","qoffoe","qoofooe"],"plain":0,"tint":["#96D6FFFF","#3C7CBEFF"],"cr":"#FF9678"},{"n":"CARROT","h":6,"k":27,"pal":"a c #FFD678\nb c #FF9E32\nc c #FF9523\nd c #FD8F20\ne c #90B53E\nf c #F88519\ng c #F17A14\nh c #DE7617\ni c #DB6F12\nj c #E26810\nk c #D46A10\nl c #CF630D\nm c #C55E0D\nn c #BA590C\no c #B1550B\np c #A2510C\nq c #9C4B0A\nr c #954709\ns c #8E4409\nt c #83490F\nu c #803F09\nv c #7A3A08\nw c #723808\nx c #6E3507\ny c #673207\nz c #492909","v":[{"L":47,"rows":["....z..........................................","..zdfddcchotzz.................................","eekikiijhgggfffdddfkttz........................","eeloonnnnmmmllkkijjjgggfgfddfkttzz.............","..qssssrrqqqqppppoooonnnmmlllkjjjggggfffmmmruy.","..xyyyyyywxxxxxxwvwwvvvvsuuusussssrrqqqqvvvyzz."]},{"L":39,"rows":[".......................................","...dfdccktyz...........................","eekikijgggfffdccktyz...................","eelnonnmmmllkkjjggggffddmtwz...........","..qsssrrrqqpppooonnnmmllljjgggfffkmmuy.","..xyyyyyywxxxwwwwuvvvuuussssrrrqquvvzz."]}],"face":["","a","bb","bab","jaaj","jbaaj","jbaabj"],"plain":0,"tint":["#FFBE54FF","#F67C16FF"],"cr":"#FFAA46"},{"n":"SAUSAGE","h":5,"k":26,"pal":"a c #FFB7A3\nb c #FFB39F\nc c #FFAF9B\nd c #FFA995\ne c #F2A493\nf c #E6A091\ng c #E19E90\nh c #DC9D8F\ni c #BF6E55\nj c #BC6D54\nk c #BA6C53\nl c #B0654F\nm c #BE462E\nn c #AE4631\no c #B2432D\np c #AB412B\nq c #A33E29\nr c #903624\ns c #843120\nt c #7A3222\nu c #792C1E\nv c #622518\nw c #5E2317\nx c #5A2216\ny c #531F14","v":[{"L":29,"rows":["..tkkkkkkkkjjjjjjiiiiiiiiit..",".lhhhhhghhggggffhgffffffgfel.","uqqqqqqqqqqppppqppooooppommmu",".yuuuuuusssssssssssssssrrrrv.","..yyyxxxxxxxxwwwwwwwvvvvvvy.."]},{"L":41,"rows":["..tkkkkkkkkkkkkkjjjjjjjjiiiiiiiiiiiiiit..",".lhhhhhhhhhggggghhggfffghffffffgffffeeel.","uqqqqqqqqqqqqqqqqpppppqqpooooopooooomoonu",".yuuuuuuuuutssusssssssssssssssrrrrrrrrrv.","..yyyyyyxxxxxxxxxxxxwwwwwwwwvvvvvvvvvvy.."]}],"face":["","c","ad","acd","mbdm","macdm"],"plain":1,"tint":["#FF9668FF","#CC4C32FF"],"cr":"#FFB4A0"},{"n":"ROLL CAKE","h":7,"k":26,"pal":"a c #FFFAEC\nb c #F3D190\nc c #F3C467\nd c #F5C057\ne c #EDB95D\nf c #F4B84C\ng c #E9B555\nh c #E3B051\ni c #D9A94B\nj c #D1A14D\nk c #C39844\nl c #B88E40\nm c #BF8649\nn c #AC863B\no c #A37F3A\np c #C17230\nq c #A07634\nr c #917235\ns c #8B6C30\nt c #B2692D\nu c #B0682C\nv c #7F632C\nw c #715827\nx c #695224\ny c #5E4921","v":[{"L":39,"rows":[".uuubmuumbtttbtttmmjmppmbpppampphbpppb.","yhhhcghgecgggcgeeedcdddccdddccddccccccy","rjjjjiiiiiiiiihhhhhhhgggggggddddddddddr","olllllllllkkkkkkkkkkkkkjjjjjjjjjiiiiiin","mqqqqqqqqoooooooooonnnnnnnnnnnnlllllllj","rvvvvvvvvvvvvvvvsssssssssssssrrrrrrrrrn","yyyyyyyyyyyyyxxxxxxxxxxxxxxxxxxwwwwwwwv"]},{"L":35,"rows":[".uuubmuumbtttbttpmmjmppmbpppamppeb.","yhhhcghgecgggceeeddccddccdddbcccccy","rjjjjiiiiiiihhhhhhhggggggdddddddddr","ollllllllkkkkkkkkkkkkjjjjjjjjiiiiin","mqqqqqqqooooooooonnnnnnnnnnnllllllk","rvvvvvvvvvvvvvssssssssssssrrrrrrrrn","yyyyyyyyyyyyxxxxxxxxxxxxxxxxwwwwwwv"]}],"face":["","u","uf","uff","ufaf","ufaff","ufafaf","ufafaff"],"plain":1,"tint":["#FFE496FF","#B0682CFF"],"cr":"#FFF0C8"},{"n":"TOFU","h":6,"k":27,"pal":"a c #FFFFFA\nb c #FEFEF7\nc c #FCFCF4\nd c #FBFAF1\ne c #FAF8EE\nf c #F8F6EA\ng c #F3F4E4\nh c #E6DDBD\ni c #E4DBBC\nj c #E1D9B9\nk c #DCD3B3\nl c #B7DAA5\nm c #D2C9AA\nn c #CEC5A6\no c #C7BD9E\np c #BFB596\nq c #BAB091\nr c #B6AC8D\ns c #B1A78A\nt c #ABA183\nu c #A69B7C\nv c #A09577\nw c #9C9173\nx c #978C6D\ny c #8F8365\nz c #847A5E","v":[{"L":29,"rows":[".gailaaaaaallaaaaaaaaaxiaaaa.","zjjjjjjjjjjjjjiiiiiiiiihhhhhy","tnnnnnnnnnnnnmmmmmmmmmmmmmmms","osrrrrrrqqqqqqpppppppppooooom","uwwwwwvvvvvuuuuutttttttsssssp","zzzzzzzzzzyyyyyyyxxxxxxwwwvvu"]},{"L":39,"rows":[".gailaaaaaallaaaaaaaaaxiaaaaaaaaalgaaa.","zjjjjjjjjjjjjjjjjjiiiiiiiiiiiihhhhhhhhy","tnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmks","osrrrrrrrrqqqqqqqqqppppppppppppooooooom","uwwwwwwwvvvvvvuuuuuuuuttttttttsssssssrp","zzzzzzzzzzzzzzyyyyyyyyyxxxxxxxwwwwwvvvu"]}],"face":["","e","cf","beg","bdfg","bcefg","bcdefg"],"plain":1,"tint":["#FFFFF6FF","#B0A88CFF"],"cr":"#FFFFF6"},{"n":"SUSHI ROLL","h":6,"k":27,"pal":"a c #FFFFF8\nb c #BDD9CB\nc c #B9AF9C\nd c #619E8A\ne c #8A9986\nf c #659285\ng c #4C947C\nh c #FF8442\ni c #B27746\nj c #608474\nk c #41866F\nl c #1A6854\nm c #1A5949\nn c #185445\no c #175042\np c #164D3F\nq c #11483A\nr c #0F4336\ns c #0F4134\nt c #0E3D31\nu c #0D382D\nv c #0C362C\nw c #0B3229\nx c #0A2C24\ny c #092A22\nz c #092820","v":[{"L":41,"rows":[".bkggkgkgkkgkgkggkgkggkgkgkggkgkggkdkggb.","cbjfjffjdjffjdjdjffjdjffjdjdffdjdjfdjdjbc","hippqoppopopoopnpnoonpnonnomonnnmomnnmnih","hitttttsttstsssssrsrrsrsrrrrrqrqqrqrqqqih","eewwwwwwvwvvvvvvvvvvvvuuuuuuuuuuuuuututee",".ezyzyzzyzxzyyzxzxyyxzxyxxyxyxxxxxxxxxxe."]},{"L":59,"rows":[".bkggkgkgkkgkgkggkgkggkgkgkkgkgkggkgkggkgkgkggkgkggkgkgggb.","cbjfjffjdjffjdjfjffjdjffjdjffjdjdjffjdjffjdjdffdjdjffjdjdbc","hippqpppppoppppopoppopnpoopnpnoonpnonnomonnomomnnmomnmmnmih","hittttttttststsststsssssrssrsrsrrrrsrrrrrqrrqrqrqqrqrqqqqih","eewwwwwwwwwwwvwvvvvvvvvvvvvvvvvvuuuuuuuuuuuuuuuuuuuuututtee",".ezyzyzzyzyzyyzxzyzzxzxzyyzxzxyyxyxyxxyxyxxxxyxxxxxxxxxxwe."]}],"face":["","h","aa","aha","lhhl","lahal","lahhal"],"plain":1,"tint":["#60BE96FF","#165C4AFF"],"cr":"#FFFFF8"}],"times":[5,6,7,8,9,10,12],"chopOut":225,"ruined":1900,"ruinedOut":600,"flash":367,"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4},"smallGap":1,"xl":{"0":7,"1":4,"2":7,"3":7,"4":7,"5":7,"6":7,"7":7,"8":7,"9":7},"bold":{"0":6,"1":6,"2":6,"3":6,"4":6,"5":6,"6":6,"7":6,"8":6,"9":6,"A":6,"B":6,"C":6,"D":6,"E":5,"F":5,"G":6,"H":6,"I":4,"J":5,"K":6,"L":5,"M":9,"N":7,"O":6,"P":6,"Q":6,"R":6,"S":6,"T":6,"U":6,"V":7,"W":10,"X":6,"Y":6,"Z":6," ":4},"normal":{"0":5,"1":5,"2":5,"3":5,"4":5,"5":5,"6":5,"7":5,"8":5,"9":5}};
+const D = {"app":"io.github.windagh.chop_chop","name":"Chop Chop","foods":[{"n":"LOAF","h":8,"k":27,"pal":"a c #FBE9BC\nb c #F9E4B4\nc c #F8E0AE\nd c #F5DCA7\ne c #F3D9A0\nf c #F4CA91\ng c #ECA860\nh c #F29034\ni c #E28A39\nj c #DB7829\nk c #CE6F24\nl c #B3753D\nm c #BC6420\nn c #B06424\no c #B7601E\np c #AC5C1E\nq c #9D531A\nr c #845322\ns c #8E4B18\nt c #7A5325\nu c #844515\nv c #7A4014\nw c #723C12\nx c #6A3912\ny c #5C310F\nz c #4B280C","v":[{"L":35,"rows":["...xtttttttttttttttttttttttttttt...","..hiifgiiihhhfghhhhhhfghhhhhhffhh..",".ijjfgkkkkkifgjkjjjifgjjjjjifgjjhh.","zmoggooooolfgmmmmmkfgmmmmkjfgkkkkjz","vpllqqqqqpllqqqqqpllpppppnilopoomks","ssruuuuuussuussssssssssssqqsqqqqqpp","vxxxxxxxxxwwwwwwwwwwwwvvvvvvvvvvvuq","zzzzzzzzyyyyyyyyyyyyyyyyyyyyyyyyyzz"]},{"L":47,"rows":["...ytttttttttttttttttttttttttttttttttttttttx...","..hiifgiiiiihfghhhhhhfghhhhhhfghhhhhhffhhhhhh..",".ikjfgkkkkkjfgkkkkkifgjjjjjifgjjjjjifgjjjjjhgf.","zmoggppppolfgoooookfgmmmmmkfgmmmmmjfgkkkkkjfefz","vqllqqqqqqllqqqqqpllpqqpppllpppppnilpppponiglkl","ssruuuuuuusuuuuuussssssssssssssssqqsssqqqqqqqpn","vxxxxxxxxxxxxxwwwwwwwwwwwwwwwvvvvvvvvvvvvvvvuuq","zzzzzzzzzzyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyzz"]}],"face":["","c","ae","ace","nbdn","nacdn","nabcen","nabcden","naabcden"],"plain":1,"tint":["#FFC460FF","#B06424FF"],"cr":"#FFECBE"},{"n":"BAGUETTE","h":6,"k":27,"pal":"a c #FCEDC3\nb c #FAE7B9\nc c #F7E0AE\nd c #F6C276\ne c #EEAA50\nf c #F3A23B\ng c #DF9F4C\nh c #E78D2A\ni c #D68A30\nj c #CF7E25\nk c #C47828\nl c #BE7A2E\nm c #BB7223\nn c #B36D20\no c #A7661F\np c #995D1C\nq c #7E6536\nr c #7F5F2B\ns c #865C24\nt c #8F5619\nu c #885218\nv c #764714\nw c #64451B\nx c #673E12\ny c #633C11\nz c #482D0E","v":[{"L":59,"rows":[".......zwrrrrqqrrrrrrrqqrrrrrrrqqrrrrrrrqqrrrrrrrqwz.......","...wgefffffecdffffffecdffffffecdffffffecdffffffecdfffegw...",".lijjjkkkjgdgjjjjjjedgjjjjjiedgjjjiiiedghhhhhhedghhhhhhffi.","ztpppooonggnoooooldgnonnnnldgmnnnnnldglmmmmmldglmmmmmmmmnny","..zxvvvussuuuuuuussuuuuuutpptttttttppttttttpopppppppttuvz..",".....zzzyyyyyyyyyyyyyyyyyyyxxxxxxxxxxxxxxxxxxxxxxxxyzz....."]},{"L":41,"rows":[".......zwrrrrqqrrrrrrrqqrrrrrrrqwz.......","...wgefffffecdffffffecdffffffecdfffegw...",".liijjjjjjedgjjjjjiedgjjiiihedghhhhhhffi.","ztpppooonggnooonnldgmnnnnnldglmmmmmmmmnny","..zxvvvussuuuuuutpptttttttpptttpptttuvz..",".....zzzyyyyyyyyyyyxxxxxxxxxxxxxxyzz....."]}],"face":["","b","ac","abc","kack","kabck","kabbck"],"plain":0,"tint":["#FFD678FF","#C47828FF"],"cr":"#FFECBE"},{"n":"CUCUMBER","h":5,"k":26,"pal":"a c #F0FFD0\nb c #C4EEA0\nc c #8AD49A\nd c #89D099\ne c #88CE97\nf c #88CA96\ng c #5EAC5F\nh c #5EA95E\ni c #5DA85D\nj c #5DA55C\nk c #2C9642\nl c #1D9039\nm c #1B8A37\nn c #1A8435\no c #1A7E33\np c #1C7231\nq c #146B29\nr c #136729\ns c #166128\nt c #116027\nu c #0F5121\nv c #0E4C1E\nw c #0E4A1D\nx c #0D471D\ny c #0C431A","v":[{"L":47,"rows":[".sjjjjjjjjjjjjiiiiiiiiihhhhhhhhhgggggggggggggp.","pfffffffffffffffffffeefeeeeeddddddddddcccccccep","pppoooooooooooonnonnnnonnmnommmmnmmllnllllmlllo","wttttttttttttttrrtrrrrtrrrrtqqqqrqqqqrqqqqqqqqu",".yxyyyyxyyyyxyxxxwxxxxvwwwwvwwwvvvvvvuvvvvuuvy."]},{"L":55,"rows":[".sjjjjjjjjjjjjjjjiiiiiiiiiihhhhhhhhhhhgggggggggggggggp.","pfffffffffffffffffffffffeeeeeeeeedddddddddddcccdcccccep","pppoooopooooooooooonnnonnnnonmmmnmmmmnmmmlnmlllnllllmlo","wttttttttttttttttttrrrtrrrrtrrrrrqqqqrqqqqrqqqqrqqqqqqu",".yxyyyyxyyyyxyyyxxxxxxvwxxwvwwwwvwwwwvvvvvvvvvvuvvvuuy."]}],"face":["","a","bb","bab","kaak","kbabk"],"plain":1,"tint":["#78E26EFF","#22963EFF"],"cr":"#C4EEA0"},{"n":"AUBERGINE","h":8,"k":26,"pal":"a c #F5F1C6\nb c #F2EEC2\nc c #EFEBBD\nd c #EBE7B8\ne c #E8E4B4\nf c #D3B5E8\ng c #C59CE1\nh c #B68BD3\ni c #639B69\nj c #B177D8\nk c #9E65C5\nl c #725F83\nm c #2B5930\nn c #823CB4\no c #7A3FA2\np c #7435A0\nq c #6A3390\nr c #632A8A\ns c #542D71\nt c #532374\nu c #502270\nv c #451D60\nw c #3F1B57\nx c #301B3F\ny c #230F31","v":[{"L":39,"rows":[".....................xvqnkjjjjjjjjjjo..","...............xskjjhggffffffffffffffg.","....mmmmsokjhggffffffgghhhjjjjjjjjjjhgl","...iiiiihgghhhkkknoooppppppppppppppppok","..ymmsrqqqrrrrrrrrrrrrrrrrrrrrrrrrrrrrr","mmmmmmvuuuuuuuuuuuuuuuuuuutttttttttttux","yyymmmmmxwwwwwwwwwwwwwwvvvvvvvvvvvvvvw.","............yyyyyyyyyyyxxxxxxxxxxxxxy.."]},{"L":29,"rows":["................wqnjjjjjjjo..","...........wqjjggffffffffffg.","...mmmqkjhgffffgghhjjjjjjjhgl","..iiiihghhkknooopppppppppppok","..mmsqqqrrrrrrrrrrrrrrrrrrrrr","mmmmvuuuuuuuuuuuuuuttttttttux","yymmmmxwwwwwwwwwwvvvvvvvvvvw.",".........yyyyyyyyxxxxxxxxxy.."]}],"face":["","c","ae","ace","nbdn","nbcen","nacden","nabcden","nabcdeen"],"plain":0,"tint":["#C482F0FF","#7A34AAFF"],"cr":"#F0ECC4"},{"n":"FISH","h":7,"k":27,"pal":"a c #EDF5FA\nb c #ECF4FA\nc c #EBF4FA\nd c #E6EEF5\ne c #E2EAF0\nf c #FFAA88\ng c #CCDDEC\nh c #BCD2E8\ni c #B6CFE7\nj c #A1CFF2\nk c #A4C5E3\nl c #A1ABB4\nm c #83C4F1\nn c #58A4DF\no c #FF7A5C\np c #5F93C7\nq c #548CC8\nr c #748897\ns c #4F8DC9\nt c #4B88C5\nu c #4784C2\nv c #467EB3\nw c #4E7292\nx c #456077\ny c #304557\nz c #1F2F3E","v":[{"L":55,"rows":["........zyyvvvvvvvvxyyzz.............................yw","...yqsstttuuuuuuuuuuuuttssssqpwwyyz.............zwmmmmm",".stuuqyxqptquuqpqqpptqpttqtuqtuttuututssvwyzzynnnnnnnw.","kiiihhrlhiihlkhhihhiihhihhihhiihiihiiiikkikkkkjjjjjjr..",".ebbabbaabaaigabbabbaabaabbaabaabbabbbddhlryyxnnnnnnnw.","...xgedbbbbbhgbbbbbbbbbbbdddeellxxy.............zwmmmmm","........yxxllllllllrxxyz.............................yw"]},{"L":41,"rows":["......zywvvvvvxyzz.....................zw","..yqsstuuvuuuuuuttsssqvwyz..........xmmmm","zttuwzqtpvtppqqpqtqquttuutuusswyzzunnnnw.","kiiikxihhpkhhihhihhiihiihhiiikkikkjjjjr..","zcbbabbableacbabbaabaabbabbbddlryylnnnnw.","..xedbbbbkebbbbbbbbdeeilxy..........xmmmm","......yxrlllllrxyz.....................zw"]}],"face":["","f","oo","ofo","qffe","qofoe","qoffoe","qoofooe"],"plain":0,"tint":["#96D6FFFF","#3C7CBEFF"],"cr":"#FF9678"},{"n":"CARROT","h":6,"k":27,"pal":"a c #FFD678\nb c #FF9E32\nc c #FF9523\nd c #FD8F20\ne c #90B53E\nf c #F88519\ng c #F17A14\nh c #DE7617\ni c #DB6F12\nj c #E26810\nk c #D46A10\nl c #CF630D\nm c #C55E0D\nn c #BA590C\no c #B1550B\np c #A2510C\nq c #9C4B0A\nr c #954709\ns c #8E4409\nt c #83490F\nu c #803F09\nv c #7A3A08\nw c #723808\nx c #6E3507\ny c #673207\nz c #492909","v":[{"L":47,"rows":["....z..........................................","..zdfddcchotzz.................................","eekikiijhgggfffdddfkttz........................","eeloonnnnmmmllkkijjjgggfgfddfkttzz.............","..qssssrrqqqqppppoooonnnmmlllkjjjggggfffmmmruy.","..xyyyyyywxxxxxxwvwwvvvvsuuusussssrrqqqqvvvyzz."]},{"L":39,"rows":[".......................................","...dfdccktyz...........................","eekikijgggfffdccktyz...................","eelnonnmmmllkkjjggggffddmtwz...........","..qsssrrrqqpppooonnnmmllljjgggfffkmmuy.","..xyyyyyywxxxwwwwuvvvuuussssrrrqquvvzz."]}],"face":["","a","bb","bab","jaaj","jbaaj","jbaabj"],"plain":0,"tint":["#FFBE54FF","#F67C16FF"],"cr":"#FFAA46"},{"n":"SAUSAGE","h":5,"k":26,"pal":"a c #FFB7A3\nb c #FFB39F\nc c #FFAF9B\nd c #FFA995\ne c #F2A493\nf c #E6A091\ng c #E19E90\nh c #DC9D8F\ni c #BF6E55\nj c #BC6D54\nk c #BA6C53\nl c #B0654F\nm c #BE462E\nn c #AE4631\no c #B2432D\np c #AB412B\nq c #A33E29\nr c #903624\ns c #843120\nt c #7A3222\nu c #792C1E\nv c #622518\nw c #5E2317\nx c #5A2216\ny c #531F14","v":[{"L":29,"rows":["..tkkkkkkkkjjjjjjiiiiiiiiit..",".lhhhhhghhggggffhgffffffgfel.","uqqqqqqqqqqppppqppooooppommmu",".yuuuuuusssssssssssssssrrrrv.","..yyyxxxxxxxxwwwwwwwvvvvvvy.."]},{"L":41,"rows":["..tkkkkkkkkkkkkkjjjjjjjjiiiiiiiiiiiiiit..",".lhhhhhhhhhggggghhggfffghffffffgffffeeel.","uqqqqqqqqqqqqqqqqpppppqqpooooopooooomoonu",".yuuuuuuuuutssusssssssssssssssrrrrrrrrrv.","..yyyyyyxxxxxxxxxxxxwwwwwwwwvvvvvvvvvvy.."]}],"face":["","c","ad","acd","mbdm","macdm"],"plain":1,"tint":["#FF9668FF","#CC4C32FF"],"cr":"#FFB4A0"},{"n":"ROLL CAKE","h":7,"k":26,"pal":"a c #FFFAEC\nb c #F3D190\nc c #F3C467\nd c #F5C057\ne c #EDB95D\nf c #F4B84C\ng c #E9B555\nh c #E3B051\ni c #D9A94B\nj c #D1A14D\nk c #C39844\nl c #B88E40\nm c #BF8649\nn c #AC863B\no c #A37F3A\np c #C17230\nq c #A07634\nr c #917235\ns c #8B6C30\nt c #B2692D\nu c #B0682C\nv c #7F632C\nw c #715827\nx c #695224\ny c #5E4921","v":[{"L":39,"rows":[".uuubmuumbtttbtttmmjmppmbpppampphbpppb.","yhhhcghgecgggcgeeedcdddccdddccddccccccy","rjjjjiiiiiiiiihhhhhhhgggggggddddddddddr","olllllllllkkkkkkkkkkkkkjjjjjjjjjiiiiiin","mqqqqqqqqoooooooooonnnnnnnnnnnnlllllllj","rvvvvvvvvvvvvvvvsssssssssssssrrrrrrrrrn","yyyyyyyyyyyyyxxxxxxxxxxxxxxxxxxwwwwwwwv"]},{"L":35,"rows":[".uuubmuumbtttbttpmmjmppmbpppamppeb.","yhhhcghgecgggceeeddccddccdddbcccccy","rjjjjiiiiiiihhhhhhhggggggdddddddddr","ollllllllkkkkkkkkkkkkjjjjjjjjiiiiin","mqqqqqqqooooooooonnnnnnnnnnnllllllk","rvvvvvvvvvvvvvssssssssssssrrrrrrrrn","yyyyyyyyyyyyxxxxxxxxxxxxxxxxwwwwwwv"]}],"face":["","u","uf","uff","ufaf","ufaff","ufafaf","ufafaff"],"plain":1,"tint":["#FFE496FF","#B0682CFF"],"cr":"#FFF0C8"},{"n":"TOFU","h":6,"k":27,"pal":"a c #FFFFFA\nb c #FEFEF7\nc c #FCFCF4\nd c #FBFAF1\ne c #FAF8EE\nf c #F8F6EA\ng c #F3F4E4\nh c #E6DDBD\ni c #E4DBBC\nj c #E1D9B9\nk c #DCD3B3\nl c #B7DAA5\nm c #D2C9AA\nn c #CEC5A6\no c #C7BD9E\np c #BFB596\nq c #BAB091\nr c #B6AC8D\ns c #B1A78A\nt c #ABA183\nu c #A69B7C\nv c #A09577\nw c #9C9173\nx c #978C6D\ny c #8F8365\nz c #847A5E","v":[{"L":29,"rows":[".gailaaaaaallaaaaaaaaaxiaaaa.","zjjjjjjjjjjjjjiiiiiiiiihhhhhy","tnnnnnnnnnnnnmmmmmmmmmmmmmmms","osrrrrrrqqqqqqpppppppppooooom","uwwwwwvvvvvuuuuutttttttsssssp","zzzzzzzzzzyyyyyyyxxxxxxwwwvvu"]},{"L":39,"rows":[".gailaaaaaallaaaaaaaaaxiaaaaaaaaalgaaa.","zjjjjjjjjjjjjjjjjjiiiiiiiiiiiihhhhhhhhy","tnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmks","osrrrrrrrrqqqqqqqqqppppppppppppooooooom","uwwwwwwwvvvvvvuuuuuuuuttttttttsssssssrp","zzzzzzzzzzzzzzyyyyyyyyyxxxxxxxwwwwwvvvu"]}],"face":["","e","cf","beg","bdfg","bcefg","bcdefg"],"plain":1,"tint":["#FFFFF6FF","#B0A88CFF"],"cr":"#FFFFF6"},{"n":"SUSHI ROLL","h":6,"k":27,"pal":"a c #FFFFF8\nb c #BDD9CB\nc c #B9AF9C\nd c #619E8A\ne c #8A9986\nf c #659285\ng c #4C947C\nh c #FF8442\ni c #B27746\nj c #608474\nk c #41866F\nl c #1A6854\nm c #1A5949\nn c #185445\no c #175042\np c #164D3F\nq c #11483A\nr c #0F4336\ns c #0F4134\nt c #0E3D31\nu c #0D382D\nv c #0C362C\nw c #0B3229\nx c #0A2C24\ny c #092A22\nz c #092820","v":[{"L":41,"rows":[".bkggkgkgkkgkgkggkgkggkgkgkggkgkggkdkggb.","cbjfjffjdjffjdjdjffjdjffjdjdffdjdjfdjdjbc","hippqoppopopoopnpnoonpnonnomonnnmomnnmnih","hitttttsttstsssssrsrrsrsrrrrrqrqqrqrqqqih","eewwwwwwvwvvvvvvvvvvvvuuuuuuuuuuuuuututee",".ezyzyzzyzxzyyzxzxyyxzxyxxyxyxxxxxxxxxxe."]},{"L":59,"rows":[".bkggkgkgkkgkgkggkgkggkgkgkkgkgkggkgkggkgkgkggkgkggkgkgggb.","cbjfjffjdjffjdjfjffjdjffjdjffjdjdjffjdjffjdjdffdjdjffjdjdbc","hippqpppppoppppopoppopnpoopnpnoonpnonnomonnomomnnmomnmmnmih","hittttttttststsststsssssrssrsrsrrrrsrrrrrqrrqrqrqqrqrqqqqih","eewwwwwwwwwwwvwvvvvvvvvvvvvvvvvvuuuuuuuuuuuuuuuuuuuuututtee",".ezyzyzzyzyzyyzxzyzzxzxzyyzxzxyyxyxyxxyxyxxxxyxxxxxxxxxxwe."]}],"face":["","h","aa","aha","lhhl","lahal","lahhal"],"plain":1,"tint":["#60BE96FF","#165C4AFF"],"cr":"#FFFFF8"}],"times":[5,6,7,8,9,10,12],"crumbs":[[[-1,-3,0],[1,-3,1],[-2,-2,0],[2,-2,1],[-1,-3,0],[1,-2,1]],[[-3,-3,0],[3,-4,1],[-5,-2,0],[4,-1,1],[-1,-4,0],[1,-2,1]]],"chop":{"P":["####.","##.##","##.##","####.","##...","##..."],"E":["#####","##...","####.","##...","##...","#####"],"R":["####.","##.##","##.##","####.","##.##","##.##"],"F":["#####","##...","####.","##...","##...","##..."],"C":[".####","##...","##...","##...","##...",".####"],"T":["######","..##..","..##..","..##..","..##..","..##.."],"L":["##...","##...","##...","##...","##...","#####"],"A":[".###.","##.##","##.##","#####","##.##","##.##"],"N":["##..##","###.##","######","##.###","##..##","##..##"],"D":["####.","##.##","##.##","##.##","##.##","####."],"O":[".###.","##.##","##.##","##.##","##.##",".###."],"U":["##.##","##.##","##.##","##.##","##.##",".###."],"G":[".####","##...","##...","##.##","##.##",".####"],"H":["##.##","##.##","#####","##.##","##.##","##.##"],"I":["##","##","##","##","##","##"],"0":[".###.","##.##","##.##","##.##","##.##",".###."],"1":[".##","###",".##",".##",".##",".##"],"2":["####.","...##","..##.",".##..","##...","#####"],"3":["####.","...##",".###.","...##","...##","####."],"4":["##.##","##.##","##.##","#####","...##","...##"],"5":["#####","##...","####.","...##","...##","####."],"6":[".###.","##...","####.","##.##","##.##",".###."],"7":["#####","...##","..##.","..##.",".##..",".##.."],"8":[".###.","##.##",".###.","##.##","##.##",".###."],"9":[".###.","##.##","##.##",".####","...##",".###."]},"tones":{"PERFECT":["#FFF4D6","#FFE3AE","#FFD48B","#FFC56B","#FFB74B","#FFAA2C","#4D4940","#24221E","#4D330D","#241806"],"CLEAN":["#DEFFE2","#B6F2C5","#93E7AD","#73DC95","#53D27E","#34C868","#434D44","#1F2420","#103C1F","#071C0F"],"DECENT":["#FFFFFF","#E9EEF7","#D5DFF0","#C3D1E9","#B1C3E2","#A0B6DC","#4D4D4D","#242424","#303742","#16191F"],"ROUGH":["#FFDEBA","#FFC695","#FFB075","#FF9C56","#FF8939","#FF761C","#4D4338","#241F1A","#4D2308","#241104"],"RUINED":["#FFB0A0","#FA9384","#F57A6B","#F06254","#EC4B3E","#E83428","#4D3530","#241916","#46100C","#200706"],"GOLD":["#FFF4D6","#FFE3AE","#FFD48B","#FFC56B","#FFB74B","#FFAA2C","#4D4940","#24221E","#4D330D","#241806"]},"chopOut":225,"ruined":1900,"ruinedOut":600,"flash":367,"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4,"#":5},"smallGap":1,"xl":{"0":7,"1":4,"2":7,"3":7,"4":7,"5":7,"6":7,"7":7,"8":7,"9":7},"bold":{"A":6,"B":6,"C":6,"D":6,"E":5,"F":5,"G":6,"H":6,"I":4,"J":5,"K":6,"L":5,"M":9,"N":7,"O":6,"P":6,"Q":6,"R":6,"S":6,"T":6,"U":6,"V":7,"W":10,"X":6,"Y":6,"Z":6,"0":6,"1":6,"2":6,"3":6,"4":6,"5":6,"6":6,"7":6,"8":6,"9":6,"+":6,"-":3," ":4,"'":1,".":2},"normal":{"0":5,"1":5,"2":5,"3":5,"4":5,"5":5,"6":5,"7":5,"8":5,"9":5},"sd":{"w":[5,3,5,5,5,5,5,5,5,5],"r":[[14,27,27,27,27,27,14],[3,7,3,3,3,3,7],[14,27,3,6,12,24,31],[30,3,3,14,3,3,30],[3,7,11,19,31,3,3],[31,24,30,3,3,27,14],[14,24,24,30,27,27,14],[31,3,3,6,6,12,12],[14,27,27,14,27,27,14],[14,27,27,15,3,3,14]],"t":{"w":["#FFFFFF","#FFFCF7","#FFF7ED","#FFF2E1","#FFEDD5","#FFE8C8","#FFE2BA"],"d":["#6E6E70","#6D6C6C","#6C6A67","#6B6762","#6A645C","#696156","#685E50"],"g":["#FFECA0","#FDE492","#FADA7F","#F7CE6A","#F3C254","#F0B53C","#ECA824"],"l":["#96783A","#927437","#8C6E33","#85682E","#7F6229","#775B24","#70541E"]}},"cd":{"w":[7,5,7,7,7,7,7,7,7,7],"r":[[62,127,99,99,99,99,99,99,99,127,62],[6,14,30,6,6,6,6,6,6,31,31],[62,127,99,3,7,30,56,112,96,127,127],[62,127,99,3,30,30,3,3,99,127,62],[6,14,30,54,102,102,127,127,6,6,6],[127,127,96,96,126,127,3,3,99,127,62],[62,127,99,96,126,127,99,99,99,127,62],[127,127,3,6,6,12,12,24,24,24,24],[62,127,99,99,62,127,99,99,99,127,62],[62,127,99,99,99,127,63,3,99,127,62]],"t":["#FFF4DE","#FEF1D6","#FEECCB","#FDE6BF","#FCDFB0","#FBD8A1","#F9D191","#F8C980","#F7C16E","#F5B95B","#F4B048"]}};
 // ===== core.js =====
 const APP = D.app;
 const API = "http://localhost/api/";
@@ -48,20 +48,36 @@ const pad2 = (n) => (n < 10 ? "0" : "") + n;
 function report(what, err) {
 console.error(APP + ": " + what + ": " + (err && err.message ? err.message : String(err)));
 }
+let callWait = 0, netWait = 0;
+let unanswered = 0;                 // requests to the bar that got no answer at all, counted
+function within(p, ms) {
+if (!ms) return p;
+return new Promise((done, fail) => {
+const timer = setTimeout(() => fail(new Error("no answer in " + ms + " ms")), ms);
+p.then((v) => {
+clearTimeout(timer);
+done(v);
+}, (err) => {
+clearTimeout(timer);
+fail(err);
+});
+});
+}
 async function call(method, path, body, type) {
 try {
 const init = body === undefined ? { method: method }
 : { method: method, headers: { "Content-Type": type || "application/json" }, body: body };
-const res = await fetch(API + path, init);
-const text = await res.text();
+const res = await within(fetch(API + path, init), callWait);
+const text = await within(res.text(), callWait);
 return { ok: res.ok, status: res.status, text: text };
 } catch (err) {
+unanswered++;
 return { ok: false, status: 0, text: String(err) };
 }
 }
 async function getJson(url) {
-const res = await fetch(url);
-const text = await res.text();
+const res = await within(fetch(url), netWait);
+const text = await within(res.text(), netWait);
 if (!res.ok) {
 throw new Error("HTTP " + res.status);
 }
@@ -144,6 +160,40 @@ function image(id, path, x, y, z, w) {
 return { id: id, type: "image", path: path, x: x, y: y, align: "top_left", timeout: STILL, z_index: z, _w: w,
 _solid: w !== undefined };
 }
+const digitsMade = new Map();
+function digitsWide(s) {
+let w = s.length - 1;
+for (let i = 0; i < s.length; i++) w += s[i] === ":" ? 2 : D.sd.w[s.charCodeAt(i) - 48] || 5;
+return w;
+}
+function digitsEl(id, s, x, y, tone, z) {
+const key = s + tone;
+let data = digitsMade.get(key);
+if (!data) {
+const lines = ["", "", "", "", "", "", ""], keys = "abcdefg";
+for (let i = 0; i < s.length; i++) {
+const d = s.charCodeAt(i) - 48, colon = s[i] === ":";
+const w = colon ? 2 : D.sd.w[d], rows = colon ? [0, 3, 3, 0, 3, 3, 0] : D.sd.r[d];
+for (let r = 0; r < 7; r++) {
+for (let k = w - 1; k >= 0; k--) lines[r] += rows[r] >> k & 1 ? keys[r] : ".";
+if (i < s.length - 1) lines[r] += ".";
+}
+}
+data = "! XPM2\n" + lines[0].length + " 7 8 1\n. c none\n";
+for (let r = 0; r < 7; r++) data += keys[r] + " c " + D.sd.t[tone][r] + "\n";
+data += lines.join("\n");
+if (digitsMade.size > 16) digitsMade.clear();
+digitsMade.set(key, data);
+}
+return { id: id, type: "xpmbitmap", x: x, y: y, align: "top_left", timeout: T, z_index: z === undefined ? 4 : z, data: data };
+}
+function clockEls(p, hour, ampm, y, faint) {
+const hh = hour.split(":")[0], mm = hour.split(":")[1];
+const hw = digitsWide(hour), x0 = 36 - ((hw + 2 + smallWidth(ampm)) >> 1);
+const cx = x0 + digitsWide(hh) + 1;
+return [digitsEl(p + "m2", hh, x0, y, "w"), digitsEl(p + "mc", ":", cx, y, "w"), digitsEl(p + "mm", mm, cx + 3, y, "w"),
+text(p + "m3", ampm, "small", x0 + hw + 2, y, faint)];
+}
 function span(el) {
 let w = el._w;
 if (w === undefined) {
@@ -193,6 +243,7 @@ const got = await call("POST", "display/draw",
 if (!got.ok) {
 errs.draw++;
 report("draw", got.status + " " + got.text.slice(0, 80));
+if (got.status !== 400) unsure();
 }
 return got.ok;
 }
@@ -220,6 +271,9 @@ live.clear();
 for (let i = 0; i < els.length; i++) {
 live.set(els[i].id, { s: wire(els[i]), t: at, el: els[i] });
 }
+}
+function unsure() {
+for (const rec of live.values()) rec.t = 0;
 }
 const MARK = ["zz_h1", "zz_h2"];
 let markOn = false, markAt = 0;
@@ -263,8 +317,9 @@ await call("DELETE", "display/draw", JSON.stringify({ application_name: APP, ele
 async function show(els, partial) {
 if (ctl.held !== markOn || markOn) await mark();
 if (labelEnd) await unlabel();
-const now = Date.now();
+const now = Date.now(), lost = unanswered;
 let batch = [];
+let refused = false;
 const flush = async () => {
 if (batch.length === 0) return;
 const sent = batch;
@@ -274,6 +329,8 @@ const at = Date.now();
 for (let i = 0; i < sent.length; i++) {
 live.set(sent[i].el.id, { s: sent[i].s, t: at, el: sent[i].el });
 }
+} else {
+refused = true;
 }
 };
 for (let i = 0; i < els.length; i++) {
@@ -282,10 +339,12 @@ const s = wire(el);
 const old = live.get(el.id);
 if (old && old.s === s && now - old.t < 400 * el.timeout) continue;
 batch.push({ el: el, s: s });
-if (batch.length === 3) await flush();
+if (batch.length === 4) await flush();       // (four: the pieces of a strip's middle go in one request)
+if (unanswered !== lost) return;             // the bar is not answering: this pass is over, the next one starts afresh
+if (refused) return;                         // the screen is another app's: so is the rest; the next pass sends all
 }
 await flush();
-if (partial) return;
+if (partial || unanswered !== lost || refused) return;
 const keep = new Set();
 for (let i = 0; i < els.length; i++) keep.add(els[i].id);
 const stale = [];
@@ -309,8 +368,7 @@ if (!els[i]._solid && col(span(els[i])[dir > 0 ? 1 : 0]) === n) out.push(els[i])
 return out;
 }
 async function firstShow(els) {
-await post(inOrder(els, 1).map((el) => wire(el)));
-remember(els);
+if (await post(inOrder(els, 1).map((el) => wire(el)))) remember(els);       // (not taken as drawn when the bar refused it)
 }
 const SPLASH_MS = 1500;             // the film's length: 30 pictures, 20 a second
 let splashUp = 0;                   // when the film was sent; 0: none is on screen
@@ -342,11 +400,12 @@ if (light) {
 parts.unshift('{"id":"zz_band","type":"animation","path":"animations/band.anim","x":0,"y":0,"align":"top_left",' +
 '"loop":false,"section":"default","timeout":5,"z_index":2147483000}');
 }
-await post(parts);
+const drawn = await post(parts);
 mark.push(Date.now() - t0);                   // new page drawn
 await drop(olds);
 mark.push(Date.now() - t0);                   // old page gone
 remember(els);
+if (!drawn) unsure();
 if (light) {
 await sleep(D.band);
 await call("DELETE", "display/draw", JSON.stringify({ application_name: APP, element_ids: ["zz_band"] }));
@@ -402,11 +461,12 @@ try {
 const olds = [], t0 = Date.now();
 for (const rec of live.values()) olds.push(rec.el);
 await post([cardAnim("zz_c1", "card_" + kind + "_down", 0)]);
-await post(inOrder(els, 1).map((el) => wire(el, 0, 32)));
+const made = await post(inOrder(els, 1).map((el) => wire(el, 0, 32)));
 await sleep(D.card + 1000 - (Date.now() - t0));
-await post(olds.map((el) => wire(el, 0, -32)).concat(els.map((el) => wire(el))));
+const moved = await post(olds.map((el) => wire(el, 0, -32)).concat(els.map((el) => wire(el))));
 await drop(olds.map((el) => el.id));
 remember(els);
+if (!made || !moved) unsure();
 await post([cardAnim("zz_c2", "card_" + kind + "_up", 0), cardAnim("zz_c1", "card_" + kind + "_down", OFF)]);
 await sleep(D.card + 60);
 await call("DELETE", "display/draw", JSON.stringify({ application_name: APP, element_ids: ["zz_c1", "zz_c2"] }));
@@ -478,7 +538,6 @@ if (wake) wake();
 // ===== slice.js =====
 (function () {
 const AMBER = "#FFC24AFF", GREY = "#969CAAFF", STEELC = "#C8CCD6FF", DARK = "#5A5E68FF";
-const WORDS = { PERFECT: "#FFC24AFF", CLEAN: "#5AEB82FF", DECENT: "#FFFFFFFF", ROUGH: "#FF9A1AFF", RUINED: "#FF4A3AFF" };
 const SLOW = D.slow || 1;           // test builds: a round's time is this many times as long
 const TOP_Z = 2000000000;           // above every page
 const TEST = D.seed || D.food !== undefined;    // test builds write each round to the log
@@ -561,6 +620,66 @@ return el;
 }
 function bitmap(id, data, x, y, z) {
 return { id: id, type: "xpmbitmap", x: x, y: y, align: "top_left", timeout: STILL, data: data, z_index: z };
+}
+const rgbOf = (h) => [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)];
+const hexOf = (c) => "#" + c.map((v) => (v < 16 ? "0" : "") + v.toString(16).toUpperCase()).join("");
+const mixOf = (a, b, t) => [Math.round(a[0] + (b[0] - a[0]) * t), Math.round(a[1] + (b[1] - a[1]) * t), Math.round(a[2] + (b[2] - a[2]) * t)];
+const dimOf = (c, k) => [Math.round(c[0] * k), Math.round(c[1] * k), Math.round(c[2] * k)];
+function xpmOf(grid) {
+const keys = {}, pal = [];
+let rows = "";
+for (let y = 0; y < grid.length; y++) {
+rows += "\n";
+for (let x = 0; x < grid[y].length; x++) {
+const c = grid[y][x];
+if (!c) {
+rows += ".";
+continue;
+}
+if (!keys[c]) {
+keys[c] = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"[pal.length];
+pal.push(keys[c] + " c " + c);
+}
+rows += keys[c];
+}
+}
+return "! XPM2\n" + grid[0].length + " " + grid.length + " " + (pal.length + 1) + " 1\n. c none\n" + pal.join("\n") + rows;
+}
+const GLINT_MIX = [0, 0.3, 0.6, 0.9];
+function chopWidth(s) {
+let w = -1;
+for (let i = 0; i < s.length; i++) w += D.chop[s[i]][0].length + 1;
+return w;
+}
+function chopXpm(s, tone, glint) {
+const t = D.tones[tone], w = chopWidth(s), lit = [];
+for (let r = 0; r < 6; r++) lit.push([]);
+let x0 = 0;
+for (let i = 0; i < s.length; i++) {
+const rows = D.chop[s[i]];
+for (let r = 0; r < 6; r++) for (let k = 0; k < rows[r].length; k++) lit[r][x0 + k] = rows[r][k] === "#";
+x0 += rows[0].length + 1;
+}
+const grid = [];
+for (let y = 0; y < 8; y++) grid.push(new Array(w).fill(null));
+for (let x = 0; x < w; x++) {
+for (let e = 0; e < 2; e++) {                  // the light above (from the top row) and below (from the foot)
+const src = lit[e ? 5 : 0], n = 2 * (src[x] ? 1 : 0) + (src[x - 1] ? 1 : 0) + (src[x + 1] ? 1 : 0);
+if (n >= 1) grid[e ? 7 : 0][x] = t[6 + 2 * e + (n >= 3 ? 0 : 1)];
+}
+for (let gy = 0; gy < 6; gy++) {
+if (!lit[gy][x]) continue;
+let c = t[gy];
+if (glint !== undefined) {
+const d = x + gy * 0.6 - glint;
+const a = Math.max(0, Math.min(1, d < 0 ? 1 - Math.abs(d) / 2.2 : 1 - d));
+const f = GLINT_MIX[a > 0.75 ? 3 : a > 0.4 ? 2 : a > 0.1 ? 1 : 0];
+if (f) c = hexOf(mixOf(rgbOf(c), [255, 255, 255], f));
+}
+grid[gy + 1][x] = c;
+}
+}
+return xpmOf(grid);
 }
 function film(id, name, x, y, z, loop, section) {
 return { id: id, type: "animation", path: "animations/" + name + ".anim", x: x, y: y, align: "top_left", loop: loop !== false,
@@ -826,7 +945,10 @@ game.lastFood = got[0];
 let x0 = (72 - L) >> 1;
 if (round >= 8) x0 = 3 + pick(66 - L - 3 + 1);   // from round 8 it may lie off the middle
 R = { food: food, at: got[0], rows: v.rows, L: L, N: n, x0: x0, y: 12 - food.h, T: timeFor(round, n), cuts: [],
-pieces: [{ id: "p0", a: 0, b: L }], next: 1, knife: 1, left: 0, deadline: 0 };
+pieces: [{ id: "p0", a: 0, b: L }], next: 1, knife: 1, left: 0, deadline: 0, pal: {} };
+const lines = food.pal.split("\n");              // the food's colours by letter, and its crust a little lifted (a cut's light)
+for (let i = 0; i < lines.length; i++) R.pal[lines[i].charAt(0)] = rgbOf(lines[i].slice(4, 11));
+R.crust = hexOf(mixOf(rgbOf(food.tint[0]), [255, 255, 255], 0.2));
 if (TEST) console.log(APP + " round " + round + " " + food.n + " L " + L + " N " + n + " x0 " + x0 + " T " + R.T);
 }
 function spanAt(c) {
@@ -869,10 +991,47 @@ rect("g_sh", sp ? X : OFF, R.y + (sp ? sp[0] : 0), 1, sp ? sp[1] - sp[0] + 1 : 1
 }
 const LEAD = 600;
 const timeEl = (k) => film("g_tm", "bar_" + (R.T * SLOW), 0, 15, 7, false, k < 0 ? "default" : "s" + k);
-const CRUMBS = ["....a....\n...a.....\n.....a...\n....a....\n.........", ".a.....a.\n.........\na...a....\n.......a.\n..a......"];
-function crumbsEl(n, x, y) {
-return bitmap("g_cr", "! XPM2\n9 5 2 1\n. c none\na c " + R.food.cr + "\n" + CRUMBS[n], x, y, 8);
+const FX_GLINT = [[[0, 1.0], [1, 0.9], [2, 0.6], [3, 0.3]], [[3, 0.4], [4, 0.25], [5, 0.12]]];
+const BOARD_TOP = [176, 116, 66], CREAM = [255, 240, 200];
+const FX_NONE = "! XPM2\n1 1 1 1\n. c none\n.";
+function letterAt(pc, c, r) {
+const w = pc.b - pc.a, row = R.rows[r];
+if (row.charAt(c) === ".") return ".";
+if (c === pc.b - 1 && pc.b < R.L && w > 1) {
+const fr = spanAt(pc.b - 1);
+if (fr && r >= fr[0] && r <= fr[1]) return R.food.face[fr[1] - fr[0] + 1].charAt(r - fr[0]);
 }
+if (c === pc.a && pc.a > 0) {
+const fl = spanAt(pc.a);
+if (fl && r >= fl[0] && r <= fl[1]) return R.food.face[fl[1] - fl[0] + 1].charAt(r - fl[0]);
+}
+return row.charAt(c);
+}
+function fxEl(c, n, dy, one, two) {
+const X = R.x0 + c, left = Math.max(0, X - 5), right = Math.min(71, X + 5), top = Math.max(0, R.y - 5);
+const grid = [];
+for (let y = top; y <= 12; y++) grid.push(new Array(right - left + 1).fill(null));
+const set = (x, y, rgb) => {
+if (x >= left && x <= right && y >= top && y <= 12) grid[y - top][x - left] = hexOf(rgb);
+};
+const lift = n ? 0.2 : 0.45;
+for (let r = 0; r < R.rows.length; r++) {        // the two cut faces
+const a = letterAt(one, c - 1, r), b = letterAt(two, c + 1, r);
+if (a !== "." && R.pal[a]) set(X - 1, R.y + r + dy, mixOf(R.pal[a], CREAM, lift));
+if (b !== "." && R.pal[b]) set(X + 1, R.y + r + dy, mixOf(R.pal[b], CREAM, lift));
+}
+const g = FX_GLINT[n];
+for (let i = 0; i < g.length; i++) {             // the glint along the board's top edge
+set(X - g[i][0], 12, mixOf(BOARD_TOP, CREAM, g[i][1]));
+if (g[i][0]) set(X + g[i][0], 12, mixOf(BOARD_TOP, CREAM, g[i][1]));
+}
+const bits = D.crumbs[n];
+for (let i = 0; i < bits.length; i++) {          // the crumbs
+set(X + bits[i][0], R.y + bits[i][1], dimOf(rgbOf(bits[i][2] ? R.food.cr : R.crust), n ? 0.9 : 1));
+}
+return bitmap("g_fx", xpmOf(grid), left, top, 8);
+}
+const fxOff = () => bitmap("g_fx", FX_NONE, OFF, 0, 8);
 function gleamEl(i, x, part) {
 const el = rect("g_gl" + i, x, part ? 7 : 2, 1, 5, part ? "#BCD6FFFF" : "#FFFFFFFF", 9);
 return el;
@@ -885,7 +1044,7 @@ return bitmap("g_pp", "! XPM2\n2 " + (2 * R.N - 1) + " 3 1\n. c none\na c #C8D6E
 function playEls() {
 const els = [rect("g_bg", 0, 0, 72, 16, "#000000FF", 0), rect("g_bb", 3, 12, 66, 1, "#7A4A24FF", 1), boardEl(0), pipsEl()];
 for (let i = 0; i < R.pieces.length; i++) els.push(pieceEl(R.pieces[i], 0));
-els.push(crumbsEl(0, OFF, 0), timeEl(R.from));
+els.push(fxOff(), timeEl(R.from));
 return els.concat(knifeEls());
 }
 function setClock() {
@@ -893,7 +1052,7 @@ const whole = R.T * SLOW * 1000;
 R.deadline = Date.now() + (R.from < 0 ? LEAD + whole : whole - R.from * 500) + 200;
 }
 async function cut() {
-const c = R.knife, X = R.x0 + c;
+const c = R.knife;
 let at = -1;
 for (let i = 0; i < R.pieces.length; i++) if (c >= R.pieces[i].a + 1 && c <= R.pieces[i].b - 2) at = i;
 if (at < 0) {                                    // on a cut, or right beside one: the knife only nods
@@ -902,20 +1061,19 @@ await sleep(50);
 await put(knifeEls());
 return false;
 }
-const one = R.pieces[at], two = { id: "p" + R.next++, a: c + 1, b: one.b }, sp = spanAt(c);
+const one = R.pieces[at], two = { id: "p" + R.next++, a: c + 1, b: one.b };
 one.b = c;
 R.pieces.splice(at + 1, 0, two);
 R.cuts.push(c);
 R.cuts.sort((p, q) => p - q);
 await put(knifeEls("down").slice(0, 2).concat([boardEl(1), pieceEl(one, 1), pieceEl(two, 1)]));
 await sleep(55);
-const cy = R.y + (sp ? sp[0] : 0) - 5;
-await put([boardEl(0), pieceEl(one, -1), pieceEl(two, -1), crumbsEl(0, X - 4, cy), pipsEl()]);
+await put([boardEl(0), pieceEl(one, -1), pieceEl(two, -1), fxEl(c, 0, -1, one, two), pipsEl()]);
 await sleep(55);
-await put([pieceEl(one, 0), pieceEl(two, 0), crumbsEl(1, X - 4, cy - 1)].concat(knifeEls()));
+await put([pieceEl(one, 0), pieceEl(two, 0), fxEl(c, 1, 0, one, two)].concat(knifeEls()));
 const round = R;
-setTimeout(() => {                               // the crumbs are gone a moment later (nobody waits for that)
-if (R === round && onPage === "play" && !busy) put([crumbsEl(1, OFF, 0)]);
+setTimeout(() => {                               // the crumbs and the light are gone a moment later (nobody waits for that)
+if (R === round && onPage === "play" && !busy) put([fxOff()]);
 }, 110);
 return true;
 }
@@ -1009,34 +1167,60 @@ await sleep(90);
 await sleep(1400 - (Date.now() - t0));
 return got;
 }
-function resultEls(pct, word, line) {
-const els = [black(), still(text("n", "" + pct, "bold", 25, 2, WHITE, "top_right", 3)), small("p", "%", 26, 4, GREY),
-small("l", line, 35, 7, GREY)];
-if (word) els.push(small("w", word, 35, 0, WORDS[word]));
+function resultLay(pct, line) {
+const wn = textWidth("" + pct, "bold"), x0 = 36 - ((wn + 1 + 4 + 5 + smallWidth(line)) >> 1);
+return { n: x0 + wn + 1, p: x0 + wn + 1, l: x0 + wn + 10 };
+}
+function resultEls(pct, line, lay, word, at, run) {
+const els = [black(), still(text("n", "" + pct, "bold", lay.n, 6, WHITE, "top_right", 3)), small("p", "%", lay.p, 8, GREY),
+small("l", line, lay.l, 8, run ? AMBER : GREY)];
+const w = chopWidth(word), vx = 36 - ((w + 1) >> 1), edge = at === 2 || at === 4;
+els.push(bitmap("v", chopXpm(word, word), at < 0 ? OFF : vx, at === 8 ? 1 : 0, 3),
+rect("vc", edge ? vx - 2 : OFF, at + 1, w + 4, Math.max(1, 7 - at), "#000000FF", 4),
+rect("ve", edge ? vx - 2 : OFF, at + 1, w + 4, 1, "#ECF4FFFF", 5));
 return tag(els, "r");
 }
 async function showResult(got, timeUp) {
-const word = verdict(got);
-const line = timeUp ? "TIME UP" : "ROUND " + game.round, steps = [0.3, 0.55, 0.75, 0.88, 0.96, 1];
-await draw("result", resultEls(0, "", line));
+const word = verdict(got), steps = [0.3, 0.55, 0.75, 0.88, 0.96, 1];
+game.streak = word === "PERFECT" || word === "CLEAN" ? game.streak + 1 : 0;
+const line = timeUp ? "TIME UP" : "ROUND " + game.round, run = !timeUp && game.streak >= 2;
+const last = run ? game.streak + " IN A ROW" : line, lay = resultLay(got, last);
+await draw("result", resultEls(0, line, lay, word, -1));
 for (let i = 0; i < steps.length; i++) {
-await show(resultEls(Math.round(got * steps[i]), "", line));
+await show(resultEls(Math.round(got * steps[i]), line, lay, word, -1));
 await sleep(55);
 }
 await sleep(120);
-await show(resultEls(got, word, line));
+const t0 = Date.now();
+for (const at of [2, 4, 7]) {                    // the blade falls (40 ms a step, as the page changes' black)
+await show(resultEls(got, line, lay, word, at));
+await sleep(40);
+}
+await show(resultEls(got, last, lay, word, 8, run));     // it lands: the word a row low, the run's line comes on
+await sleep(50);
+await show(resultEls(got, last, lay, word, 9, run));
+const cut = Date.now() - t0;                     // (the page holds as long as before: the cut-in is taken off its time)
 if (word === "PERFECT") {
 await send([topFilm("zz_fl", "flash", 0, TOP_Z)]);
 await sleep(D.flash + 60);
 await wipe(["zz_fl"]);
 }
-await sleep(word === "RUINED" ? 700 : 1000);
+await sleep(Math.max(250, (word === "RUINED" ? 700 : 1000) - cut));
 return word !== "RUINED";
 }
-function overEls(total, line, colour) {
+function overEls(total, line, colour, glint) {
 const els = hints([black()]);
-els.push(big("n", "" + total, 1, 6, WHITE, total >= 1000 ? "normal" : "bold"), small("l", line, 72, 8, colour || GREY, "top_right"));
+els.push(bitmap("n", chopXpm("" + total, "GOLD", glint), 1, 8, 3), small("l", line, 72, 8, colour || GREY, "top_right"));
 return tag(els, "o");
+}
+async function shine(line) {
+const w = chopWidth("" + game.total);
+for (let head = -4; head < w + 7; head += 3.2) {
+if (ctl.turn || ctl.ok || ctl.start || backs || resetDue || stopped) break;
+await show(overEls(game.total, line[0], line[1], head));
+await sleep(30);
+}
+await show(overEls(game.total, line[0], line[1]));
 }
 function overLines() {
 const n = game.round - 1;
@@ -1084,7 +1268,7 @@ keys();
 async function runGame() {
 where = "game";
 if (!D.seed) seed = ((seed + Date.now()) % 2147483646) + 1;
-game = { round: D.round || 1, total: D.bonus || 0, lastFood: -1, bag: [] };
+game = { round: D.round || 1, total: D.bonus || 0, lastFood: -1, bag: [], streak: 0 };
 keys();
 while (!stopped && !resetDue) {
 newRound();
@@ -1162,9 +1346,10 @@ await guideBook();
 return;
 }
 if (where === "over") {
-const lines = overLines(), line = lines[overLine % 2];
+const lines = overLines(), line = lines[overLine % 2], t0 = Date.now();
 await draw("over", overEls(game.total, line[0], line[1]));
-await idle(2400);
+if (newBest && line[0] === "NEW BEST") await shine(line);
+await idle(2400 - (Date.now() - t0));
 const k = keys();
 if (resetDue) return;
 if ((k.start || k.ok) && Date.now() - overAt < 800) return;      // (still the hand that was cutting)
