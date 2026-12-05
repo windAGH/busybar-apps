@@ -13,7 +13,7 @@
 // the connection, the guide to the controls (a book of pages the listener turns), the main screen, the set-up notes,
 // the turntable and the projector, the controls, the settings and "Start over", the start (the author's mark first).
 
-const D = {"app":"io.github.windagh.vinyl","name":"Vinyl","setup":4,"recs":[["#FF7064FF"],["#FFC648FF"],["#7ABCFFFF"],["#78E8BEFF"],["#FF6870FF"],["#7CA4FFFF"],["#FFBE54FF"],["#CC9CFFFF"],["#FF7C80FF"],["#60E2D6FF"],["#96D6FFFF"],["#9CE878FF"],["#FF9278FF"],["#FF92B2FF"],["#FFAC5CFF"],["#FFBE5AFF"],["#C4E0FFFF"],["#FFCE78FF"],["#DCBEFFFF"],["#FF8068FF"],["#96AAFFFF"],["#82C8FAFF"],["#FF8096FF"]],"ms":{"up":2600,"down":2250,"in":500,"out":650,"armIn":2700,"armOut":2100,"armInQ":900,"armOutQ":750,"reel":3000,"veilIn":400,"veilOut":650,"dimIn":150,"dimOut":250,"splash":1500},"arms":5,"guide":{"pages":5,"next":[52,0],"setup":4,"setupNext":[69,0],"code":[84,8]},"waves":["gentle","flowing","lively"],"words":{"setup":[["GET THE VINYL","APP FOR MAC"],["PAIR BY USB","JUST ONCE"],["NO MAC?","USE SPOTIFY"],["HOW TO SET UP","ON BACK SCREEN"]],"found":["MAC","CONNECTED"],"guide":["PLAY","VOLUME","VIEW","EXIT","ENJOY!"],"name":"VINYL","guidecue":"GUIDE","play":"PLAY","pause":"PAUSE","lyrics":"LYRICS","info":"SONG INFO","waves":"WAVES","offline":"OFFLINE","online":"BACK ONLINE","nomac":["MAC","NOT FOUND"],"nowifi":["NO WI-FI",""],"nothing":["NOTHING","PLAYING"],"paused":"PAUSED","volume":"VOLUME","badkey":["CHECK YOUR","SPOTIFY KEY"],"spotify":["SPOTIFY","CONNECTING","NO INTERNET"],"linking":["SPOTIFY","LINKING"],"linked":["SPOTIFY","LINKED"],"newcode":["GET A","NEW CODE"],"badclient":["CHECK ID","AND SECRET"],"cleared":["EVERYTHING","CLEARED"],"premium":["NEEDS","PREMIUM"],"noplayer":["NO PLAYER","IS OPEN"],"fixedvol":["THIS DEVICE","SETS ITS OWN"],"onmac":["CONTROL IT","ON YOUR MAC"],"notoplay":["NOTHING","TO PLAY"],"ctlmac":["CONTROL ON","YOUR MAC"],"ctlspotify":["CONTROL ON","SPOTIFY"],"volmac":["VOLUME ON","YOUR MAC"],"novol":["NO VOLUME","FROM HERE"],"nolyrics":["NO LYRICS","FOUND"],"lyrscript":["CAN'T SHOW","THIS SCRIPT"],"lyroff":["LYRICS","OFFLINE"],"music":"MUSIC","nowplaying":"NOW PLAYING","video":"VIDEO","nowshowing":"NOW SHOWING","back":["VINYL","Scan to set up","github.com/","windAGH/","busybar-apps"]},"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4,"#":5,"'":1,"!":1,"?":3,"(":2,")":2,"\"":3,";":2,"*":3,"$":3,"@":4,"=":3,"_":3,"<":3,">":3},"smallGap":1,"tagw":{"PLAY":22,"PAUSE":29,"LYRICS":32,"SONG":23,"INFO":21,"WAVES":31,"OFFLINE":38,"BACK":23,"ONLINE":32},"clip":1};
+const D = {"app":"io.github.windagh.vinyl","name":"Vinyl","setup":4,"recs":[["#FF7064FF"],["#FFC648FF"],["#7ABCFFFF"],["#78E8BEFF"],["#FF6870FF"],["#7CA4FFFF"],["#FFBE54FF"],["#CC9CFFFF"],["#FF7C80FF"],["#60E2D6FF"],["#96D6FFFF"],["#9CE878FF"],["#FF9278FF"],["#FF92B2FF"],["#FFAC5CFF"],["#FFBE5AFF"],["#C4E0FFFF"],["#FFCE78FF"],["#DCBEFFFF"],["#FF8068FF"],["#96AAFFFF"],["#82C8FAFF"],["#FF8096FF"]],"ms":{"up":2600,"down":2250,"in":500,"out":650,"armIn":2700,"armOut":2100,"armInQ":900,"armOutQ":750,"reel":3000,"veilIn":400,"veilOut":650,"dimIn":150,"dimOut":250,"titleOut":1000,"splash":1500},"arms":5,"guide":{"pages":5,"next":[52,0],"setup":4,"setupNext":[69,0],"code":[84,8]},"waves":["gentle","flowing","lively"],"words":{"setup":[["GET THE VINYL","APP FOR MAC"],["PAIR BY USB","JUST ONCE"],["NO MAC?","USE SPOTIFY"],["HOW TO SET UP","ON BACK SCREEN"]],"found":["MAC","CONNECTED"],"guide":["PLAY","VOLUME","VIEW","EXIT","ENJOY!"],"name":"VINYL","guidecue":"GUIDE","play":"PLAY","pause":"PAUSE","lyrics":"LYRICS","info":"SONG INFO","waves":"WAVES","offline":"OFFLINE","online":"BACK ONLINE","nomac":["MAC","NOT FOUND"],"nowifi":["NO WI-FI",""],"nothing":["NOTHING","PLAYING"],"paused":"PAUSED","volume":"VOLUME","badkey":["CHECK YOUR","SPOTIFY KEY"],"spotify":["SPOTIFY","CONNECTING","NO INTERNET"],"linking":["SPOTIFY","LINKING"],"linked":["SPOTIFY","LINKED"],"newcode":["GET A","NEW CODE"],"badclient":["CHECK ID","AND SECRET"],"cleared":["EVERYTHING","CLEARED"],"premium":["NEEDS","PREMIUM"],"noplayer":["NO PLAYER","IS OPEN"],"fixedvol":["THIS DEVICE","SETS ITS OWN"],"onmac":["CONTROL IT","ON YOUR MAC"],"notoplay":["NOTHING","TO PLAY"],"ctlmac":["CONTROL ON","YOUR MAC"],"ctlspotify":["CONTROL ON","SPOTIFY"],"volmac":["VOLUME ON","YOUR MAC"],"novol":["NO VOLUME","FROM HERE"],"nolyrics":["NO LYRICS","FOUND"],"lyrscript":["CAN'T SHOW","THIS SCRIPT"],"lyroff":["LYRICS","OFFLINE"],"music":"MUSIC","nowplaying":"NOW PLAYING","video":"VIDEO","nowshowing":"NOW SHOWING","back":["VINYL","Scan to set up","github.com/","windAGH/","busybar-apps"]},"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4,"#":5,"'":1,"!":1,"?":3,"(":2,")":2,"\"":3,";":2,"*":3,"$":3,"@":4,"=":3,"_":3,"<":3,">":3},"smallGap":1,"tagw":{"PLAY":22,"PAUSE":29,"LYRICS":32,"SONG":23,"INFO":21,"WAVES":31,"OFFLINE":38,"BACK":23,"ONLINE":32},"clip":1};
 // ===== core.js =====
 const APP = D.app;
 const API = "http://localhost/api/";
@@ -2230,6 +2230,8 @@ guide.at = Date.now();
 const TITLE_MS = 4000;
 const title = { on: false, until: 0 };
 const titleFilm = (x) => film("t_pg", "title", x, 148, true, LONG);
+const titleOut = (name, x) => film("t_po", name, x, 160, false, LONG);   // leaving: over the turntable (made out of sight at the start)
+const titleShade = (a) => block("t_sh", 21, 0, 51, 16, "#000000" + a, 158);  // ... and black over the name and the marks
 async function titleMake(fromBook) {
 if (fromBook) {
 await post([guidePlate("FF"), guidePage(guide.page, OFF), guideNext(OFF), titleFilm(0)]);
@@ -2258,23 +2260,44 @@ if (left <= 0) go = true;
 else await nap(left);
 }
 if (stopped) return;
-title.on = false;
 if (book) {
+title.on = false;
 await guideMake(true);
 return;
 }
-await post([guidePlate("FF"), titleFilm(OFF)]);
+const t0 = await show1([titleOut("title_out", 0), titleShade("40")]);
+for (const a of ["80", "C0", "FF"]) {
+await sleep(40);
+await post([titleShade(a)]);
+}
+await post([titleFilm(OFF)]);
 const now = Date.now();
 choose(now);
-calm = now + 1200;
+calm = now + 1200 + D.ms.titleOut;
 await guideUnder();
+if (stopped) return;
+await sleep(Math.max(0, D.ms.titleOut + 40 - (Date.now() - t0)));
+if (stopped) return;
+const onDeck = onPage === "deck" && LAY.plat.on >= 0, plate = onDeck ? titleShade : guidePlate;
+if (onDeck) {
+await swap([lay("plat", "platter", 0, true)]);
+await post([titleShade("B4"), titleOut("arm_rest", OFF)]);
+} else {                                         // (the projector: the empty turntable goes dark too - all of it from black)
+for (const a of ["50", "A0", "FF"]) {
+await post([block("t_sk", 0, 0, 21, 16, "#000000" + a, 165)]);
+await sleep(40);
+}
+await post([guidePlate("FF"), titleOut("arm_rest", OFF)]);
+await wipe(["t_sh", "t_sk"]);
 await post([guidePlate("B4")]);
+}
 await sleep(25);
-await post([guidePlate("6E")]);
+await post([plate("6E")]);
 await sleep(25);
-await post([guidePlate("30")]);
+await post([plate("30")]);
 await sleep(25);
-await wipe(guideIds().concat(["t_pg"]));
+await wipe(guideIds().concat(["t_pg", "t_sh"]));
+title.on = false;                                // (only now: a key pressed while the record was taken off is not answered - see put)
 if (txt.page && txt.page.sc) {
 txt.page.sc.t0 = Date.now();
 txt.page.sc.end = txt.page.sc.t0 + txt.page.sc.span;
@@ -3150,7 +3173,7 @@ if (viewKept.text.indexOf('"' + VIEWS[i] + '"') >= 0) view = VIEWS[i];
 }
 const seen = await call("GET", "storage/read?path=/ext/data/seen.json");
 if (seen.ok && seen.text.indexOf("guide") >= 0) guide.state = "done";      // the guide has been read: it does not come by itself again
-const book = post((guide.state === "wait" ? guideAll(false) : [guideNext(OFF), guidePage(0, OFF)]).concat([titleFilm(OFF)]));
+const book = post((guide.state === "wait" ? guideAll(false) : [guideNext(OFF), guidePage(0, OFF)]).concat([titleFilm(OFF), titleOut("arm_rest", OFF)]));
 await loadWordsList();
 await readSetup();
 await readHelper();

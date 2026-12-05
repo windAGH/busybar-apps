@@ -13,7 +13,7 @@ A focus timer dressed as a flight. Choose the airport you are at, how long you w
 - **The boarding pass** comes out like paper from a printer; then boarding, the take-off, and a cabin window to look out of.
 - **In the air**, two pages take turns. The window: the wing with its light and the sky as it is where the aircraft is at that moment: the sun and the moon where they stand, the moon in today's phase, stars at night, clouds from the real weather there. The board: the route, the time and distance left, and the arrival time by the destination's clock.
 - **Landing**: fifteen minutes before, the seat-belt sign comes on with LANDING SOON. Then the window closes, the runway comes up, and a welcome with the local time. A pause shows as a delay.
-- **The logbook** keeps your last 60 flights.
+- **The logbook** keeps your last 60 flights, each a used boarding pass.
 
 A flight keeps running while the app is closed and is picked up when you open it again.
 

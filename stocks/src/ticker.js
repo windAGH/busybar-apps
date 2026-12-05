@@ -7,7 +7,9 @@
 //            An app cannot write its settings, so every start of the app begins with today.
 //   Back     ends the app
 
-import { arrow, arrowAt, cardEls, drawIn, drawOn, flip, lookOf, put, refresh, stampOf } from "./card.js";
+import {
+  arrow, arrowAt, cardEls, drawIn, drawOn, flip, lookOf, put, refresh, stampOf, tickWait, watch, watchFrom,
+} from "./card.js";
 import { cfg, SPANS, ui } from "./quotes.js";
 import { show } from "./draw.js";
 import { ctl, nap, run } from "./bar.js";
@@ -37,9 +39,11 @@ export async function dwell(q, sym) {
   const t0 = Date.now();
   let until = t0 + cfg.pace, wasHeld = ctl.held;
   let drawn = "", look = lookOf(q), full = t0, out = 0;    // drawn = "": the first step draws (and so shows or
+  watchFrom(q);                                            // (the price as put up: no glow for it)
   while (!run.stopped) {                                   // takes away the bars of "staying")
     takeKeys();
     const now = Date.now();
+    watch(q, now, lookOf(q) === look);                     // the price on screen has moved: its changed digits glow
     if (wasHeld && !ctl.held) until = now + cfg.pace;      // let go: it stays its full time once more
     wasHeld = ctl.held;
     if (ctl.turn !== 0 || ui.symbols.indexOf(sym) === -1 || (!ctl.held && now >= until)) return;
@@ -73,6 +77,7 @@ export async function dwell(q, sym) {
     if (!ctl.held) wait = Math.min(wait, until - after);
     if (after < ui.nameUntil) wait = Math.min(wait, ui.nameUntil - after + 5);
     if (drawIn) wait = Math.min(wait, 60);
+    wait = Math.min(wait, tickWait(after));                // the glow's next step (or its end)
     await nap(Math.max(10, wait));
   }
 }

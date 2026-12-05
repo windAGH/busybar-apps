@@ -100,6 +100,10 @@ export function cardEls(q, pp, nod, now) {
         still(text(pp + "r", parts[3], "normal", x + smallWidth(parts[2]) + 1, 6, WHITE, "top_left", z + 5)));
     }
   }
+  if (tick && tick.sym === q.sym && tickStep(now) >= 0) {     // a live tick: the changed digits glow
+    const t = tickEls(pp, tickStep(now));
+    for (let i = 0; i < t.length; i++) els.push(t[i]);
+  }
   const top = topRight(q, now);
   const right = els.length;
   if (!q.has && (q.views[0].fails || netDown)) {      // nothing to show and the sources were asked (for this one, or
@@ -142,7 +146,7 @@ export function lookOf(q) {
 
 /** What a card says besides: when only this changes, the elements that differ are sent. */
 export function stampOf(q, now) {
-  return q.ver + (cfg.redUp ? "r" : "g") + (ctl.held ? "h" : "") + topRight(q, now);
+  return q.ver + (cfg.redUp ? "r" : "g") + (ctl.held ? "h" : "") + topRight(q, now) + (tick && tick.sym === q.sym ? "t" + tickStep(now) : "");
 }
 
 // ---------- the card on screen ----------
@@ -224,4 +228,131 @@ export async function refresh(els) {
     if (!els.some((el) => el.id === id)) stale.push(id);
   }
   await drop(stale);
+}
+
+// ---------- a live tick: the digits that changed light up and cool down ----------
+// When the price on screen changes while its ticker stays (a new quote during the market's hours, fresh numbers),
+// the characters that changed are written over in the colour of the move - up or down from the price shown before,
+// green or red by the setting "Colours" - on a soft patch of the same colour, and cool to white in about a second, in
+// a few steps (one request each: a colour and a small picture). Not for a new ticker, a new span, a closed market or
+// old numbers: only a real change of what is on screen.
+const TICK_AT = [0, 130, 280, 450, 650, 880], TICK_K = [1, 0.78, 0.58, 0.4, 0.24, 0.1], TICK_MS = 1050;
+let tick = null;                    // { sym, at, ink: "#RRGGBB", cells: [[text, font, x, y], ...] } while it glows
+
+/** Each character of a price as cardEls() lays it out: [text, font, x, y, part, index in part] (the small count of
+ *  zeros of a tiny price is one cell). */
+function priceCells(parts) {
+  const out = [], w = normalWidth(parts[0]);
+  const run = (s, k, x0) => {
+    for (let i = 0; i < s.length; i++) out.push([s[i], "normal", x0 + (i ? normalWidth(s.slice(0, i)) + 1 : 0), 6, k, i]);
+  };
+  run(parts[0], 0, 2);
+  if (parts[1]) {
+    run(parts[1], 1, 2 + w + 3);
+    if (parts[2]) {
+      const x = 2 + w + 3 + normalWidth(parts[1]) + 1;
+      out.push([parts[2], "small", x, 8, 2, 0]);
+      run(parts[3], 3, x + smallWidth(parts[2]) + 1);
+    }
+  }
+  return out;
+}
+
+/** The cells of `now` that differ from `was` (a part that changed its length: all of it). */
+function changedCells(was, now) {
+  return priceCells(now).filter((c) => {
+    const a = was[c[4]] || "", b = now[c[4]] || "";
+    if (a === b) return false;
+    return a.length !== b.length || c[4] === 2 || a[c[5]] !== b[c[5]];
+  });
+}
+
+let shownAs = null, shownAt = 0;    // the price on screen as text (priceParts) and as a number
+
+/** A ticker comes on screen: its price as it is put up is the one later ticks are measured from (and does not glow). */
+export function watchFrom(q) {
+  shownAs = q.has ? priceParts(q.price, q.hint) : null;
+  shownAt = q.price;
+  tick = null;
+}
+
+/** Called on every step of dwell(): when the price as shown has changed - the same card (`same`: its box was not
+ *  exchanged), a market that trades now, numbers that are fresh - the changed characters start to glow. */
+export function watch(q, now, same) {
+  const parts = q.has ? priceParts(q.price, q.hint) : null;
+  if (parts && shownAs && parts.join("|") !== shownAs.join("|") && same && !staleOf(q) && (q.open || (q.ext && ui.span === 0))) {
+    const up = q.price > shownAt;
+    tick = { sym: q.sym, at: now, ink: D.style[up !== cfg.redUp ? "up" : "down"].line, cells: changedCells(shownAs, parts) };
+  }
+  if (parts) {
+    shownAs = parts;
+    shownAt = q.price;
+  }
+}
+
+/** How long dwell() may rest before the glow's next step (or its end) is due. */
+export function tickWait(now) {
+  if (!tick) return 200;
+  const k = tickStep(now);
+  return (k < 0 || k + 1 >= TICK_AT.length ? TICK_MS : TICK_AT[k + 1]) - (now - tick.at) + 5;
+}
+
+/** Which step of the glow it is now (-1: over). */
+function tickStep(now) {
+  const t = now - tick.at;
+  if (t >= TICK_MS) return -1;
+  let k = 0;
+  while (k + 1 < TICK_AT.length && TICK_AT[k + 1] <= t) k++;
+  return k;
+}
+
+function hexMix(a, b, f) {             // "#RRGGBB.." toward "#RRGGBB.." by f (0 ... 1) -> "#RRGGBB"
+  let out = "#";
+  for (let i = 1; i < 7; i += 2) {
+    const v = Math.round(parseInt(a.slice(i, i + 2), 16) * (1 - f) + parseInt(b.slice(i, i + 2), 16) * f);
+    out += (v < 16 ? "0" : "") + v.toString(16);
+  }
+  return out;
+}
+
+/** The glow's elements for step k: the soft patch (one small picture under the writing: the cells' boxes dimly lit,
+ *  a ring round them dimmer, a second ring faint, rounded at the corners - on black, so plain dark colours) and the changed
+ *  characters again, on top, in the colour of the move cooling toward white. */
+function tickEls(pp, k) {
+  const level = TICK_K[k], cells = tick.cells;
+  let x0 = 99, x1 = 0, y0 = 99, y1 = 0;
+  const boxes = cells.map((c) => {
+    const w = c[1] === "small" ? smallWidth(c[0]) : normalWidth(c[0]);
+    const b = [c[2], c[3] + 2, c[2] + w - 1, 14];         // (its letters stand on row 14, the price's base line)
+    x0 = Math.min(x0, b[0] - 2);
+    x1 = Math.max(x1, b[2] + 2);
+    y0 = Math.min(y0, b[1] - 2);
+    y1 = Math.max(y1, b[3] + 1);
+    return b;
+  });
+  x0 = Math.max(0, x0);
+  x1 = Math.min(X0 - 2, x1);
+  y0 = Math.max(7, y0);                          // (clear of the name)
+  y1 = Math.min(15, y1);
+  const inks = [hexMix("#000000", tick.ink, 0.26 * level), hexMix("#000000", tick.ink, 0.15 * level), hexMix("#000000", tick.ink, 0.06 * level)];
+  const rows = [];
+  for (let y = y0; y <= y1; y++) {
+    let row = "";
+    for (let x = x0; x <= x1; x++) {
+      let d = 9;
+      for (let i = 0; i < boxes.length; i++) {
+        const b = boxes[i], dx = x < b[0] ? b[0] - x : x > b[2] ? x - b[2] : 0, dy = y < b[1] ? b[1] - y : y > b[3] ? y - b[3] : 0;
+        d = Math.min(d, dx * dx + dy * dy);
+      }
+      row += d === 0 ? "a" : d <= 2 ? "b" : d <= 5 ? "c" : ".";            // (round at the corners)
+    }
+    rows.push(row);
+  }
+  const els = [{ id: pp + "w", type: "xpmbitmap", x: x0, y: y0, align: "top_left", timeout: STILL, z_index: z + 4,
+    data: "! XPM2\n" + (x1 - x0 + 1) + " " + rows.length + " 4 1\n. c none\na c " + inks[0] + "\nb c " + inks[1] + "\nc c " + inks[2] + "\n" + rows.join("\n") }];
+  const ink = hexMix("#FFFFFF", tick.ink, Math.min(1, 1.5 * level)) + "FF";
+  for (let i = 0; i < cells.length; i++) {
+    els.push(still(text(pp + "v" + i, cells[i][0], cells[i][1], cells[i][2], cells[i][3], ink, "top_left", z + 6)));
+  }
+  return els;
 }
