@@ -8,7 +8,7 @@
 // (its API, clock, controls, drawing), then the app (what is kept, the rules, the tank and its fish, the pages of
 // writing, the shop), then the start. Everything that moves smoothly is an animation file in animations/.
 
-const D = {"app":"io.github.windagh.fish_tank","name":"Fish Tank","fish":[{"n":"GUPPY","r":0,"w":7,"h":5,"bw":17,"bh":12,"sp":3.4,"d":[0.05,0.5]},{"n":"GOLDFISH","r":0,"w":9,"h":6,"bw":21,"bh":14,"sp":2.4,"d":[0.35,0.95]},{"n":"TETRA","r":0,"w":7,"h":4,"bw":17,"bh":10,"sp":4.0,"d":[0.15,0.7]},{"n":"MOLLY","r":0,"w":8,"h":6,"bw":19,"bh":14,"sp":2.8,"d":[0.25,0.85]},{"n":"DANIO","r":0,"w":8,"h":4,"bw":20,"bh":10,"sp":4.2,"d":[0.0,0.45]},{"n":"PLATY","r":0,"w":7,"h":5,"bw":17,"bh":12,"sp":3.0,"d":[0.4,0.95]},{"n":"ANGELFISH","r":1,"w":8,"h":9,"bw":13,"bh":14,"sp":2.0,"d":[0.1,0.75]},{"n":"BETTA","r":1,"w":11,"h":7,"bw":22,"bh":14,"sp":1.9,"d":[0.05,0.6]},{"n":"PUFFER","r":1,"w":7,"h":6,"bw":17,"bh":14,"sp":1.7,"d":[0.5,1.0]},{"n":"BLUE TANG","r":1,"w":9,"h":6,"bw":21,"bh":14,"sp":3.3,"d":[0.2,0.9]},{"n":"SEAHORSE","r":2,"w":6,"h":9,"bw":10,"bh":14,"sp":1.0,"d":[0.45,1.0]},{"n":"GOLDEN KOI","r":2,"w":12,"h":5,"bw":23,"bh":10,"sp":2.5,"d":[0.3,0.95]}],"shade":{"a":[189,138,89,43,0],"b":[117,79,48,23,0],"ink":"#000614"},"ms":{"turn":833,"die":1000,"gone":1000,"stroke":83.33333333333333,"strokes":12,"tank":12000,"bubble":2350,"wash":350,"sold":4300,"capsule":2700,"reveal":[2250,2750,4050]},"plant":[57,3],"fishAt":[12.0,8.0],"page":["#072846FF","#010712FF"],"left":"! XPM2\n3 6 3 1\n. c none\na c #98EAF3\nb c #439BA5\n..a\n.aa\naaa\nbbb\n.bb\n..b","more":"! XPM2\n3 5 2 1\n. c none\na c #8C9098\na..\naa.\naaa\naa.\na..","pressk":["! XPM2\n5 5 3 1\n. c none\na c #3C4450\nb c #242930\naaaaa\n.aaa.\n..a..\n.....\nbbbbb","! XPM2\n5 5 3 1\n. c none\na c #767D88\nb c #474B52\naaaaa\n.aaa.\n..a..\n.....\nbbbbb","! XPM2\n5 5 3 1\n. c none\na c #B0B6C0\nb c #6A6D73\naaaaa\n.aaa.\n..a..\n.....\nbbbbb"],"turn":["! XPM2\n9 5 3 1\n. c none\na c #183E47\nb c #63868F\n..a...b..\n.aa...bb.\naaa...bbb\n.aa...bb.\n..a...b..","! XPM2\n9 5 3 1\n. c none\na c #30727C\nb c #7AB7C0\n..a...b..\n.aa...bb.\naaa...bbb\n.aa...bb.\n..a...b..","! XPM2\n9 5 3 1\n. c none\na c #48A6B1\nb c #90E8F2\n..a...b..\n.aa...bb.\naaa...bbb\n.aa...bb.\n..a...b.."],"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4},"smallGap":1,"xl":{"0":7,"1":4,"2":7,"3":7,"4":7,"5":7,"6":7,"7":7,"8":7,"9":7},"bold":{"0":6,"1":6,"2":6,"3":6,"4":6,"5":6,"6":6,"7":6,"8":6,"9":6,"A":6,"B":6,"C":6,"D":6,"E":5,"F":5,"G":6,"H":6,"I":4,"J":5,"K":6,"L":5,"M":9,"N":7,"O":6,"P":6,"Q":6,"R":6,"S":6,"T":6,"U":6,"V":7,"W":10,"X":6,"Y":6,"Z":6,"!":2},"normal":{"0":5,"1":5,"2":5,"3":5,"4":5,"5":5,"6":5,"7":5,"8":5,"9":5}};
+const D = {"app":"io.github.windagh.fish_tank","name":"Fish Tank","fish":[{"n":"GUPPY","r":0,"w":7,"h":5,"bw":17,"bh":12,"sp":3.4,"d":[0.05,0.5],"nw":17,"nh":15,"ny":1},{"n":"GOLDFISH","r":0,"w":9,"h":6,"bw":21,"bh":14,"sp":2.4,"d":[0.35,0.95],"nw":18,"nh":15,"ny":1},{"n":"TETRA","r":0,"w":7,"h":4,"bw":17,"bh":10,"sp":4.0,"d":[0.15,0.7],"nw":17,"nh":14,"ny":2},{"n":"MOLLY","r":0,"w":8,"h":6,"bw":19,"bh":14,"sp":2.8,"d":[0.25,0.85],"nw":16,"nh":15,"ny":1},{"n":"DANIO","r":0,"w":8,"h":4,"bw":20,"bh":10,"sp":4.2,"d":[0.0,0.45],"nw":20,"nh":14,"ny":2},{"n":"PLATY","r":0,"w":7,"h":5,"bw":17,"bh":12,"sp":3.0,"d":[0.4,0.95],"nw":17,"nh":15,"ny":1},{"n":"ANGELFISH","r":1,"w":8,"h":9,"bw":13,"bh":14,"sp":2.0,"d":[0.1,0.75],"nw":11,"nh":15,"ny":1},{"n":"BETTA","r":1,"w":11,"h":7,"bw":22,"bh":14,"sp":1.9,"d":[0.05,0.6],"nw":19,"nh":15,"ny":1},{"n":"PUFFER","r":1,"w":7,"h":6,"bw":17,"bh":14,"sp":1.7,"d":[0.5,1.0],"nw":14,"nh":15,"ny":1},{"n":"BLUE TANG","r":1,"w":9,"h":6,"bw":21,"bh":14,"sp":3.3,"d":[0.2,0.9],"nw":18,"nh":15,"ny":1},{"n":"SEAHORSE","r":2,"w":6,"h":9,"bw":10,"bh":14,"sp":1.0,"d":[0.45,1.0],"nw":0,"nh":0,"ny":0},{"n":"GOLDEN KOI","r":2,"w":12,"h":5,"bw":23,"bh":10,"sp":2.5,"d":[0.3,0.95],"nw":21,"nh":14,"ny":2}],"shade":{"a":[189,138,89,43,0],"b":[117,79,48,23,0],"ink":"#000614"},"ms":{"turn":833,"die":1000,"gone":1000,"stroke":83.33333333333333,"strokes":12,"tank":12000,"nearStroke":125,"bubble":2350,"wash":350,"sold":4300,"capsule":2700,"reveal":[2250,2750,4050]},"plant":[57,3],"fishAt":[12.0,8.0],"page":["#072846FF","#010712FF"],"left":"! XPM2\n3 6 3 1\n. c none\na c #98EAF3\nb c #439BA5\n..a\n.aa\naaa\nbbb\n.bb\n..b","more":"! XPM2\n3 5 2 1\n. c none\na c #8C9098\na..\naa.\naaa\naa.\na..","pressk":["! XPM2\n5 5 3 1\n. c none\na c #3C4450\nb c #242930\naaaaa\n.aaa.\n..a..\n.....\nbbbbb","! XPM2\n5 5 3 1\n. c none\na c #767D88\nb c #474B52\naaaaa\n.aaa.\n..a..\n.....\nbbbbb","! XPM2\n5 5 3 1\n. c none\na c #B0B6C0\nb c #6A6D73\naaaaa\n.aaa.\n..a..\n.....\nbbbbb"],"turn":["! XPM2\n9 5 3 1\n. c none\na c #183E47\nb c #63868F\n..a...b..\n.aa...bb.\naaa...bbb\n.aa...bb.\n..a...b..","! XPM2\n9 5 3 1\n. c none\na c #30727C\nb c #7AB7C0\n..a...b..\n.aa...bb.\naaa...bbb\n.aa...bb.\n..a...b..","! XPM2\n9 5 3 1\n. c none\na c #48A6B1\nb c #90E8F2\n..a...b..\n.aa...bb.\naaa...bbb\n.aa...bb.\n..a...b.."],"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4,"#":5},"smallGap":1,"xl":{"0":7,"1":4,"2":7,"3":7,"4":7,"5":7,"6":7,"7":7,"8":7,"9":7},"bold":{"A":6,"B":6,"C":6,"D":6,"E":5,"F":5,"G":6,"H":6,"I":4,"J":5,"K":6,"L":5,"M":9,"N":7,"O":6,"P":6,"Q":6,"R":6,"S":6,"T":6,"U":6,"V":7,"W":10,"X":6,"Y":6,"Z":6,"0":6,"1":6,"2":6,"3":6,"4":6,"5":6,"6":6,"7":6,"8":6,"9":6,"+":6,"-":3," ":4,"'":1,".":2,"!":2},"normal":{"0":5,"1":5,"2":5,"3":5,"4":5,"5":5,"6":5,"7":5,"8":5,"9":5},"sd":{"w":[5,3,5,5,5,5,5,5,5,5],"r":[[14,27,27,27,27,27,14],[3,7,3,3,3,3,7],[14,27,3,6,12,24,31],[30,3,3,14,3,3,30],[3,7,11,19,31,3,3],[31,24,30,3,3,27,14],[14,24,24,30,27,27,14],[31,3,3,6,6,12,12],[14,27,27,14,27,27,14],[14,27,27,15,3,3,14]],"t":{"w":["#FFFFFF","#FFFCF7","#FFF7ED","#FFF2E1","#FFEDD5","#FFE8C8","#FFE2BA"],"d":["#6E6E70","#6D6C6C","#6C6A67","#6B6762","#6A645C","#696156","#685E50"],"g":["#FFECA0","#FDE492","#FADA7F","#F7CE6A","#F3C254","#F0B53C","#ECA824"],"l":["#96783A","#927437","#8C6E33","#85682E","#7F6229","#775B24","#70541E"]}},"cd":{"w":[7,5,7,7,7,7,7,7,7,7],"r":[[62,127,99,99,99,99,99,99,99,127,62],[6,14,30,6,6,6,6,6,6,31,31],[62,127,99,3,7,30,56,112,96,127,127],[62,127,99,3,30,30,3,3,99,127,62],[6,14,30,54,102,102,127,127,6,6,6],[127,127,96,96,126,127,3,3,99,127,62],[62,127,99,96,126,127,99,99,99,127,62],[127,127,3,6,6,12,12,24,24,24,24],[62,127,99,99,62,127,99,99,99,127,62],[62,127,99,99,99,127,63,3,99,127,62]],"t":["#FFF4DE","#FEF1D6","#FEECCB","#FDE6BF","#FCDFB0","#FBD8A1","#F9D191","#F8C980","#F7C16E","#F5B95B","#F4B048"]}};
 // ===== core.js =====
 const APP = D.app;
 const API = "http://localhost/api/";
@@ -48,20 +48,36 @@ const pad2 = (n) => (n < 10 ? "0" : "") + n;
 function report(what, err) {
 console.error(APP + ": " + what + ": " + (err && err.message ? err.message : String(err)));
 }
+let callWait = 0, netWait = 0;
+let unanswered = 0;                 // requests to the bar that got no answer at all, counted
+function within(p, ms) {
+if (!ms) return p;
+return new Promise((done, fail) => {
+const timer = setTimeout(() => fail(new Error("no answer in " + ms + " ms")), ms);
+p.then((v) => {
+clearTimeout(timer);
+done(v);
+}, (err) => {
+clearTimeout(timer);
+fail(err);
+});
+});
+}
 async function call(method, path, body, type) {
 try {
 const init = body === undefined ? { method: method }
 : { method: method, headers: { "Content-Type": type || "application/json" }, body: body };
-const res = await fetch(API + path, init);
-const text = await res.text();
+const res = await within(fetch(API + path, init), callWait);
+const text = await within(res.text(), callWait);
 return { ok: res.ok, status: res.status, text: text };
 } catch (err) {
+unanswered++;
 return { ok: false, status: 0, text: String(err) };
 }
 }
 async function getJson(url) {
-const res = await fetch(url);
-const text = await res.text();
+const res = await within(fetch(url), netWait);
+const text = await within(res.text(), netWait);
 if (!res.ok) {
 throw new Error("HTTP " + res.status);
 }
@@ -144,6 +160,40 @@ function image(id, path, x, y, z, w) {
 return { id: id, type: "image", path: path, x: x, y: y, align: "top_left", timeout: STILL, z_index: z, _w: w,
 _solid: w !== undefined };
 }
+const digitsMade = new Map();
+function digitsWide(s) {
+let w = s.length - 1;
+for (let i = 0; i < s.length; i++) w += s[i] === ":" ? 2 : D.sd.w[s.charCodeAt(i) - 48] || 5;
+return w;
+}
+function digitsEl(id, s, x, y, tone, z) {
+const key = s + tone;
+let data = digitsMade.get(key);
+if (!data) {
+const lines = ["", "", "", "", "", "", ""], keys = "abcdefg";
+for (let i = 0; i < s.length; i++) {
+const d = s.charCodeAt(i) - 48, colon = s[i] === ":";
+const w = colon ? 2 : D.sd.w[d], rows = colon ? [0, 3, 3, 0, 3, 3, 0] : D.sd.r[d];
+for (let r = 0; r < 7; r++) {
+for (let k = w - 1; k >= 0; k--) lines[r] += rows[r] >> k & 1 ? keys[r] : ".";
+if (i < s.length - 1) lines[r] += ".";
+}
+}
+data = "! XPM2\n" + lines[0].length + " 7 8 1\n. c none\n";
+for (let r = 0; r < 7; r++) data += keys[r] + " c " + D.sd.t[tone][r] + "\n";
+data += lines.join("\n");
+if (digitsMade.size > 16) digitsMade.clear();
+digitsMade.set(key, data);
+}
+return { id: id, type: "xpmbitmap", x: x, y: y, align: "top_left", timeout: T, z_index: z === undefined ? 4 : z, data: data };
+}
+function clockEls(p, hour, ampm, y, faint) {
+const hh = hour.split(":")[0], mm = hour.split(":")[1];
+const hw = digitsWide(hour), x0 = 36 - ((hw + 2 + smallWidth(ampm)) >> 1);
+const cx = x0 + digitsWide(hh) + 1;
+return [digitsEl(p + "m2", hh, x0, y, "w"), digitsEl(p + "mc", ":", cx, y, "w"), digitsEl(p + "mm", mm, cx + 3, y, "w"),
+text(p + "m3", ampm, "small", x0 + hw + 2, y, faint)];
+}
 function span(el) {
 let w = el._w;
 if (w === undefined) {
@@ -193,6 +243,7 @@ const got = await call("POST", "display/draw",
 if (!got.ok) {
 errs.draw++;
 report("draw", got.status + " " + got.text.slice(0, 80));
+if (got.status !== 400) unsure();
 }
 return got.ok;
 }
@@ -220,6 +271,9 @@ live.clear();
 for (let i = 0; i < els.length; i++) {
 live.set(els[i].id, { s: wire(els[i]), t: at, el: els[i] });
 }
+}
+function unsure() {
+for (const rec of live.values()) rec.t = 0;
 }
 const MARK = ["zz_h1", "zz_h2"];
 let markOn = false, markAt = 0;
@@ -263,8 +317,9 @@ await call("DELETE", "display/draw", JSON.stringify({ application_name: APP, ele
 async function show(els, partial) {
 if (ctl.held !== markOn || markOn) await mark();
 if (labelEnd) await unlabel();
-const now = Date.now();
+const now = Date.now(), lost = unanswered;
 let batch = [];
+let refused = false;
 const flush = async () => {
 if (batch.length === 0) return;
 const sent = batch;
@@ -274,6 +329,8 @@ const at = Date.now();
 for (let i = 0; i < sent.length; i++) {
 live.set(sent[i].el.id, { s: sent[i].s, t: at, el: sent[i].el });
 }
+} else {
+refused = true;
 }
 };
 for (let i = 0; i < els.length; i++) {
@@ -282,10 +339,12 @@ const s = wire(el);
 const old = live.get(el.id);
 if (old && old.s === s && now - old.t < 400 * el.timeout) continue;
 batch.push({ el: el, s: s });
-if (batch.length === 3) await flush();
+if (batch.length === 4) await flush();       // (four: the pieces of a strip's middle go in one request)
+if (unanswered !== lost) return;             // the bar is not answering: this pass is over, the next one starts afresh
+if (refused) return;                         // the screen is another app's: so is the rest; the next pass sends all
 }
 await flush();
-if (partial) return;
+if (partial || unanswered !== lost || refused) return;
 const keep = new Set();
 for (let i = 0; i < els.length; i++) keep.add(els[i].id);
 const stale = [];
@@ -309,8 +368,7 @@ if (!els[i]._solid && col(span(els[i])[dir > 0 ? 1 : 0]) === n) out.push(els[i])
 return out;
 }
 async function firstShow(els) {
-await post(inOrder(els, 1).map((el) => wire(el)));
-remember(els);
+if (await post(inOrder(els, 1).map((el) => wire(el)))) remember(els);       // (not taken as drawn when the bar refused it)
 }
 const SPLASH_MS = 1500;             // the film's length: 30 pictures, 20 a second
 let splashUp = 0;                   // when the film was sent; 0: none is on screen
@@ -342,11 +400,12 @@ if (light) {
 parts.unshift('{"id":"zz_band","type":"animation","path":"animations/band.anim","x":0,"y":0,"align":"top_left",' +
 '"loop":false,"section":"default","timeout":5,"z_index":2147483000}');
 }
-await post(parts);
+const drawn = await post(parts);
 mark.push(Date.now() - t0);                   // new page drawn
 await drop(olds);
 mark.push(Date.now() - t0);                   // old page gone
 remember(els);
+if (!drawn) unsure();
 if (light) {
 await sleep(D.band);
 await call("DELETE", "display/draw", JSON.stringify({ application_name: APP, element_ids: ["zz_band"] }));
@@ -402,11 +461,12 @@ try {
 const olds = [], t0 = Date.now();
 for (const rec of live.values()) olds.push(rec.el);
 await post([cardAnim("zz_c1", "card_" + kind + "_down", 0)]);
-await post(inOrder(els, 1).map((el) => wire(el, 0, 32)));
+const made = await post(inOrder(els, 1).map((el) => wire(el, 0, 32)));
 await sleep(D.card + 1000 - (Date.now() - t0));
-await post(olds.map((el) => wire(el, 0, -32)).concat(els.map((el) => wire(el))));
+const moved = await post(olds.map((el) => wire(el, 0, -32)).concat(els.map((el) => wire(el))));
 await drop(olds.map((el) => el.id));
 remember(els);
+if (!made || !moved) unsure();
 await post([cardAnim("zz_c2", "card_" + kind + "_up", 0), cardAnim("zz_c1", "card_" + kind + "_down", OFF)]);
 await sleep(D.card + 60);
 await call("DELETE", "display/draw", JSON.stringify({ application_name: APP, element_ids: ["zz_c1", "zz_c2"] }));
@@ -853,6 +913,54 @@ return '{"id":"' + p.id + '","type":"animation","path":"animations/pellet.anim",
 ',"align":"top_left","loop":true,"section":"' + (melts ? "m" : "p") + '","timeout":' + STILL + ',"z_index":32}';
 }
 const pelletAway = (k) => film("t_p" + k, "pellet", OFF, 0, 32, true, "p");
+const VISIT = D.visitIn ? [D.visitIn * 1000, D.visitIn * 2000] : [150000, 300000];      // from one visit to the next
+const visit = { s: -1, on: false, x: 0, y: 0, dir: 1, v: 0, sx: OFF, next: 0 };
+function visitor() {                // which kind comes: one of those swimming in the tank (the seahorse does not cruise)
+const kinds = [];
+for (let i = 0; i < sw.length; i++) if ((sw[i].state === "swim" || sw[i].state === "turn") && D.fish[sw[i].s].nw) kinds.push(sw[i].s);
+return kinds.length ? kinds[rnd(kinds.length)] : -1;
+}
+function visitEl(x, y, now) {       // (off-screen: always the same element, so that saying it again changes nothing)
+const part = x === OFF ? "r0" : (visit.dir > 0 ? "r" : "l") + (Math.floor(now / D.ms.nearStroke) % 8);
+return film("t_nf", "n" + visit.s, x, y, 34, true, part);
+}
+function visitParts(now, dt, parts) {
+if (visit.s < 0) return;
+const sp = D.fish[visit.s], other = food.length > 0 || deathDue > 0 || note.word !== "" || hint.level > 0 || title.on;
+if (!visit.on) {
+if (other || now < visit.next || parts.length > 6) return;
+if (!sw.some((o) => o.s === visit.s && o.state === "swim")) {      // its kind has left the tank: another comes
+const s = visitor();
+if (s >= 0 && s !== visit.s) {
+visit.s = s;
+put(parts, visitEl(OFF, 0));
+}
+visit.next = now + 3000;
+return;
+}
+visit.on = true;
+visit.dir = Math.random() < 0.5 ? 1 : -1;
+visit.x = visit.dir > 0 ? -sp.nw : 72;
+visit.v = 5.2 + 0.4 * sp.sp;                      // (1 to 2 LEDs a look: as quick as a fish of the tank that chases food)
+visit.y = sp.ny;                                  // (its own row: the film reaches down to the sand, where its shadow is)
+visit.sx = OFF;
+}
+if (other) visit.v = Math.max(visit.v, 10);         // something begins in the tank: it hurries on
+visit.x += visit.dir * visit.v * dt;
+if (visit.x >= 72 || visit.x <= -sp.nw) {           // it has passed: off-screen until the next time
+visit.on = false;
+visit.next = now + VISIT[0] + rnd(VISIT[1] - VISIT[0]);
+const s = visitor();
+if (s >= 0) visit.s = s;
+put(parts, visitEl(OFF, 0));
+return;
+}
+const x = Math.round(visit.x);
+if (x !== visit.sx) {
+visit.sx = x;
+put(parts, visitEl(x, visit.y, now));
+}
+}
 let glintUsed = 0;
 let lampSave = 0, glintAt = 0, plopAt = 0;      // (glintAt, plopAt: 0 or 1 - where those films stand, see MOVED)
 function shades(level) {            // level: a step, or anything between two steps
@@ -892,6 +1000,7 @@ const lamps = shades(st.light);                     // the lamp: shade under the
 els.push(lamps[0], lamps[1]);
 if (!idle || Date.now() - glintUsed > 1500) els.push(film("t_gl", "glint", OFF, 0, 36, false));
 els.push(pressAt(idle && hint.level === 3));        // (the mark of the empty tank's hint: where it is)
+if (visit.s >= 0 && (!idle || !visit.on)) els.push(visitEl(OFF, 0));     // (the visitor at the glass: waiting off-screen)
 return els;
 }
 function hunt(o, gone) {
@@ -1036,6 +1145,9 @@ o.sy = at[1];
 o.sk = o.kind;
 }
 for (let i = sw.length - 1; i >= 0; i--) if (sw[i].state === "out") sw.splice(i, 1);
+visit.on = false;                                 // the visitor at the glass: off-screen; the first one comes after a while
+if (visit.s < 0 || !sw.some((o) => o.s === visit.s)) visit.s = visitor();
+visit.next = Math.max(visit.next, now + (D.visitIn ? D.visitIn * 1000 : 40000 + rnd(40000)));
 await draw("tank", title.on ? tankEls(now).concat(titleEls(3)) : tankEls(now));
 if (stopped) return;
 now = Date.now();
@@ -1081,6 +1193,7 @@ for (let i = 0; i < sw.length; i++) if (sw[i].k === dead.k) dieNow(sw[i], "ATE T
 save();
 }
 }
+visitParts(now, dt, parts);
 turnAt = (turnAt + 1) % 64;
 for (let n = 0; n < sw.length; n++) {               // (the fish take turns at being first: with twelve, not all fit one request)
 const o = sw[(n + turnAt) % sw.length];
@@ -1413,7 +1526,7 @@ function parkWash() {
 washAt = Date.now();
 return post(WASH.map((name) => washWire(name, OFF)));
 }
-const KEPT = /^t_(bg|pl|f\d+|p\d|pp|bb|sa|sb|gl|hp)$/;
+const KEPT = /^t_(bg|pl|f\d+|p\d|pp|bb|sa|sb|gl|hp|nf)$/;
 let under = null, underUntil = 0, reused = false;
 function raise(els) {
 for (let i = 0; i < els.length; i++) {

@@ -10,6 +10,7 @@ A small tank of pet fish on your desk. Feed them, but not too often, light the t
 
 - **The tank**: water with shafts of light, sand, plants that sway, and bubbles. Up to twelve fish swim at their own depth and speed.
 - **The lamp**: five steps, from a dim evening tank to full light.
+- **A visitor at the glass**: now and then one of your kinds swims past right in front of the glass, large and close, with its shadow on the sand.
 - **Feeding**: pellets sink from under the Start button, and the fish come for them.
 - **The fish shop**: a capsule sinks in, rocks and opens in a bloom of light. There are twelve kinds of fish: six common (guppy, goldfish, tetra, molly, danio, platy), four rare (angelfish, betta, puffer, blue tang) and two epic (seahorse, golden koi). The chances are about 70, 25 and 5 in 100.
 - **Status**: how many fish there are, when they were last fed, the tank's age in days and how full the fish are.

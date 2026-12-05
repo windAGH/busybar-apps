@@ -7,7 +7,7 @@
 //            An app cannot write its settings, so every start of the app begins with today.
 //   Back     ends the app
 
-import { arrow, arrowAt, cardEls, flip, lookOf, put, refresh, stampOf } from "./card.js";
+import { arrow, arrowAt, cardEls, drawIn, drawOn, flip, lookOf, put, refresh, stampOf } from "./card.js";
 import { cfg, SPANS, ui } from "./quotes.js";
 import { show } from "./draw.js";
 import { ctl, nap, run } from "./bar.js";
@@ -57,6 +57,9 @@ export async function dwell(q, sym) {
       full = now;                                                     // elements alive
       out = nod;
       await refresh(cardEls(q, pp, nod, now));
+    } else if (drawIn) {                                   // the line being drawn in: the covers draw back, the pen
+      out = nod;                                           // moves on
+      await drawOn(q, pp, nod, now);
     } else if (ar && nod !== out) {                        // only the arrow moves: two small rectangles
       out = nod;
       const els = [];
@@ -69,6 +72,7 @@ export async function dwell(q, sym) {
     let wait = Math.min(200, ar && !ar.still ? (beat < BEAT - NOD ? BEAT - NOD - beat : BEAT - beat) : 200);
     if (!ctl.held) wait = Math.min(wait, until - after);
     if (after < ui.nameUntil) wait = Math.min(wait, ui.nameUntil - after + 5);
+    if (drawIn) wait = Math.min(wait, 60);
     await nap(Math.max(10, wait));
   }
 }

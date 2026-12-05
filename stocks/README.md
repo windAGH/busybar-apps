@@ -13,6 +13,7 @@ Stock, index, crypto and currency prices on your BUSY Bar, one ticker at a time.
 - **Before the opening and after the close**: while a stock trades in its pre-market or after-hours session, the box turns night blue with a small sun or moon. The day's line goes quiet and the part that belongs to the session runs in colour: green turning blue for a rise, red turning pink for a fall. The price is the session's, and the change is counted from the last regular price.
 - Prices keep the decimals their market quotes them in and get shorter when they are long: 355.58, 1234.5, 98848, 123.4K.
 - When a market is open but its numbers are more than 15 minutes old, the percentage, the arrow and the line go faint until fresh numbers arrive.
+- **The line**: it draws itself in from the left when a ticker comes up or another span is chosen, its older part a little quieter than the newest. While the market trades and the numbers are fresh, the price now glows softly at its end.
 
 ## Controls
 

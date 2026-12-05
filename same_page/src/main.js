@@ -8,7 +8,7 @@
 // game (the pairs and what is kept, the back screen, the page and its pieces, the shutter, the cues, a round, the
 // card behind Back, the main screen, the guide, "Start over", the start).
 
-const D = {"app":"io.github.windagh.same_page","pairs":["COLD/HOT","QUIET/LOUD","CHEAP/PRICEY","BORING/FUN","OLD/NEW","SNACK/MEAL","EASY/HARD","RARE/TYPICAL","WEIRD/NORMAL","JUNK/USEFUL","SOFT/CRISPY","SWEET/SALTY","SLOW/FAST","SMALL/HUGE","LIGHT/HEAVY","DRY/WET","CLEAN/MESSY","EARLY/LATE","SHORT/LONG","EMPTY/FULL","CALM/HECTIC","LAZY/ACTIVE","SAFE/RISKY","FRESH/STALE","PLAIN/FANCY","DULL/SHINY","BLAND/SPICY","HOME/ABROAD","CITY/WILD","WORK/PLAY","NEED/WANT","CHORE/TREAT","LARK/OWL","TIDY/JUMBLE","QUICK/ALL DAY","TINY/GIANT","THIN/THICK","SMOOTH/ROUGH","CASUAL/FORMAL","SOLO/GROUP","STILL/MOVING","LOW/HIGH","NEAR/FAR","DARK/BRIGHT","ROUND/SQUARE","SALAD/CAKE","TEA/COFFEE","WALK/DRIVE","TEXT/CALL","SAVE/SPEND","FIX/TOSS","RENT/OWN","PLAN/WING IT","HOBBY/JOB","ONCE/DAILY","KIDS/ADULTS","MONDAY/FRIDAY","BEACH/SNOW","CUTE/SCARY","NAP/PARTY","VILLAIN/HERO","CURSED/HOLY","STINKY/LOVELY","SOGGY/COZY","PEST/PET","ILLEGAL/LEGAL","LAME/SUPERB","MILD/WILD","TAME/FERAL","DORKY/COOL","CRINGE/SLICK","PUN/POETRY","YUCK/TASTY","GOBLIN/ANGEL","SWAMP/PALACE","POTATO/GENIUS","WEAK/MIGHTY","SNEAKY/HONEST","NORMIE/WIZARD","KITTEN/LION","BABY/ELDER","SPOOKY/CUDDLY","JINXED/LUCKY","TRASH/GOLD","PANIC/CHILL","CLUMSY/NIMBLE","IMP/SAINT","SLOTH/ROCKET","ANT/WHALE","MEOW/ROAR","FLAT/FIZZY","CRUMB/FEAST","DRIP/FLOOD","POKE/PUNCH","SIGH/YELL","MEH/WHOA","OOPS/NAILED","NERD/JOCK","BEIGE/MAGIC","CRUSTY/SILKY","FAIL/FLEX","TICKLE/TACKLE","SNORE/THRILL","ROTTEN/RIPE","FAKE/REAL","EVIL/GOOD","GLOOM/HOPE","CRY/LAUGH","HATE IT/LOVE IT","FLOP/HIT","BALLAD/BANGER","CHEESY/CLASSY","INDIE/POP","NICHE/VIRAL","RETRO/FUTURE","GUILTY/PROUD","SKIP/REPLAY","TRAGIC/COMIC","TRASHY/ARTSY","HATED/LOVED","FAD/STAPLE","ONE HIT/LEGEND","MELLOW/HYPE","SAD/HAPPY","DEEP/FLUFF","TALKY/ACTION","NOBODY/ICON","FACT/MYTH","GRAVE/SILLY","SNOB/FAN","LIVE/STUDIO","LYRICS/BEAT","BOOK/MOVIE","ANALOG/DIGITAL","LOCAL/GLOBAL","ROOKIE/PRO","HUMBLE/FLASHY","HEAD/HEART","LUCK/SKILL","NATURE/TECH","CREEPY/FUNNY","PEACE/DRAMA","BASIC/EDGY","STAR/EXTRA","WISE/NAIVE","DIRECT/POLITE","STINGY/LAVISH","GENTLE/FIERCE","PAPER/SCREEN","BONUS/A MUST","RIPOFF/STEAL","TOY/TOOL","RUMOR/PROOF","CHAOS/ORDER","THEN/NOW","SEQUEL/FIRST","COVER/DEMO","DIY/BOUGHT","STRICT/LOOSE"],"cut":[58,109],"zones":{"narrow":[0,2,4],"normal":[1,4,7],"wide":[2,6,10]},"verdicts":[[0,"MISSED","#FF485CFF"],[2,"JUST","#4CC4FFFF"],[3,"CLOSE","#46E68CFF"],[4,"SPOT ON","#FFD03CFF"]],"pals":[["#80B3FFFF","#FF9D85FF"],["#82EDCDFF","#F695E1FF"],["#FFDF82FF","#7CDFFFFF"],["#FF9CB3FF","#9DA5FFFF"],["#D1F689FF","#B5A5FFFF"],["#C29FFFFF","#FFDE89FF"],["#6BE7ECFF","#FFACA5FF"],["#90ECA3FF","#FFB980FF"]],"by":[3,17,35,54,67],"flare":600,"open":1067,"reveal":1767,"close":800,"wipe":400,"wipeOut":733,"wipeHold":300,"sign":[1500,1400,1400,1500],"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4},"smallGap":1,"xl":{"0":7,"1":4,"2":7,"3":7,"4":7,"5":7,"6":7,"7":7,"8":7,"9":7},"bold":{"0":6,"1":6,"2":6,"3":6,"4":6,"5":6,"6":6,"7":6,"8":6,"9":6},"normal":{"0":5,"1":5,"2":5,"3":5,"4":5,"5":5,"6":5,"7":5,"8":5,"9":5}};
+const D = {"app":"io.github.windagh.same_page","pairs":["COLD/HOT","QUIET/LOUD","CHEAP/PRICEY","BORING/FUN","OLD/NEW","SNACK/MEAL","EASY/HARD","RARE/TYPICAL","WEIRD/NORMAL","JUNK/USEFUL","SOFT/CRISPY","SWEET/SALTY","SLOW/FAST","SMALL/HUGE","LIGHT/HEAVY","DRY/WET","CLEAN/MESSY","EARLY/LATE","SHORT/LONG","EMPTY/FULL","CALM/HECTIC","LAZY/ACTIVE","SAFE/RISKY","FRESH/STALE","PLAIN/FANCY","DULL/SHINY","BLAND/SPICY","HOME/ABROAD","CITY/WILD","WORK/PLAY","NEED/WANT","CHORE/TREAT","LARK/OWL","TIDY/JUMBLE","QUICK/ALL DAY","TINY/GIANT","THIN/THICK","SMOOTH/ROUGH","CASUAL/FORMAL","SOLO/GROUP","STILL/MOVING","LOW/HIGH","NEAR/FAR","DARK/BRIGHT","ROUND/SQUARE","SALAD/CAKE","TEA/COFFEE","WALK/DRIVE","TEXT/CALL","SAVE/SPEND","FIX/TOSS","RENT/OWN","PLAN/WING IT","HOBBY/JOB","ONCE/DAILY","KIDS/ADULTS","MONDAY/FRIDAY","BEACH/SNOW","CUTE/SCARY","NAP/PARTY","VILLAIN/HERO","CURSED/HOLY","STINKY/LOVELY","SOGGY/COZY","PEST/PET","ILLEGAL/LEGAL","LAME/SUPERB","MILD/WILD","TAME/FERAL","DORKY/COOL","CRINGE/SLICK","PUN/POETRY","YUCK/TASTY","GOBLIN/ANGEL","SWAMP/PALACE","POTATO/GENIUS","WEAK/MIGHTY","SNEAKY/HONEST","NORMIE/WIZARD","KITTEN/LION","BABY/ELDER","SPOOKY/CUDDLY","JINXED/LUCKY","TRASH/GOLD","PANIC/CHILL","CLUMSY/NIMBLE","IMP/SAINT","SLOTH/ROCKET","ANT/WHALE","MEOW/ROAR","FLAT/FIZZY","CRUMB/FEAST","DRIP/FLOOD","POKE/PUNCH","SIGH/YELL","MEH/WHOA","OOPS/NAILED","NERD/JOCK","BEIGE/MAGIC","CRUSTY/SILKY","FAIL/FLEX","TICKLE/TACKLE","SNORE/THRILL","ROTTEN/RIPE","FAKE/REAL","EVIL/GOOD","GLOOM/HOPE","CRY/LAUGH","HATE IT/LOVE IT","FLOP/HIT","BALLAD/BANGER","CHEESY/CLASSY","INDIE/POP","NICHE/VIRAL","RETRO/FUTURE","GUILTY/PROUD","SKIP/REPLAY","TRAGIC/COMIC","TRASHY/ARTSY","HATED/LOVED","FAD/STAPLE","ONE HIT/LEGEND","MELLOW/HYPE","SAD/HAPPY","DEEP/FLUFF","TALKY/ACTION","NOBODY/ICON","FACT/MYTH","GRAVE/SILLY","SNOB/FAN","LIVE/STUDIO","LYRICS/BEAT","BOOK/MOVIE","ANALOG/DIGITAL","LOCAL/GLOBAL","ROOKIE/PRO","HUMBLE/FLASHY","HEAD/HEART","LUCK/SKILL","NATURE/TECH","CREEPY/FUNNY","PEACE/DRAMA","BASIC/EDGY","STAR/EXTRA","WISE/NAIVE","DIRECT/POLITE","STINGY/LAVISH","GENTLE/FIERCE","PAPER/SCREEN","BONUS/A MUST","RIPOFF/STEAL","TOY/TOOL","RUMOR/PROOF","CHAOS/ORDER","THEN/NOW","SEQUEL/FIRST","COVER/DEMO","DIY/BOUGHT","STRICT/LOOSE"],"cut":[58,109],"zones":{"narrow":[0,2,4],"normal":[1,4,7],"wide":[2,6,10]},"verdicts":[[0,"MISSED","#FF485CFF"],[2,"JUST","#4CC4FFFF"],[3,"CLOSE","#46E68CFF"],[4,"SPOT ON","#FFD03CFF"]],"pals":[["#80B3FFFF","#FF9D85FF"],["#82EDCDFF","#F695E1FF"],["#FFDF82FF","#7CDFFFFF"],["#FF9CB3FF","#9DA5FFFF"],["#D1F689FF","#B5A5FFFF"],["#C29FFFFF","#FFDE89FF"],["#6BE7ECFF","#FFACA5FF"],["#90ECA3FF","#FFB980FF"]],"by":[3,17,35,54,67],"flare":600,"open":1067,"reveal":1867,"close":800,"melt":{"open":[12,18,40.0],"reveal":[21,33,76.0],"close":[0,18,40.0],"fps":30},"wipe":400,"wipeOut":733,"wipeHold":300,"sign":[1500,1400,1400,1500],"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4,"#":5},"smallGap":1,"xl":{"0":7,"1":4,"2":7,"3":7,"4":7,"5":7,"6":7,"7":7,"8":7,"9":7},"bold":{"A":6,"B":6,"C":6,"D":6,"E":5,"F":5,"G":6,"H":6,"I":4,"J":5,"K":6,"L":5,"M":9,"N":7,"O":6,"P":6,"Q":6,"R":6,"S":6,"T":6,"U":6,"V":7,"W":10,"X":6,"Y":6,"Z":6,"0":6,"1":6,"2":6,"3":6,"4":6,"5":6,"6":6,"7":6,"8":6,"9":6,"+":6,"-":3," ":4,"'":1,".":2},"normal":{"0":5,"1":5,"2":5,"3":5,"4":5,"5":5,"6":5,"7":5,"8":5,"9":5},"sd":{"w":[5,3,5,5,5,5,5,5,5,5],"r":[[14,27,27,27,27,27,14],[3,7,3,3,3,3,7],[14,27,3,6,12,24,31],[30,3,3,14,3,3,30],[3,7,11,19,31,3,3],[31,24,30,3,3,27,14],[14,24,24,30,27,27,14],[31,3,3,6,6,12,12],[14,27,27,14,27,27,14],[14,27,27,15,3,3,14]],"t":{"w":["#FFFFFF","#FFFCF7","#FFF7ED","#FFF2E1","#FFEDD5","#FFE8C8","#FFE2BA"],"d":["#6E6E70","#6D6C6C","#6C6A67","#6B6762","#6A645C","#696156","#685E50"],"g":["#FFECA0","#FDE492","#FADA7F","#F7CE6A","#F3C254","#F0B53C","#ECA824"],"l":["#96783A","#927437","#8C6E33","#85682E","#7F6229","#775B24","#70541E"]}},"cd":{"w":[7,5,7,7,7,7,7,7,7,7],"r":[[62,127,99,99,99,99,99,99,99,127,62],[6,14,30,6,6,6,6,6,6,31,31],[62,127,99,3,7,30,56,112,96,127,127],[62,127,99,3,30,30,3,3,99,127,62],[6,14,30,54,102,102,127,127,6,6,6],[127,127,96,96,126,127,3,3,99,127,62],[62,127,99,96,126,127,99,99,99,127,62],[127,127,3,6,6,12,12,24,24,24,24],[62,127,99,99,62,127,99,99,99,127,62],[62,127,99,99,99,127,63,3,99,127,62]],"t":["#FFF4DE","#FEF1D6","#FEECCB","#FDE6BF","#FCDFB0","#FBD8A1","#F9D191","#F8C980","#F7C16E","#F5B95B","#F4B048"]}};
 // ===== core.js =====
 const APP = D.app;
 const API = "http://localhost/api/";
@@ -48,20 +48,36 @@ const pad2 = (n) => (n < 10 ? "0" : "") + n;
 function report(what, err) {
 console.error(APP + ": " + what + ": " + (err && err.message ? err.message : String(err)));
 }
+let callWait = 0, netWait = 0;
+let unanswered = 0;                 // requests to the bar that got no answer at all, counted
+function within(p, ms) {
+if (!ms) return p;
+return new Promise((done, fail) => {
+const timer = setTimeout(() => fail(new Error("no answer in " + ms + " ms")), ms);
+p.then((v) => {
+clearTimeout(timer);
+done(v);
+}, (err) => {
+clearTimeout(timer);
+fail(err);
+});
+});
+}
 async function call(method, path, body, type) {
 try {
 const init = body === undefined ? { method: method }
 : { method: method, headers: { "Content-Type": type || "application/json" }, body: body };
-const res = await fetch(API + path, init);
-const text = await res.text();
+const res = await within(fetch(API + path, init), callWait);
+const text = await within(res.text(), callWait);
 return { ok: res.ok, status: res.status, text: text };
 } catch (err) {
+unanswered++;
 return { ok: false, status: 0, text: String(err) };
 }
 }
 async function getJson(url) {
-const res = await fetch(url);
-const text = await res.text();
+const res = await within(fetch(url), netWait);
+const text = await within(res.text(), netWait);
 if (!res.ok) {
 throw new Error("HTTP " + res.status);
 }
@@ -144,6 +160,40 @@ function image(id, path, x, y, z, w) {
 return { id: id, type: "image", path: path, x: x, y: y, align: "top_left", timeout: STILL, z_index: z, _w: w,
 _solid: w !== undefined };
 }
+const digitsMade = new Map();
+function digitsWide(s) {
+let w = s.length - 1;
+for (let i = 0; i < s.length; i++) w += s[i] === ":" ? 2 : D.sd.w[s.charCodeAt(i) - 48] || 5;
+return w;
+}
+function digitsEl(id, s, x, y, tone, z) {
+const key = s + tone;
+let data = digitsMade.get(key);
+if (!data) {
+const lines = ["", "", "", "", "", "", ""], keys = "abcdefg";
+for (let i = 0; i < s.length; i++) {
+const d = s.charCodeAt(i) - 48, colon = s[i] === ":";
+const w = colon ? 2 : D.sd.w[d], rows = colon ? [0, 3, 3, 0, 3, 3, 0] : D.sd.r[d];
+for (let r = 0; r < 7; r++) {
+for (let k = w - 1; k >= 0; k--) lines[r] += rows[r] >> k & 1 ? keys[r] : ".";
+if (i < s.length - 1) lines[r] += ".";
+}
+}
+data = "! XPM2\n" + lines[0].length + " 7 8 1\n. c none\n";
+for (let r = 0; r < 7; r++) data += keys[r] + " c " + D.sd.t[tone][r] + "\n";
+data += lines.join("\n");
+if (digitsMade.size > 16) digitsMade.clear();
+digitsMade.set(key, data);
+}
+return { id: id, type: "xpmbitmap", x: x, y: y, align: "top_left", timeout: T, z_index: z === undefined ? 4 : z, data: data };
+}
+function clockEls(p, hour, ampm, y, faint) {
+const hh = hour.split(":")[0], mm = hour.split(":")[1];
+const hw = digitsWide(hour), x0 = 36 - ((hw + 2 + smallWidth(ampm)) >> 1);
+const cx = x0 + digitsWide(hh) + 1;
+return [digitsEl(p + "m2", hh, x0, y, "w"), digitsEl(p + "mc", ":", cx, y, "w"), digitsEl(p + "mm", mm, cx + 3, y, "w"),
+text(p + "m3", ampm, "small", x0 + hw + 2, y, faint)];
+}
 function span(el) {
 let w = el._w;
 if (w === undefined) {
@@ -193,6 +243,7 @@ const got = await call("POST", "display/draw",
 if (!got.ok) {
 errs.draw++;
 report("draw", got.status + " " + got.text.slice(0, 80));
+if (got.status !== 400) unsure();
 }
 return got.ok;
 }
@@ -220,6 +271,9 @@ live.clear();
 for (let i = 0; i < els.length; i++) {
 live.set(els[i].id, { s: wire(els[i]), t: at, el: els[i] });
 }
+}
+function unsure() {
+for (const rec of live.values()) rec.t = 0;
 }
 const MARK = ["zz_h1", "zz_h2"];
 let markOn = false, markAt = 0;
@@ -263,8 +317,9 @@ await call("DELETE", "display/draw", JSON.stringify({ application_name: APP, ele
 async function show(els, partial) {
 if (ctl.held !== markOn || markOn) await mark();
 if (labelEnd) await unlabel();
-const now = Date.now();
+const now = Date.now(), lost = unanswered;
 let batch = [];
+let refused = false;
 const flush = async () => {
 if (batch.length === 0) return;
 const sent = batch;
@@ -274,6 +329,8 @@ const at = Date.now();
 for (let i = 0; i < sent.length; i++) {
 live.set(sent[i].el.id, { s: sent[i].s, t: at, el: sent[i].el });
 }
+} else {
+refused = true;
 }
 };
 for (let i = 0; i < els.length; i++) {
@@ -282,10 +339,12 @@ const s = wire(el);
 const old = live.get(el.id);
 if (old && old.s === s && now - old.t < 400 * el.timeout) continue;
 batch.push({ el: el, s: s });
-if (batch.length === 3) await flush();
+if (batch.length === 4) await flush();       // (four: the pieces of a strip's middle go in one request)
+if (unanswered !== lost) return;             // the bar is not answering: this pass is over, the next one starts afresh
+if (refused) return;                         // the screen is another app's: so is the rest; the next pass sends all
 }
 await flush();
-if (partial) return;
+if (partial || unanswered !== lost || refused) return;
 const keep = new Set();
 for (let i = 0; i < els.length; i++) keep.add(els[i].id);
 const stale = [];
@@ -309,8 +368,7 @@ if (!els[i]._solid && col(span(els[i])[dir > 0 ? 1 : 0]) === n) out.push(els[i])
 return out;
 }
 async function firstShow(els) {
-await post(inOrder(els, 1).map((el) => wire(el)));
-remember(els);
+if (await post(inOrder(els, 1).map((el) => wire(el)))) remember(els);       // (not taken as drawn when the bar refused it)
 }
 const SPLASH_MS = 1500;             // the film's length: 30 pictures, 20 a second
 let splashUp = 0;                   // when the film was sent; 0: none is on screen
@@ -342,11 +400,12 @@ if (light) {
 parts.unshift('{"id":"zz_band","type":"animation","path":"animations/band.anim","x":0,"y":0,"align":"top_left",' +
 '"loop":false,"section":"default","timeout":5,"z_index":2147483000}');
 }
-await post(parts);
+const drawn = await post(parts);
 mark.push(Date.now() - t0);                   // new page drawn
 await drop(olds);
 mark.push(Date.now() - t0);                   // old page gone
 remember(els);
+if (!drawn) unsure();
 if (light) {
 await sleep(D.band);
 await call("DELETE", "display/draw", JSON.stringify({ application_name: APP, element_ids: ["zz_band"] }));
@@ -402,11 +461,12 @@ try {
 const olds = [], t0 = Date.now();
 for (const rec of live.values()) olds.push(rec.el);
 await post([cardAnim("zz_c1", "card_" + kind + "_down", 0)]);
-await post(inOrder(els, 1).map((el) => wire(el, 0, 32)));
+const made = await post(inOrder(els, 1).map((el) => wire(el, 0, 32)));
 await sleep(D.card + 1000 - (Date.now() - t0));
-await post(olds.map((el) => wire(el, 0, -32)).concat(els.map((el) => wire(el))));
+const moved = await post(olds.map((el) => wire(el, 0, -32)).concat(els.map((el) => wire(el))));
 await drop(olds.map((el) => el.id));
 remember(els);
+if (!made || !moved) unsure();
 await post([cardAnim("zz_c2", "card_" + kind + "_up", 0), cardAnim("zz_c1", "card_" + kind + "_down", OFF)]);
 await sleep(D.card + 60);
 await call("DELETE", "display/draw", JSON.stringify({ application_name: APP, element_ids: ["zz_c1", "zz_c2"] }));
@@ -493,7 +553,8 @@ const SPLASH_MS = 1500;             // the author's mark at the start (animation
 const st = { v: 1, words: "all", deck: [], at: 0, total: 0, rounds: 0, t: 0, play: "words", g: 0, rs: false };
 let phase = "new";                  // "new" | "peek" | "guess" | "shown"
 let r = null;                       // the round: its pair, colours, target (c), marker (m); moved: the knob was turned;
-let doorOpen = false;               // the shutter's doors are apart
+let doorOpen = false;               // the shutter is open (its frost melted away)
+let veiled = false;                 // the shutter is open, but frost is still over the target: its light (and the glass's
 let thread = 0;                     // columns of the thread from the marker towards the target
 let nudge = 0;                      // the marker shakes its head (the knob after a reveal)
 let zoneSet = "normal", wordsSet = "all";
@@ -656,8 +717,8 @@ const p = D.pals[r.pal], e = ZONES[r.zone][2];
 const pinOn = phase === "guess" || phase === "shown" || (phase === "new" && r.moved);
 const els = [rect("bg", 0, 0, 72, 16, "#000000FF", 0),
 film("band", "band" + r.pal, 0, 7, 1),
-film("glow", "glow_" + r.zone, doorOpen ? r.c - e - 1 : OFF, 8, 2),
-film("glass", "glass", 1, 8, 3),
+film("glow", "glow_" + r.zone, doorOpen && !veiled ? r.c - e - 1 : OFF, 8, 2),
+film("glass", "glass", doorOpen && !veiled ? 1 : OFF, 8, 3),
 film("shut", "shut", doorOpen ? OFF : 0, 8, 4)];
 if (thread) els.push(rect("th", r.c > r.m ? r.m + 1 : r.m - thread, 15, thread, 1, "#FFFFFFB4", 6));
 els.push(film("pin", "pin", pinOn ? r.m - 1 + nudge : OFF, 7, 7));
@@ -769,24 +830,41 @@ const at = Date.now();
 for (let i = 0; i < els.length; i++) live.set(els[i].id, { s: parts[i], t: at, el: els[i] });
 }
 }
+const glideTo = (t) => (1 - Math.cos(Math.PI * Math.pow(t, 0.72))) / 2;
+function edgeAt(k, d, back) {
+let n = 1;
+for (; n < k[1]; n++) {
+const g = glideTo(n / k[1]);
+if (back ? k[2] * (1 - g) <= d : k[2] * g >= d) break;
+}
+return Math.max(0, Math.round(1000 * (k[0] + n) / D.melt.fps) - 80);
+}
 async function part(reveal) {
 const name = reveal ? "reveal" : "open", t0 = Date.now();
-doorOpen = true;
+doorOpen = veiled = true;
 const els = gameEls(), by = byId(els);
-await putWith([over("zz_door", name, 0, 8, 5)], [by.g_shut, by.g_pin]);
-await sync(els, true);                         // the target's light, and the sign under Start
+const films = reveal ? [over("zz_door", name, r.m - 70, 8, 5), over("zz_cap", "cap" + r.pal, 0, 8, 6)] : [over("zz_door", name, 0, 8, 5)];
+await putWith(films, [by.g_shut, by.g_pin]);
+await sync(els, true);                         // the sign under Start
+const d = reveal ? Math.abs(r.c - r.m) : Math.abs(r.c + 0.5 - 36);
+await sleep(t0 + edgeAt(D.melt[name], Math.max(0, d - 1), false) - Date.now());
+veiled = false;
+await sync(gameEls(), true);                   // the target's light (and the glass's sheen), as the melt reaches it
 await sleep(D[name] + 130 - (Date.now() - t0));
-await wipe(["zz_door"]);                       // (its last picture is empty)
+await wipe(reveal ? ["zz_door", "zz_cap"] : ["zz_door"]);       // (the film's last picture is empty)
 }
 async function shutDoors(guessing) {
 const t0 = Date.now(), end = t0 + D.close + 230;
+const dark = t0 + edgeAt(D.melt.close, Math.max(0, Math.abs(r.c + 0.5 - 36) - 2.5), true);      // the frost is over the target
+veiled = false;
 await post([over("zz_door", "close", 0, 8, 5), wire(byId(gameEls()).g_pin)]);
 await sync(gameEls(), true);                   // the sign under Start
 while (Date.now() < end) {
+const until = veiled ? end : Math.min(end, dark);
 if (!guessing) {
-await sleep(end - Date.now());
+await sleep(until - Date.now());
 } else {
-await nap(end - Date.now());
+await nap(until - Date.now());
 if (ctl.turn) {
 const n = ctl.turn;
 ctl.turn = 0;
@@ -794,8 +872,12 @@ await turned(n);
 await sync(gameEls(), true);
 }
 }
+if (!veiled && Date.now() >= dark) {         // the target's light (and the sheen) go as the frost passes over it
+veiled = true;
+await sync(gameEls(), true);
 }
-doorOpen = false;
+}
+doorOpen = veiled = false;
 const els = gameEls();
 await putWith([], [byId(els).g_shut], [over("zz_door", "close", OFF, 8, 5)]);
 await sync(els, true);
@@ -1100,7 +1182,7 @@ inMenu = false;
 if (stopped) return;
 st.play = at ? "blank" : "words";
 phase = "new";
-doorOpen = false;
+doorOpen = veiled = false;
 thread = 0;
 r = null;
 await deal();                                  // (not on screen yet: only chooses)
@@ -1176,7 +1258,7 @@ st.play = "words";
 shuffle(-1);
 await save();                                  // the fresh state is kept at once (with the switch's new position)
 phase = "new";
-doorOpen = false;
+doorOpen = veiled = false;
 thread = nudge = 0;
 cue = null;
 r = null;

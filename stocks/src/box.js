@@ -56,7 +56,7 @@ function buildBox(kind, rows, stale, split, dawn) {
       if (x < 0 || x >= w) continue;
       const r = rows[i], from = i ? rows[i - 1] : r, g = glow[i], at = GLOW_AT[r - 8] - r - 1;
       const quiet = ext && i < split;
-      const key = !ext ? D.keys.line : quiet ? D.keys.quiet
+      const key = !ext ? (stale ? D.keys.line : D.fade.charAt(i)) : quiet ? D.keys.quiet
         : run.charAt(dawn ? run.length - 1 - Math.min(run.length - 1, Math.floor((i - split) * run.length / Math.max(1, COLS - split)))
           : Math.min(run.length - 1, Math.floor((i - split) * run.length / Math.max(1, COLS - split))));
       for (let y = r + 1; y < 15 && !stale && !quiet; y++) grid[y - 8][x] = g[at + y];
@@ -76,6 +76,26 @@ function buildBox(kind, rows, stale, split, dawn) {
 }
 
 const blank = {};                   // kind -> the empty box
+
+const inks = {};                    // kind + half -> letter -> its colour line in the half's bitmap
+
+/** Columns a..b-1 of half n of the empty box, rows 8-14, as a bitmap with only the colours it has. */
+export function coverOf(kind, n, a, b) {
+  const half = D.plate[kind][n], key = kind + n;
+  if (!inks[key]) {
+    const lines = half.top.split("\n"), map = {};
+    const count = +lines[1].split(" ")[2];
+    for (let k = 2; k < 2 + count; k++) map[lines[k].charAt(0)] = lines[k];
+    inks[key] = map;
+  }
+  const rows = [], used = [];
+  for (let k = 0; k < 7; k++) {
+    const row = half.mid[k].slice(a, b);
+    for (let i = 0; i < row.length; i++) if (used.indexOf(row.charAt(i)) === -1) used.push(row.charAt(i));
+    rows.push(row);
+  }
+  return "! XPM2\n" + (b - a) + " 7 " + used.length + " 1\n" + used.map((l) => inks[key][l]).join("\n") + "\n" + rows.join("\n");
+}
 
 /** The box for a symbol and a span, built once and kept until its line or its colour changes. */
 export function boxOf(q, k, kind, stale) {

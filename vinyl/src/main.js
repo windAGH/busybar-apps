@@ -13,7 +13,7 @@
 // the connection, the guide to the controls (a book of pages the listener turns), the main screen, the set-up notes,
 // the turntable and the projector, the controls, the settings and "Start over", the start (the author's mark first).
 
-const D = {"app":"io.github.windagh.vinyl","name":"Vinyl","setup":4,"recs":[["#FF7064FF"],["#FFC648FF"],["#7ABCFFFF"],["#78E8BEFF"],["#FF6870FF"],["#7CA4FFFF"],["#FFBE54FF"],["#CC9CFFFF"],["#FF7C80FF"],["#60E2D6FF"],["#96D6FFFF"],["#9CE878FF"]],"ms":{"up":2600,"down":2250,"in":500,"out":650,"armIn":2700,"armOut":2100,"armInQ":900,"armOutQ":750,"reel":3000,"veilIn":400,"veilOut":650,"dimIn":150,"dimOut":250,"splash":1500},"arms":5,"guide":{"pages":5,"next":[52,0],"setup":4,"setupNext":[69,0],"code":[84,8]},"waves":["gentle","flowing","lively"],"words":{"setup":[["GET THE VINYL","APP FOR MAC"],["PAIR BY USB","JUST ONCE"],["NO MAC?","USE SPOTIFY"],["HOW TO SET UP","ON BACK SCREEN"]],"found":["MAC","CONNECTED"],"guide":["PLAY","VOLUME","VIEW","EXIT","ENJOY!"],"name":"VINYL","guidecue":"GUIDE","play":"PLAY","pause":"PAUSE","lyrics":"LYRICS","info":"SONG INFO","waves":"WAVES","offline":"OFFLINE","online":"BACK ONLINE","nomac":["MAC","NOT FOUND"],"nowifi":["NO WI-FI",""],"nothing":["NOTHING","PLAYING"],"paused":"PAUSED","volume":"VOLUME","badkey":["CHECK YOUR","SPOTIFY KEY"],"spotify":["SPOTIFY","CONNECTING","NO INTERNET"],"linking":["SPOTIFY","LINKING"],"linked":["SPOTIFY","LINKED"],"newcode":["GET A","NEW CODE"],"badclient":["CHECK ID","AND SECRET"],"cleared":["EVERYTHING","CLEARED"],"premium":["NEEDS","PREMIUM"],"noplayer":["NO PLAYER","IS OPEN"],"fixedvol":["THIS DEVICE","SETS ITS OWN"],"onmac":["CONTROL IT","ON YOUR MAC"],"notoplay":["NOTHING","TO PLAY"],"ctlmac":["CONTROL ON","YOUR MAC"],"ctlspotify":["CONTROL ON","SPOTIFY"],"volmac":["VOLUME ON","YOUR MAC"],"novol":["NO VOLUME","FROM HERE"],"nolyrics":["NO LYRICS","FOUND"],"lyrscript":["CAN'T SHOW","THIS SCRIPT"],"lyroff":["LYRICS","OFFLINE"],"music":"MUSIC","nowplaying":"NOW PLAYING","video":"VIDEO","nowshowing":"NOW SHOWING","back":["VINYL","Scan to set up","github.com/","windAGH/","busybar-apps"]},"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4,"'":1,"!":1,"?":3,"(":2,")":2,"\"":3,";":2,"*":3,"#":5,"$":3,"@":4,"=":3,"_":3,"<":3,">":3},"smallGap":1,"tagw":{"PLAY":22,"PAUSE":29,"LYRICS":32,"SONG":23,"INFO":21,"WAVES":31,"OFFLINE":38,"BACK":23,"ONLINE":32},"clip":1};
+const D = {"app":"io.github.windagh.vinyl","name":"Vinyl","setup":4,"recs":[["#FF7064FF"],["#FFC648FF"],["#7ABCFFFF"],["#78E8BEFF"],["#FF6870FF"],["#7CA4FFFF"],["#FFBE54FF"],["#CC9CFFFF"],["#FF7C80FF"],["#60E2D6FF"],["#96D6FFFF"],["#9CE878FF"]],"ms":{"up":2600,"down":2250,"in":500,"out":650,"armIn":2700,"armOut":2100,"armInQ":900,"armOutQ":750,"reel":3000,"veilIn":400,"veilOut":650,"dimIn":150,"dimOut":250,"splash":1500},"arms":5,"guide":{"pages":5,"next":[52,0],"setup":4,"setupNext":[69,0],"code":[84,8]},"waves":["gentle","flowing","lively"],"words":{"setup":[["GET THE VINYL","APP FOR MAC"],["PAIR BY USB","JUST ONCE"],["NO MAC?","USE SPOTIFY"],["HOW TO SET UP","ON BACK SCREEN"]],"found":["MAC","CONNECTED"],"guide":["PLAY","VOLUME","VIEW","EXIT","ENJOY!"],"name":"VINYL","guidecue":"GUIDE","play":"PLAY","pause":"PAUSE","lyrics":"LYRICS","info":"SONG INFO","waves":"WAVES","offline":"OFFLINE","online":"BACK ONLINE","nomac":["MAC","NOT FOUND"],"nowifi":["NO WI-FI",""],"nothing":["NOTHING","PLAYING"],"paused":"PAUSED","volume":"VOLUME","badkey":["CHECK YOUR","SPOTIFY KEY"],"spotify":["SPOTIFY","CONNECTING","NO INTERNET"],"linking":["SPOTIFY","LINKING"],"linked":["SPOTIFY","LINKED"],"newcode":["GET A","NEW CODE"],"badclient":["CHECK ID","AND SECRET"],"cleared":["EVERYTHING","CLEARED"],"premium":["NEEDS","PREMIUM"],"noplayer":["NO PLAYER","IS OPEN"],"fixedvol":["THIS DEVICE","SETS ITS OWN"],"onmac":["CONTROL IT","ON YOUR MAC"],"notoplay":["NOTHING","TO PLAY"],"ctlmac":["CONTROL ON","YOUR MAC"],"ctlspotify":["CONTROL ON","SPOTIFY"],"volmac":["VOLUME ON","YOUR MAC"],"novol":["NO VOLUME","FROM HERE"],"nolyrics":["NO LYRICS","FOUND"],"lyrscript":["CAN'T SHOW","THIS SCRIPT"],"lyroff":["LYRICS","OFFLINE"],"music":"MUSIC","nowplaying":"NOW PLAYING","video":"VIDEO","nowshowing":"NOW SHOWING","back":["VINYL","Scan to set up","github.com/","windAGH/","busybar-apps"]},"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4,"#":5,"'":1,"!":1,"?":3,"(":2,")":2,"\"":3,";":2,"*":3,"$":3,"@":4,"=":3,"_":3,"<":3,">":3},"smallGap":1,"tagw":{"PLAY":22,"PAUSE":29,"LYRICS":32,"SONG":23,"INFO":21,"WAVES":31,"OFFLINE":38,"BACK":23,"ONLINE":32},"clip":1};
 // ===== core.js =====
 const APP = D.app;
 const API = "http://localhost/api/";
@@ -165,6 +165,40 @@ function image(id, path, x, y, z, w) {
 return { id: id, type: "image", path: path, x: x, y: y, align: "top_left", timeout: STILL, z_index: z, _w: w,
 _solid: w !== undefined };
 }
+const digitsMade = new Map();
+function digitsWide(s) {
+let w = s.length - 1;
+for (let i = 0; i < s.length; i++) w += s[i] === ":" ? 2 : D.sd.w[s.charCodeAt(i) - 48] || 5;
+return w;
+}
+function digitsEl(id, s, x, y, tone, z) {
+const key = s + tone;
+let data = digitsMade.get(key);
+if (!data) {
+const lines = ["", "", "", "", "", "", ""], keys = "abcdefg";
+for (let i = 0; i < s.length; i++) {
+const d = s.charCodeAt(i) - 48, colon = s[i] === ":";
+const w = colon ? 2 : D.sd.w[d], rows = colon ? [0, 3, 3, 0, 3, 3, 0] : D.sd.r[d];
+for (let r = 0; r < 7; r++) {
+for (let k = w - 1; k >= 0; k--) lines[r] += rows[r] >> k & 1 ? keys[r] : ".";
+if (i < s.length - 1) lines[r] += ".";
+}
+}
+data = "! XPM2\n" + lines[0].length + " 7 8 1\n. c none\n";
+for (let r = 0; r < 7; r++) data += keys[r] + " c " + D.sd.t[tone][r] + "\n";
+data += lines.join("\n");
+if (digitsMade.size > 16) digitsMade.clear();
+digitsMade.set(key, data);
+}
+return { id: id, type: "xpmbitmap", x: x, y: y, align: "top_left", timeout: T, z_index: z === undefined ? 4 : z, data: data };
+}
+function clockEls(p, hour, ampm, y, faint) {
+const hh = hour.split(":")[0], mm = hour.split(":")[1];
+const hw = digitsWide(hour), x0 = 36 - ((hw + 2 + smallWidth(ampm)) >> 1);
+const cx = x0 + digitsWide(hh) + 1;
+return [digitsEl(p + "m2", hh, x0, y, "w"), digitsEl(p + "mc", ":", cx, y, "w"), digitsEl(p + "mm", mm, cx + 3, y, "w"),
+text(p + "m3", ampm, "small", x0 + hw + 2, y, faint)];
+}
 function span(el) {
 let w = el._w;
 if (w === undefined) {
@@ -214,6 +248,7 @@ const got = await call("POST", "display/draw",
 if (!got.ok) {
 errs.draw++;
 report("draw", got.status + " " + got.text.slice(0, 80));
+if (got.status !== 400) unsure();
 }
 return got.ok;
 }
@@ -289,6 +324,7 @@ if (ctl.held !== markOn || markOn) await mark();
 if (labelEnd) await unlabel();
 const now = Date.now(), lost = unanswered;
 let batch = [];
+let refused = false;
 const flush = async () => {
 if (batch.length === 0) return;
 const sent = batch;
@@ -298,6 +334,8 @@ const at = Date.now();
 for (let i = 0; i < sent.length; i++) {
 live.set(sent[i].el.id, { s: sent[i].s, t: at, el: sent[i].el });
 }
+} else {
+refused = true;
 }
 };
 for (let i = 0; i < els.length; i++) {
@@ -308,9 +346,10 @@ if (old && old.s === s && now - old.t < 400 * el.timeout) continue;
 batch.push({ el: el, s: s });
 if (batch.length === 4) await flush();       // (four: the pieces of a strip's middle go in one request)
 if (unanswered !== lost) return;             // the bar is not answering: this pass is over, the next one starts afresh
+if (refused) return;                         // the screen is another app's: so is the rest; the next pass sends all
 }
 await flush();
-if (partial || unanswered !== lost) return;
+if (partial || unanswered !== lost || refused) return;
 const keep = new Set();
 for (let i = 0; i < els.length; i++) keep.add(els[i].id);
 const stale = [];
@@ -653,9 +692,6 @@ for (let i = 0; i < FOLD.length; i++) out = out.replace(FOLD[i][0], FOLD[i][1]);
 return out.toUpperCase().replace(/[^A-Z0-9 .,:;!?'"()&+%\/\n\[\]-]/g, "").replace(/ +/g, " ");
 }
 const tidy = (s) => plain(s).replace(/\n/g, " ").replace(/\[/g, "(").replace(/\]/g, ")").replace(/^ +| +$/g, "");
-/** Where to break a word too wide for its row, after at most `most` letters: at the edge of a syllable (after a vowel
-*  before one consonant or a kept pair - CH SH TH PH WH CK GH QU - or between two consonants), as near the middle as
-*  it can be, at least three letters a side; PARA-CHUTES, not PARAC-HUTES. */
 function breakAt(word, most, room) {
 const isV = (k) => "AEIOUY".indexOf(word.charAt(k)) >= 0;
 const isC = (k) => /[A-Z]/.test(word.charAt(k)) && !isV(k);
@@ -674,7 +710,6 @@ best = n;
 }
 return best;
 }
-
 function wrap(s, room) {
 const parts = s.split(" "), rows = [];
 let line = "";

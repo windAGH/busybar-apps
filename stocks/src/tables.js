@@ -35,6 +35,8 @@ export const D = {
   },
   // the letters that stand for the line and for its last point in the bitmaps below
   keys: { line: "C", now: "D", quiet: "y", run: "zABC" },
+  // per column of the line, the letter of its tone: the older prices in quieter tones of the line
+  fade: "EEEEEEEEEFFFFFFFFEEEEEEFFFFFCCCCC",
   // the box as two XPM bitmaps a look (a bitmap has 32 colours at most): top = header, colours and rows 0-7,
   // mid = rows 8-14 (the ones the line is drawn into), bot = row 15
   plate: {
@@ -42,7 +44,7 @@ export const D = {
       {
         w: 19,
         top: "! XPM2\n" +
-          "19 16 30 1\n" +
+          "19 16 32 1\n" +
           "a c #000000\n" +
           "b c #0E261C\n" +
           "c c #285C38\n" +
@@ -59,20 +61,22 @@ export const D = {
           "n c #163624\n" +
           "o c #193D28\n" +
           "p c #102C1E\n" +
-          "q c #122D1F\n" +
-          "r c #285A3A\n" +
-          "s c #1D452D\n" +
-          "t c #183826\n" +
-          "u c #245135\n" +
-          "v c #1F4930\n" +
-          "w c #193D29\n" +
-          "x c #133122\n" +
-          "y c #265638\n" +
-          "z c #153524\n" +
-          "A c #224D32\n" +
-          "B c #1C402B\n" +
+          "q c #112B1E\n" +
+          "r c #224E34\n" +
+          "s c #1A3E29\n" +
+          "t c #1D452D\n" +
+          "u c #153323\n" +
+          "v c #163725\n" +
+          "w c #1B412B\n" +
+          "x c #204B31\n" +
+          "y c #133021\n" +
+          "z c #122D1F\n" +
+          "A c #1F482F\n" +
+          "B c #183A27\n" +
           "C c #70E28C\n" +
           "D c #FFFFFF\n" +
+          "E c #4A9A60\n" +
+          "F c #54AD6C\n" +
           "accccccllllllllllll\n" +
           "fhkddoiinneeeeeeeee\n" +
           "fhkdoiineeejjjjjjjj\n" +
@@ -90,7 +94,7 @@ export const D = {
       {
         w: 18,
         top: "! XPM2\n" +
-          "18 16 30 1\n" +
+          "18 16 32 1\n" +
           "a c #000000\n" +
           "b c #0E261C\n" +
           "c c #285C38\n" +
@@ -107,20 +111,22 @@ export const D = {
           "n c #163624\n" +
           "o c #193D28\n" +
           "p c #102C1E\n" +
-          "q c #122D1F\n" +
-          "r c #285A3A\n" +
-          "s c #1D452D\n" +
-          "t c #183826\n" +
-          "u c #245135\n" +
-          "v c #1F4930\n" +
-          "w c #193D29\n" +
-          "x c #133122\n" +
-          "y c #265638\n" +
-          "z c #153524\n" +
-          "A c #224D32\n" +
-          "B c #1C402B\n" +
+          "q c #112B1E\n" +
+          "r c #285B3B\n" +
+          "s c #1C422C\n" +
+          "t c #234F34\n" +
+          "u c #173826\n" +
+          "v c #133021\n" +
+          "w c #265738\n" +
+          "x c #1E472F\n" +
+          "y c #1A3D29\n" +
+          "z c #255336\n" +
+          "A c #204B31\n" +
+          "B c #153424\n" +
           "C c #70E28C\n" +
           "D c #FFFFFF\n" +
+          "E c #5EBF77\n" +
+          "F c #65CE80\n" +
           "lllllllllllcccccca\n" +
           "eeeeeeeenniioddkhf\n" +
           "jjjjjjjeeeniiodkhf\n" +
@@ -140,7 +146,7 @@ export const D = {
       {
         w: 19,
         top: "! XPM2\n" +
-          "19 16 30 1\n" +
+          "19 16 32 1\n" +
           "a c #000000\n" +
           "b c #400508\n" +
           "c c #7C0F13\n" +
@@ -157,20 +163,22 @@ export const D = {
           "n c #620A0E\n" +
           "o c #6A0A0E\n" +
           "p c #420508\n" +
-          "q c #4E0B0F\n" +
-          "r c #7D1A1E\n" +
-          "s c #65171B\n" +
-          "t c #5B0D11\n" +
-          "u c #6A0F13\n" +
-          "v c #75181C\n" +
-          "w c #5C1317\n" +
-          "x c #721216\n" +
-          "y c #540D11\n" +
-          "z c #620F13\n" +
-          "A c #6D181C\n" +
-          "B c #691418\n" +
+          "q c #4C090D\n" +
+          "r c #721317\n" +
+          "s c #5F0D11\n" +
+          "t c #550C10\n" +
+          "u c #6A0D11\n" +
+          "v c #671216\n" +
+          "w c #581115\n" +
+          "x c #5F1216\n" +
+          "y c #6D1216\n" +
+          "z c #500B0F\n" +
+          "A c #640E12\n" +
+          "B c #5A0B0F\n" +
           "C c #FF787C\n" +
           "D c #FFFFFF\n" +
+          "E c #B84C50\n" +
+          "F c #CA585C\n" +
           "accccccjjjjjjjjjjjj\n" +
           "jeohnddmgglllllllll\n" +
           "jeohndmggglffffffff\n" +
@@ -188,7 +196,7 @@ export const D = {
       {
         w: 18,
         top: "! XPM2\n" +
-          "18 16 30 1\n" +
+          "18 16 32 1\n" +
           "a c #000000\n" +
           "b c #400508\n" +
           "c c #7C0F13\n" +
@@ -205,20 +213,22 @@ export const D = {
           "n c #620A0E\n" +
           "o c #6A0A0E\n" +
           "p c #420508\n" +
-          "q c #4E0B0F\n" +
-          "r c #7D1A1E\n" +
-          "s c #65171B\n" +
-          "t c #5B0D11\n" +
-          "u c #6A0F13\n" +
-          "v c #75181C\n" +
-          "w c #5C1317\n" +
-          "x c #721216\n" +
-          "y c #540D11\n" +
-          "z c #620F13\n" +
-          "A c #6D181C\n" +
-          "B c #691418\n" +
+          "q c #4D0A0E\n" +
+          "r c #7E1A1E\n" +
+          "s c #640E12\n" +
+          "t c #71181C\n" +
+          "u c #5A1014\n" +
+          "v c #681519\n" +
+          "w c #6D1014\n" +
+          "x c #601418\n" +
+          "y c #530D11\n" +
+          "z c #5B0D11\n" +
+          "A c #77181C\n" +
+          "B c #731418\n" +
           "C c #FF787C\n" +
           "D c #FFFFFF\n" +
+          "E c #DC6367\n" +
+          "F c #EB6C70\n" +
           "jjjjjjjjjjjcccccca\n" +
           "llllllllggmddnhoej\n" +
           "ffffffflgggmdnhoej\n" +
@@ -238,7 +248,7 @@ export const D = {
       {
         w: 19,
         top: "! XPM2\n" +
-          "19 16 30 1\n" +
+          "19 16 32 1\n" +
           "a c #000000\n" +
           "b c #161E25\n" +
           "c c #46545F\n" +
@@ -255,20 +265,22 @@ export const D = {
           "n c #182028\n" +
           "o c #44525E\n" +
           "p c #171F27\n" +
-          "q c #1A2229\n" +
-          "r c #3D4953\n" +
-          "s c #2B353E\n" +
-          "t c #222B33\n" +
-          "u c #35404A\n" +
-          "v c #1F282F\n" +
-          "w c #313C46\n" +
-          "x c #29323A\n" +
-          "y c #39444F\n" +
-          "z c #252F37\n" +
-          "A c #1C242C\n" +
-          "B c #2E3942\n" +
+          "q c #1A222A\n" +
+          "r c #36414A\n" +
+          "s c #28323B\n" +
+          "t c #202830\n" +
+          "u c #2E3841\n" +
+          "v c #242D35\n" +
+          "w c #1D252D\n" +
+          "x c #2B353E\n" +
+          "y c #333E47\n" +
+          "z c #222B33\n" +
+          "A c #262F37\n" +
+          "B c #303B44\n" +
           "C c #96A4B6\n" +
           "D c #FFFFFF\n" +
+          "E c #65707E\n" +
+          "F c #727E8D\n" +
           "accccccoooooooooooo\n" +
           "fgmddlhhkeeeeeeeeee\n" +
           "fgmdlhhkeeejjjjjjjj\n" +
@@ -286,7 +298,7 @@ export const D = {
       {
         w: 18,
         top: "! XPM2\n" +
-          "18 16 30 1\n" +
+          "18 16 32 1\n" +
           "a c #000000\n" +
           "b c #161E25\n" +
           "c c #46545F\n" +
@@ -303,20 +315,22 @@ export const D = {
           "n c #182028\n" +
           "o c #44525E\n" +
           "p c #171F27\n" +
-          "q c #1A2229\n" +
+          "q c #1A222A\n" +
           "r c #3D4953\n" +
-          "s c #2B353E\n" +
-          "t c #222B33\n" +
-          "u c #35404A\n" +
-          "v c #1F282F\n" +
-          "w c #313C46\n" +
-          "x c #29323A\n" +
-          "y c #39444F\n" +
-          "z c #252F37\n" +
-          "A c #1C242C\n" +
-          "B c #2E3942\n" +
+          "s c #2D3740\n" +
+          "t c #212A32\n" +
+          "u c #353F49\n" +
+          "v c #273039\n" +
+          "w c #1E272F\n" +
+          "x c #39444F\n" +
+          "y c #303B45\n" +
+          "z c #2A343C\n" +
+          "A c #242E36\n" +
+          "B c #1C242C\n" +
           "C c #96A4B6\n" +
           "D c #FFFFFF\n" +
+          "E c #7E8B9B\n" +
+          "F c #8896A6\n" +
           "ooooooooooocccccca\n" +
           "eeeeeeeeekhhlddmgf\n" +
           "jjjjjjjeeekhhldmgf\n" +
@@ -533,37 +547,37 @@ export const D = {
   // line on row 8, 9, ... 13, one after another (6 + 5 + ... + 1)
   glow: {
     up: [
-      "ryuAvsryuvsruAsruvyvu", "ryAvsByuAvByuvsyAsuvA", "yuAsBwyAvswuAsBuvBAsv", "uAvsBtuAsBwuvswAswABs",
-      "uAsBwtuvswtAvBtAswvws", "AvswtzAvBwzAswzvBtvwB", "AvBwtxAsBtzvswzvBzstB", "vsBwzxvswtxvBtxswzstw",
-      "vswtzqvBwzxsBtxswxBzw", "vBwtxqsBtzqswzqstxBzt", "sBwzxqsBtxqswzqBtxBxt", "sBwzxqsBtxqswzqBtxBxt",
-      "sBwzxqsBtxqswzqBtxBxt", "sBwzxqsBtxqswzqBtxBxt", "sBwzxqsBtxqswzqBtxBxt", "sBwzxqsBtxqswzqBtxBxt",
-      "sBwzxqsBtxqswzqBtxBxt", "sBwzxqsBtxqswzqBtxBxt", "sBwzxqsBtxqswzqBtxBxt", "sBwzxqsBtxqswzqBtxBxt",
-      "sBwzxqsBtxqswzqBtxBxt", "sBwzxqsBtxqswzqBtxBxt", "sBwzxqsBtxqswzqBtxBxt", "vBwtxqsBtzqswzqstxBzt",
-      "vswtzqvBwzxsBtxswxBzw", "vsBwzxvswtxvBtxswzstw", "AvBwtxAsBtzvswzvBzstB", "AvswtzAvBwzAswzvBtvwB",
-      "uAsBwtuvswtAvBtAswvws", "uAvsBtuAsBwuvswAswABs", "yuAsBwyAvswuAsBuvBAsv", "ryAvsByuAvByuvsyAsuvA",
-      "ryuAvsryuvsruAsruvyvu",
+      "rxxAtwrxAtwrxAtrAtxtA", "xAAtwsxAtwsxAtwxtwAwt", "AttwsBAtwsBAtwBAwstsw", "ttwsBvtwsBvtwsBtsBwBs",
+      "twsBvvtwsBvwsBvwsvwBs", "wsBvvuwsBvuwBvusBusvB", "wsBvuysBvuysBvusvuBuv", "sBvuuzsBvuysvuyBvyBuv",
+      "sBvuyzBvuyzBvuzBuyvyu", "sBvuyqsBuyqsvuzBuzByu", "sBvuzqsvuyqBvyqBuzvyu", "sBvuzqsvuyqBvyqBuzvyu",
+      "sBvuzqsvuyqBvyqBuzvyu", "sBvuzqsvuyqBvyqBuzvyu", "sBvuzqsvuyqBvyqBuzvyu", "sBvuzqsvuyqBvyqBuzvyu",
+      "sBvuzqsvuyqBvyqBuzvyu", "syuBvqyuBvqyuBqyBvuvB", "syuBvqyuBvqyuBqyBvuvB", "syuBvqyuBvqyuBqyBvuvB",
+      "syuBvqyuBvqyuBqyBvuvB", "syuBvqyuBvqyuBqyBvuvB", "syuBvqyuBvqyuBqyBvuvB", "syuBvqsyuBqsyBvsuvyBu",
+      "xsyuBvsyuBvsyuvsuvyBu", "xsyuBvxsyBvxyuvsyBsBy", "xsyyuvxsyuBxsuBxyBsuy", "AxsyuBAsyuBxsyBxyusuy",
+      "tAxsyutAsyutxsuAsyAys", "ztxsyuzAxsytAsytxyAsx", "wtAxsyztxsyzAxyzxstsx", "wztAxswzAxswtAswAszxA",
+      "rwztAsrwtAxrzAxwtxwAt",
     ],
     down: [
-      "rrvxxurrxxurvxurxurxx", "rvvxuzrvxuzrvuuvxuvux", "vvABzzvvBuzvAuzvBzvuB", "vABBztvABztvAzzvBzAzB",
-      "vABzztvABztABztABtAzB", "AAsztyABztyAswtAztBtz", "AsswtyAswtyAstyswystw", "AswwyyAswtysstyswystw",
-      "sswtyqsswyqswtqswysyw", "sswtyqswwyqswyqswywyw", "sswyyqswwyqswyqswqwyw", "swwyqqswwyqswyqswqwyw",
-      "swwyqqswwyqswyqswqwyw", "swwyqqswwyqswyqswqwyw", "swwyqqswwyqswyqswqwyw", "swwyqqswwyqswyqswqwyw",
-      "swwyqqswwyqswyqswqwyw", "swwyqqswwyqswyqswqwyw", "swwyqqswwyqswyqswqwyw", "swwyqqswwyqswyqswqwyw",
-      "swwyqqswwyqswyqswqwyw", "swwyqqswwyqswyqswqwyw", "sswyyqswwyqswyqswqwyw", "sswtyqswwyqswyqswywyw",
-      "sswtyqsswyqswtqswysyw", "AswwyyAswtysstyswystw", "AsswtyAswtyAstyswystw", "AAsztyABztyAswtAztBtz",
-      "vABzztvABztABztABtAzB", "vABBztvABztvAzzvBzAzB", "vvABzzvvBuzvAuzvBzvuB", "rvvxuzrvxuzrvuuvxuvux",
-      "rrvxxurrxxurvxurxurxx",
+      "rryuuurryuurruuryuruy", "ryyuAAyyuAAyyuAyuAyAu", "yvvAssyvAAsyvAsvAsvAA", "vvAssBvvssBvAsBvssvss",
+      "vAssBBvAsBBvssBvsBABs", "xxsBttxxBBtxsBtxBtxBB", "xxwttzxxBtzxwtzxBtxtB", "xwwtzzxwttzxwtzxtzwtt",
+      "xwtzzqwwtzqwwzqwtzwzt", "xwwtzqxwtzqxwzqwtzwzt", "xwwzzqxwtzqxwzqwtqwzt", "xwwzqqxwtzqwwzqwtqwzt",
+      "xwwzqqxwtzqwwzqwtqwzt", "xwwzqqxwtzqwwzqwtqwzt", "xwwzqqxwtzqwwzqwtqwzt", "xwwzqqxwtzqwwzqwtqwzt",
+      "xwwzqqxwtzqwwzqwtqwzt", "xuuyqqxuyyqxuyqxyquyy", "xuuyqqxuyyqxuyqxyquyy", "xuuyqqxuyyqxuyqxyquyy",
+      "xuuyqqxuyyqxuyqxyquyy", "xuuyqqxuyyqxuyqxyquyy", "xuuyqqxuyyqxuyqxyquyy", "xxuyyqxxuyqxuyqxuyxyu",
+      "vxuuyqxxuyqxuyqxuyxyu", "vxxuyyvxuuyvxuyxuyxuu", "vvxuuyvxxuyvxuyvxyxux", "vvxzzyvvxzyvxzzvxzvzx",
+      "ttvszztvvsztvsztvzvsv", "Atvsszttvsztvsztvstsv", "AttwssAtwssAtwsAwstsw", "rABwwsrABwsABwsABwAwB",
+      "rrABwwrABwwrABwrBwAwB",
     ],
     shut: [
-      "rryuwwryyuwryuwrywyuy", "ryuwwsryuwByuwByuBywu", "yuwBssyuwBsyuBsuwsuBw", "uwwBxzuwBsxuwsxuBxwsB",
-      "uwBsxzuBsxzwBszwszBxs", "wBsxztwBsztwsxtBszBzs", "wBxztvBsxzvBsztBxtszx", "BsxztvBsztvBxzvszvstz",
-      "BxztvAsxztAsxtvszvxtz", "sxztvAsxtvAsztAxtvxvt", "sxztAqsxtvqxzvAxtAxvt", "sxztAqsxtvqxzvAxtAxvt",
-      "sxztAqsxtvqxzvAxtAxvt", "sxztAqsxtvqxzvAxtAxvt", "sxztAqsxtvqxzvAxtAxvt", "sxztAqsxtvqxzvAxtAxvt",
-      "sxztAqsxtvqxzvAxtAxvt", "sxztAqsxtvqxzvAxtAxvt", "sxztAqsxtvqxzvAxtAxvt", "sxztAqsxtvqxzvAxtAxvt",
-      "sxztAqsxtvqxzvAxtAxvt", "sxztAqsxtvqxzvAxtAxvt", "sxztAqsxtvqxzvAxtAxvt", "sxztvAsxtvAsztAxtvxvt",
-      "BxztvAsxztAsxtvszvxtz", "BsxztvBsztvBxzvszvstz", "wBxztvBsxzvBsztBxtszx", "wBsxztwBsztwsxtBszBzs",
-      "uwBsxzuBsxzwBszwszBxs", "uwwBxzuwBsxuwsxuBxwsB", "yuwBssyuwBsyuBsuwsuBw", "ryuwwsryuwByuwByuBywu",
-      "rryuwwryyuwryuwrywyuy",
+      "rryyBurryBBryyBryBrBy", "yyBuuxyBBuxyBuxyBuBuB", "BuuxxsBuxxsBuxsBxxuxx", "uxxssAuxssAuxsAusAxss",
+      "xxsAvzxssAvxsAvxsvsAs", "xsAvztssAztsAvzsAzszA", "sAvztwsAvttsvztAvtAtv", "AvzttwAvztwAztwAzwvtz",
+      "AvztwqAztwqvztwvtwzwt", "AvztwqAztwqAztqvtwzwt", "AztwqqAztwqvtwqvtqzwt", "AztwqqAztwqvtwqvtqzwt",
+      "AztwqqAztwqvtwqvtqzwt", "AztwqqAztwqvtwqvtqzwt", "AztwqqAztwqvtwqvtqzwt", "AztwqqAztwqvtwqvtqzwt",
+      "AztwqqAztwqvtwqvtqzwt", "vAtwBqvAtBqvtwqAtBABt", "vAtwBqvAtBqvtwqAtBABt", "vAtwBqvAtBqvtwqAtBABt",
+      "vAtwBqvAtBqvtwqAtBABt", "vAtwBqvAtBqvtwqAtBABt", "vAtwBqvAtBqvtwqAtBABt", "zvAtwqzvtwBzAtBvtBvwt",
+      "zvAtwBzvAwBzAtBzAwvwA", "szvAtwszAtwzvAwzAwztA", "szvAtwszvAwszAtsvtzAv", "yszvAtysvAtszvtsvAsAv",
+      "uyszvAuysvAuszAysvyvs", "uuyszvuyszvuysvuszyzs", "xuuyszxuyszxuyzuysusy", "rxuuysrxuysxuysxuyxyu",
+      "rrxuuyrxxuyrxuyrxyxux",
     ],
     extu: [
       "rrvvssrrvssrvvsrvsrsv", "rrvvssrrvssrvvsrvsrsv", "rrvvsurvvssrvssrvsvsv", "xxxuuuxxuuuxxuuxuuxuu",
@@ -594,7 +608,7 @@ export const D = {
     T: 3, U: 4, V: 3, W: 5, X: 3, Y: 3, Z: 3, a: 3, b: 3, c: 3, d: 3, e: 3, f: 2, g: 3, h: 3, i: 1, j: 2, k: 3, l: 1,
     m: 5, n: 3, o: 3, p: 3, q: 3, r: 2, s: 3, t: 2, u: 3, v: 3, w: 5, x: 3, y: 3, z: 3, "0": 3, "1": 2, "2": 3,
     "3": 3, "4": 3, "5": 3, "6": 3, "7": 3, "8": 3, "9": 3, ",": 1, ":": 1, ".": 1, "%": 4, "/": 2, "-": 2, "+": 3,
-    " ": 1, "&": 4,
+    " ": 1, "&": 4, "#": 5,
   },
   // the gap between two characters of `small`
   smallGap: 1,

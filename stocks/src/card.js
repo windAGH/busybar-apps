@@ -1,11 +1,28 @@
 // A ticker as a card: its elements, and how one card replaces another.
 
 import { labelOf, normalWidth, pctOf, priceParts } from "./format.js";
-import { boxOf, X0 } from "./box.js";
+import { boxOf, COLS, coverOf, LX, X0 } from "./box.js";
 import { cfg, kindOf, rising, SPANS, staleOf, ui } from "./quotes.js";
 import { bar, drop, live, mark, post, remember, smallWidth, SOFT, STILL, text, WHITE, wire } from "./draw.js";
 import { ctl, run } from "./bar.js";
 import { D } from "./tables.js";
+
+const DRAW_MS = 800;                // how long a new card's line takes to be drawn in
+
+// ---------- the line drawn in, the price now breathing ----------
+// A new card's line is drawn in from the left, the old prices first: over it lie covers cut from the empty plate
+// (its rows 8-14 are alike: the plate only changes from column to column there), one a half, and they draw back to
+// the right with a bright pen at their edge. Then the pen rests on the price now and breathes - while the market
+// trades and the numbers are fresh. Both are one film a colour, animations/pulse_*.anim.
+export let drawIn = 0;              // when the line of the card on screen started to be drawn in (0: it is drawn)
+let drawnFor = "";                  // the symbol and span whose line was drawn in last
+
+/** How many of the line's columns are drawn in by now (COLS: all of them). Quick at first, slowing to the price now. */
+function drawnTo(now) {
+  if (!drawIn) return COLS;
+  const t = Math.min(1, (now - drawIn) / DRAW_MS);
+  return Math.round(COLS * (1 - (1 - t) * (1 - t)));
+}
 
 function still(el) {
   el.timeout = STILL;
@@ -54,10 +71,18 @@ export function cardEls(q, pp, nod, now) {
   const kind = kindOf(q, ui.span), stale = staleOf(q), box = boxOf(q, ui.span, kind, stale), halves = D.plate[kind];
   const els = [still(bar(pp + "k", 0, 0, X0, 16, "#000000FF", z))];
   els[0]._plate = "L";                           // what lies on it: the name and the price
+  const rows = q.views[ui.span].has ? q.views[ui.span].rows : null, v = rows ? drawnTo(now) : COLS;
   let x = X0;
   for (let n = 0; n < box.length; n++) {
     els.push({ id: pp + "g" + n, type: "xpmbitmap", x: x, y: 0, align: "top_left", timeout: STILL, data: box[n],
-      z_index: z + 1, _plate: "R" });            // what lies on it: the percentage and the arrow
+      z_index: z + 1, _plate: "R", _box: true });          // what lies on it: the percentage and the arrow
+    // the part of the line not drawn in yet, covered right after its half (the bar shows each element of a request
+    // as it comes: the line must not flash up in between)
+    const a = Math.max(LX + v, x - X0), b = Math.min(LX + COLS, x - X0 + halves[n].w);
+    if (a < b) {
+      els.push({ id: pp + "m" + n, type: "xpmbitmap", x: X0 + a, y: 8, align: "top_left", timeout: STILL,
+        data: coverOf(kind, n, a - (x - X0), b - (x - X0)), z_index: z + 2, _on: "R", _box: true });
+    }
     x += halves[n].w;
   }
   const left = els.length;
@@ -93,6 +118,14 @@ export function cardEls(q, pp, nod, now) {
       data: "! XPM2\n5 5 2 1\n. c none\na c #7FA2FF\n" + (q.ext === "pre" ? "a.a.a\n.aaa.\naaaaa\n.....\naaaaa" : ".aaa.\naaa..\naa...\naaa..\n.aaa.") });
   }
   for (let i = left; i < els.length; i++) els[i]._on = i < right ? "L" : "R";
+  // the pen at the edge of what is drawn in, then the price now, breathing (not for a closed market or old numbers)
+  const drawing = v < COLS, trades = q.has && !stale && (q.open || (q.ext && ui.span === 0));
+  if (rows && (drawing ? !stale : trades)) {
+    const i = drawing ? Math.max(0, v - 1) : COLS - 1;
+    const film = "pulse_" + (kind.charAt(0) === "e" ? kind + (q.ext === "pre" ? "0" : "3") : kind);
+    els.push({ id: pp + "h", type: "animation", path: "animations/" + film + ".anim", x: X0 + LX + i - 3, y: rows[i] - 3,
+      align: "top_left", loop: !drawing, section: drawing ? "pen" : "pulse", timeout: STILL, z_index: z + 3, _on: "R" });
+  }
   return els;
 }
 
@@ -133,14 +166,27 @@ export async function put(q) {
     flip = 1 - flip;
     z += 20;
     const t0 = Date.now();
+    // A line of another ticker or span, or one that was not there, is drawn in (dwell() moves the covers and the pen
+    // on) - not the same line in another look (its numbers getting old, the price crossing the close before).
+    const view = q.views[ui.span], what = view.has && view.rows ? q.sym + ui.span : "";
+    drawIn = what && what !== drawnFor ? t0 : 0;
+    drawnFor = what;
     const els = cardEls(q, "ab"[flip], 0, t0);
-    const order = olds.length ? els : els.slice(1, 3).concat(els[0], els.slice(3));      // the very first card: the
+    const k = els.findIndex((el, i) => i > 0 && !el._box);
+    const order = olds.length ? els : els.slice(1, k).concat(els[0], els.slice(k));      // the very first card: the
     await post(order.map((el) => wire(el)));     // box before the cover, or the screen would be black for a moment
     await drop(olds);
     remember(els);
   } finally {
     run.busy = false;
   }
+}
+
+/** One step of a new card's line being drawn in (dwell() takes them until it is done): the covers and the pen as
+ *  they are by now; at the end the covers go and the pen comes to rest on the price now. */
+export async function drawOn(q, pp, nod, now) {
+  if (now - drawIn >= DRAW_MS) drawIn = 0;
+  await refresh(cardEls(q, pp, nod, now));
 }
 
 /** Brings the card on screen up to date: what changed, and what is getting old, in ONE request (the bar spends 40 ms
