@@ -1,7 +1,7 @@
 {
   "name": "pick_for_me",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A reel that decides for you on the BUSY Bar: eat, drink, wear, move, watch, go, yes or no, or a list of your own.",
   "author": "Dennis Zhang",
   "license": "MIT",
