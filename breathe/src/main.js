@@ -971,10 +971,14 @@ if (k.back) go = false;
 else if (k.start) go = true;
 }
 if (!go) return false;
-await sleep(t0 + TM.dim + 100 - Date.now());         // (pressed again at once: the dimming is let to its end first)
+const until = async (t) => {
+while (!stopped && !backs && Date.now() < t) await nap(t - Date.now());
+return backs > 0;
+};
+if (await until(t0 + TM.dim + 100)) return false;    // (pressed again at once: the dimming is let to its end first)
 await post([anim("x_po", "pz_out_" + id, D.pauseAt[0], D.pauseAt[1], ZTEXT + 1)]);  // the same bars: they light up, then dissolve
 await wipe(["x_pz"]);
-await sleep(due + 150 - Date.now());                 // the light's film has come to its end: the picture is known
+if (await until(due + 150)) return false;            // the light's film has come to its end: the picture is known
 await post([endsFull ? anim("x_go", "go_full_" + id, 0, 0, ZDIM + 1) : anim("x_go", "go_rest_" + id, HX, HY, ZDIM + 1)]);
 await sleep(250);
 await wipe(["x_dm"]);                                // (unseen, under it)
@@ -982,8 +986,7 @@ await sleep(TM.dim);
 await wipe(["x_go", "x_po"]);                        // under it the light's own film stands on the same picture
 await post(lineParts(part, lineZ));
 mode = "run";
-keys();
-return true;
+return !keys().back;
 }
 async function stop() {
 mode = "stop";

@@ -1,7 +1,7 @@
 {
   "name": "breathe",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A light to breathe with on the BUSY Bar: follow it in and out for one to five minutes, in three patterns.",
   "author": "Dennis Zhang",
   "license": "MIT",

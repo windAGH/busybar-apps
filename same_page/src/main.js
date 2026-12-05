@@ -775,18 +775,19 @@ function over(id, name, x, y, z) {
 return '{"id":"' + id + '","type":"animation","path":"animations/' + name + '.anim","x":' + x + ',"y":' + y +
 ',"align":"top_left","loop":false,"section":"default","timeout":20,"z_index":' + z + "}";
 }
-async function curtain(under) {
+async function curtain(under, opening) {
 await post([over("zz_w1", "wipe_in", 0, 0, 3000)]);
 await sleep(D.wipe + 110);
 await under();
 await post([over("zz_w2", "wipe_out", 0, 0, 3001)]);
+if (opening) opening();                        // (the new page is there and opening: see draw())
 await sleep(D.wipeHold - 110);
 await wipe(["zz_w1"]);
 await sleep(D.wipeOut - D.wipeHold + 190);
 await wipe(["zz_w2"]);
 }
 let onPage = "";
-async function draw(key, els) {
+async function draw(key, els, now) {
 if (key === onPage || onPage === "") {
 onPage = key;
 return sync(els);
@@ -803,10 +804,10 @@ const sent = (await postAll(els.filter((el) => !el.display).map((el) => wire(el)
 await drop(olds);
 if (sent) remember(els);
 else await sync(els, true);
-});
+}, now ? keys : null);                       // (what was pressed while the old page was closing is forgotten)
 } finally {
 busy = false;
-ctl.ok = ctl.start = false;                  // a press while the page was changing is not a press on the new page
+if (!now) ctl.ok = ctl.start = false;        // a press while the page was changing is not a press on the new page
 }
 }
 function byId(els) {
@@ -1107,8 +1108,7 @@ cue = null;
 cueEnd = 0;
 }
 let at = 0;
-await draw("card", cardEls(at));
-keys();
+await draw("card", cardEls(at), true);         // (what is pressed once the card opens counts: see draw())
 while (!stopped) {
 await rest(20000);
 const k = keys();

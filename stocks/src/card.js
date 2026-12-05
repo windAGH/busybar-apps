@@ -267,22 +267,44 @@ function changedCells(was, now) {
   });
 }
 
+/** The columns of the price that do not glow - its other characters and the point: the soft patch leaves them out
+ *  (the bar draws each element of a request on top until the request is done, so a patch over them, even a dark one,
+ *  would blink over their pixels at each step). */
+function clearCols(parts, cells) {
+  const out = [];
+  if (parts[1]) out.push([2 + normalWidth(parts[0]) + 1, 2 + normalWidth(parts[0]) + 1]);
+  const all = priceCells(parts);
+  for (let i = 0; i < all.length; i++) {
+    const c = all[i];
+    if (cells.some((d) => d[2] === c[2] && d[3] === c[3])) continue;
+    out.push([c[2], c[2] + (c[1] === "small" ? smallWidth(c[0]) : normalWidth(c[0])) - 1]);
+  }
+  return out;
+}
+
 let shownAs = null, shownAt = 0;    // the price on screen as text (priceParts) and as a number
 
 /** A ticker comes on screen: its price as it is put up is the one later ticks are measured from (and does not glow). */
 export function watchFrom(q) {
-  shownAs = q.has ? priceParts(q.price, q.hint) : null;
+  const parts = q.has ? priceParts(q.price, q.hint) : null;
+  // (the same ticker staying on - the only one, its time over - keeps a glow that is under way)
+  if (!(tick && tick.sym === q.sym && parts && shownAs && parts.join("|") === shownAs.join("|"))) tick = null;
+  shownAs = parts;
   shownAt = q.price;
-  tick = null;
 }
 
 /** Called on every step of dwell(): when the price as shown has changed - the same card (`same`: its box was not
  *  exchanged), a market that trades now, numbers that are fresh - the changed characters start to glow. */
 export function watch(q, now, same) {
   const parts = q.has ? priceParts(q.price, q.hint) : null;
-  if (parts && shownAs && parts.join("|") !== shownAs.join("|") && same && !staleOf(q) && (q.open || (q.ext && ui.span === 0))) {
-    const up = q.price > shownAt;
-    tick = { sym: q.sym, at: now, ink: D.style[up !== cfg.redUp ? "up" : "down"].line, cells: changedCells(shownAs, parts) };
+  if (parts && shownAs && parts.join("|") !== shownAs.join("|")) {
+    // another price on screen: it glows, or - not a live tick (a new span, old numbers, the same number written
+    // another way) - a glow under way ends with it, its digits being those of the price before
+    if (q.price !== shownAt && same && !staleOf(q) && (q.open || (q.ext && ui.span === 0))) {
+      const up = q.price > shownAt;
+      const cells = changedCells(shownAs, parts);
+      tick = { sym: q.sym, at: now, ink: D.style[up !== cfg.redUp ? "up" : "down"].line, cells: cells, clear: clearCols(parts, cells) };
+    } else tick = null;
   }
   if (parts) {
     shownAs = parts;
@@ -294,7 +316,8 @@ export function watch(q, now, same) {
 export function tickWait(now) {
   if (!tick) return 200;
   const k = tickStep(now);
-  return (k < 0 || k + 1 >= TICK_AT.length ? TICK_MS : TICK_AT[k + 1]) - (now - tick.at) + 5;
+  if (k < 0) return 200;                         // (over: dwell() rests as it did before)
+  return (k + 1 >= TICK_AT.length ? TICK_MS : TICK_AT[k + 1]) - (now - tick.at) + 5;
 }
 
 /** Which step of the glow it is now (-1: over). */
@@ -340,11 +363,12 @@ function tickEls(pp, k) {
     let row = "";
     for (let x = x0; x <= x1; x++) {
       let d = 9;
-      for (let i = 0; i < boxes.length; i++) {
+      for (let i = 0; i < tick.clear.length; i++) if (x >= tick.clear[i][0] && x <= tick.clear[i][1]) d = 99;
+      for (let i = 0; i < boxes.length && d < 99; i++) {
         const b = boxes[i], dx = x < b[0] ? b[0] - x : x > b[2] ? x - b[2] : 0, dy = y < b[1] ? b[1] - y : y > b[3] ? y - b[3] : 0;
         d = Math.min(d, dx * dx + dy * dy);
       }
-      row += d === 0 ? "a" : d <= 2 ? "b" : d <= 5 ? "c" : ".";            // (round at the corners)
+      row += d === 0 ? "a" : d <= 2 ? "b" : d <= 5 ? "c" : ".";            // (round at the corners; 99: clear)
     }
     rows.push(row);
   }

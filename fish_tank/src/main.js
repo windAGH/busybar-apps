@@ -663,6 +663,7 @@ hungryNow = false;
 seenAt = Date.now();
 }
 async function startOver() {
+await unpark();                   // (switched in the shop: the next capsule's films go - the guide that follows can take minutes)
 clearAll();
 await save();
 await card("STARTING OVER", "NEW TANK", AQUA, 1500);
@@ -1608,9 +1609,9 @@ ctl.turn = 0;
 async function wipe(ids) {
 await call("DELETE", "display/draw", JSON.stringify({ application_name: APP, element_ids: ids }));
 }
-function over(id, name, z, x) {
+function over(id, name, z, x, life) {
 return '{"id":"' + id + '","type":"animation","path":"animations/' + name + '.anim","x":' + (x || 0) + ',"y":0,"align":"top_left","loop":false,' +
-'"section":"default","timeout":30,"z_index":' + z + "}";
+'"section":"default","timeout":' + (life || 30) + ',"z_index":' + z + "}";
 }
 async function putUnder(key, els) {
 const olds = [], mine = {};
@@ -1624,28 +1625,29 @@ else await show(els, true);
 onPage = key;
 }
 let got = 0, pick = 0;              // the fish that came out of the capsule; which answer is in turn
+const PARK_LIFE = 30, PARK_AGAIN = 15000;
 let parked = null;                  // { fish, at, ids }: the next capsule, ready off-screen
 function parkedEls(f) {
 const els = raise(revealEls(f)).filter((el) => /^r_(ha|fi)/.test(el.id));
 for (let i = 0; i < els.length; i++) {
 els[i].x += OFF;
-els[i].timeout = 30;
+els[i].timeout = PARK_LIFE;
 }
 return els;
 }
 async function park() {
 const at = Date.now();
 if (drawsLeft(clock()) < 1 || st.fish.length >= MOST) return unpark();
-if (parked && at - parked.at < 20000) return;
+if (parked && at - parked.at < PARK_AGAIN) return;
 const f = parked ? parked.fish : pickFish(), els = parkedEls(f);
-await post([over("zz_cp", "open_" + D.fish[f].r, TOP_Z, OFF)].concat(els.map((el) => wire(el))));
+await post([over("zz_cp", "open_" + D.fish[f].r, TOP_Z, OFF, PARK_LIFE)].concat(els.map((el) => wire(el))));
 parked = { fish: f, at: at, ids: ["zz_cp"].concat(els.map((el) => el.id)) };
 }
 async function unpark() {
 if (!parked) return;
-const ids = parked.ids.filter((id) => !live.has(id));      // (what a page has taken over is that page's)
+const ids = parked.ids.filter((id) => !live.has(id)), old = Date.now() - parked.at;   // (what a page has taken over is that page's)
 parked = null;
-if (ids.length) await wipe(ids);
+if (ids.length && old < PARK_LIFE * 1000 - 3000) await wipe(ids);
 }
 async function openCapsule() {
 const at = clock();

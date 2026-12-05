@@ -1788,7 +1788,7 @@ since = t - page * PAGE_MS;
 }
 } else if (mode === "confirm") {
 await draw("confirm", confirmEls(pick === 1));
-await nap(15000);
+if (!waiting()) await nap(15000);            // (a turn that came while the page rolled in is taken now - r3)
 const k = keys();
 if (k.turn) pick = pick ? 0 : 1;
 if (k.back || (k.ok && pick === 0) || (!k.turn && !k.ok && Date.now() - since > 14000)) {
@@ -1802,14 +1802,14 @@ mode = "lobby";
 }
 } else if (mode === "arrived") {
 await draw("arrived", arrivedEls(st.at, now));
-await nap(late > 0 ? 3000 - now % 3000 + 20 : 20000);
+if (!waiting()) await nap(late > 0 ? 3000 - now % 3000 + 20 : 20000);
 const k = keys();
 if (k.ok || k.start || k.back || k.turn || Date.now() - since > 120000) mode = "lobby";
 } else if (mode === "log") {
 const e = st.log[logPick];
 if (e && !(e.fc && e.tc)) await need([e.from, e.to]);        // (flights of older versions: kept without their letters)
 await draw("log", logEls(logPick));
-await nap(30000);
+if (!waiting()) await nap(30000);
 const k = keys();
 if (k.turn && st.log.length > 1) {
 const was = logPick;
