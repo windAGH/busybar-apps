@@ -9,7 +9,7 @@
 // of five pages shown the first time the app is used (images/bk_<n>.png: the player turns them), the start.
 // Nothing is made on a beat: a round moves or exchanges pictures that exist (see TIMING below).
 
-const D = {"app":"io.github.windagh.bop_back","acts":[{"k":"cat","n":"CAT","c":"#FF963CFF"},{"k":"forge","n":"FORGE","c":"#FFAA32FF"},{"k":"frog","n":"FROG","c":"#96E850FF"},{"k":"peck","n":"PECK","c":"#FF6050FF"},{"k":"pop","n":"POP","c":"#FFD650FF"}],"rh":[[[8,90,"x.x.x.x.",0,1],[8,90,"x.x.x...",1,1],[8,90,"x...x.x.",2,1],[8,90,"x.x...x.",3,1],[8,90,"..x.x.x.",4,1]],[[8,96,"x.x.xxx.",5,2],[8,96,"xxx.x.x.",6,2],[8,96,"x.xxx.x.",7,2],[8,96,"x.x.x.xx",8,2],[8,96,"xxx.xxx.",9,2]],[[8,104,"x..x..x.",10,3],[8,104,"x..xx.x.",11,3],[8,104,"x.xx..x.",12,3],[8,104,"x.x..xx.",13,3],[8,104,"x..x.xx.",14,3]],[[8,112,"xx.xx.x.",15,4],[8,112,"x..x.x.x",16,4],[8,112,"xxx..xx.",17,4],[8,112,"x.xx.xx.",18,4],[8,112,".xx.x.x.",19,4]],[[8,108,"x.x.x.x.x.xxx...",20,5],[8,108,"x..x..x.x.x.x...",21,5],[8,108,"x.xxx...x.xx..x.",22,5],[8,108,"x.x.xx..x.xx.x..",23,5],[8,108,"xxx.x...xxx.x...",24,5]],[[16,100,"x...x.xxx...x...",25,6],[16,100,"xx..x...xx..x...",26,6],[16,100,"x...xx..x...xx..",27,6],[16,100,"x.x.xx..x...x...",28,6],[16,100,"x...x...xx.xx...",29,6]],[[8,124,"x.xxx.xx",30,7],[8,124,"xx.x.xx.",31,7],[8,124,"xxx.xx.x",32,7],[8,124,"x..xxx.x",33,7],[8,124,".x.xx.x.",34,7]],[[8,130,"x.xx.x..x.x.xx..",35,8],[8,130,"x..x..x.x..xx.x.",36,8],[8,130,"xx.x..x.xx.x....",37,8],[8,130,"x.x.xx.x..x.x.x.",38,8],[16,112,"x..xx.x.x..xx.x.",39,8]]],"signs":{"superb":567,"ok":300,"again":700,"over":1367},"book":5,"titleW":33,"marks":{"start":["..#..",".###.","#####"],"press":["#####",".###.","..#..",".....","#####"],"turn":["..#.#..",".##.##.","###.###",".##.##.","..#.#.."]},"gag":750,"logo":1667,"dimFrom":4,"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4,"#":5},"smallGap":1};
+const D = {"app":"io.github.windagh.bop_back","acts":[{"k":"cat","n":"CAT","c":"#FF963CFF"},{"k":"forge","n":"FORGE","c":"#FFAA32FF"},{"k":"frog","n":"FROG","c":"#96E850FF"},{"k":"peck","n":"PECK","c":"#FF6050FF"},{"k":"pop","n":"POP","c":"#FFD650FF"}],"rh":[[[8,90,"x.x.x.x.",0,1],[8,90,"x.x.x...",1,1],[8,90,"x...x.x.",2,1],[8,90,"x.x...x.",3,1],[8,90,"..x.x.x.",4,1]],[[8,96,"x.x.xxx.",5,2],[8,96,"xxx.x.x.",6,2],[8,96,"x.xxx.x.",7,2],[8,96,"x.x.x.xx",8,2],[8,96,"xxx.xxx.",9,2]],[[8,104,"x..x..x.",10,3],[8,104,"x..xx.x.",11,3],[8,104,"x.xx..x.",12,3],[8,104,"x.x..xx.",13,3],[8,104,"x..x.xx.",14,3]],[[8,112,"xx.xx.x.",15,4],[8,112,"x..x.x.x",16,4],[8,112,"xxx..xx.",17,4],[8,112,"x.xx.xx.",18,4],[8,112,".xx.x.x.",19,4]],[[8,108,"x.x.x.x.x.xxx...",20,5],[8,108,"x..x..x.x.x.x...",21,5],[8,108,"x.xxx...x.xx..x.",22,5],[8,108,"x.x.xx..x.xx.x..",23,5],[8,108,"xxx.x...xxx.x...",24,5]],[[16,100,"x...x.xxx...x...",25,6],[16,100,"xx..x...xx..x...",26,6],[16,100,"x...xx..x...xx..",27,6],[16,100,"x.x.xx..x...x...",28,6],[16,100,"x...x...xx.xx...",29,6]],[[8,124,"x.xxx.xx",30,7],[8,124,"xx.x.xx.",31,7],[8,124,"xxx.xx.x",32,7],[8,124,"x..xxx.x",33,7],[8,124,".x.xx.x.",34,7]],[[8,130,"x.xx.x..x.x.xx..",35,8],[8,130,"x..x..x.x..xx.x.",36,8],[8,130,"xx.x..x.xx.x....",37,8],[8,130,"x.x.xx.x..x.x.x.",38,8],[16,112,"x..xx.x.x..xx.x.",39,8]]],"signs":{"superb":567,"ok":300,"again":700,"over":1367},"book":5,"titleW":33,"marks":{"start":["..#..",".###.","#####"],"press":["#####",".###.","..#..",".....","#####"],"turn":["..#.#..",".##.##.","###.###",".##.##.","..#.#.."]},"gag":750,"logo":1667,"dimFrom":4,"glint":{"B":[62,42,42,20],"E":[62,42,42,34],"S":[36,42,42,18],"T":[2,62,2],"0":[28,34,28],"1":[4,62],"2":[50,42,36],"3":[34,42,20],"4":[24,20,62],"5":[46,42,18],"6":[28,42,18],"7":[2,58,6],"8":[20,42,20],"9":[36,42,28]},"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4,"#":5},"smallGap":1};
 // ===== beat.js =====
 const HIT_MS = 120;                 // Relaxed (the default): a press this near its hit counts ...
 const PERFECT_MS = 60;              // ... and this near is perfect
@@ -464,7 +464,8 @@ newGame();
 mode = "card";
 }
 }
-const g = { hearts: HEARTS, shown: HEARTS, passed: 0, act: 0, rhythm: null, last: -1, again: false, newBest: false, streak: 0, superb: false };
+const g = { hearts: HEARTS, shown: HEARTS, passed: 0, act: 0, rhythm: null, last: -1, again: false, newBest: false, streak: 0, superb: false,
+top: 0, lvUp: 0 };                // top: the highest level played in this game; lvUp: this round's rhythm opens a new level
 function newGame() {
 g.hearts = g.shown = D.hearts ? Math.max(1, Math.min(HEARTS, D.hearts)) : HEARTS;
 g.passed = 0;
@@ -473,6 +474,7 @@ g.again = false;
 g.newBest = false;
 g.last = -1;
 g.streak = 0;
+g.top = g.lvUp = 0;
 }
 function levelNow() {
 let level = 1;
@@ -503,6 +505,7 @@ if (g.streak >= STREAK_FROM) {
 const s = "X" + Math.min(g.streak, 99), left = 70 - smallWidth(s);      // (top_right at 71 ends in column 69)
 els.push(image("s", "streak", left - 8, 9, 2), text("k", s, "small", 71, 8, "#FFCC40FF", "top_right"));
 }
+if (g.lvUp) els.push(film("lv", "levelup", 2, 8, 2, false), text("lt", "LV" + g.lvUp, "small", 9, 8, "#FFBC50FF"));
 return tag(els, "c");
 }
 async function roundCard() {
@@ -510,6 +513,9 @@ if (await checkReset()) return;
 if (!g.again || !g.rhythm) {
 g.act = mod(st.scene + Math.floor(g.passed / ROUNDS_AN_ACT), D.acts.length);
 pickRhythm();
+const lv = g.rhythm[4];         // (a new level is told when its first rhythm comes, not one of the level under it)
+g.lvUp = g.top > 0 && lv > g.top ? lv : 0;
+g.top = Math.max(g.top, lv);
 }
 await draw("card", cardEls(g.passed + 1, g.shown));
 const cardAt = Date.now();
@@ -552,6 +558,7 @@ live.clear();                                  // (the hearts were changed by ha
 for (let i = 0; i < HEARTS; i++) loose.push("c_h" + i);
 loose.push("c_bg", "c_r");
 if (g.streak >= STREAK_FROM) loose.push("c_s", "c_k");      // (only if shown: an id not there fails the whole delete)
+if (g.lvUp) loose.push("c_lv", "c_lt");
 await nap(Math.max(250, CARD_MS - (Date.now() - cardAt)));
 if (backs) {
 keys();
@@ -918,6 +925,44 @@ text("be", "BEST " + Math.min(st.best, 99), "small", 70, 8, dimmed(g.newBest && 
 }
 return tag(els, "o");
 }
+const GLINT = ["#FFCC40", "#FFDC78", "#FFEEB8", "#FFFFFF"];
+function glintEl(s, at) {
+const cols = [];
+for (let i = 0; i < s.length; i++) {
+if (i) cols.push(0);
+const gl = s[i] === " " ? [0] : D.glint[s[i]];
+for (let k = 0; k < gl.length; k++) cols.push(gl[k]);
+}
+const w = cols.length, rows = [];
+for (let y = 1; y <= 5; y++) {          // (the capitals' rows: bits 1-5 of a column)
+let row = "";
+for (let x = 0; x < w; x++) {
+if (!(cols[x] >> y & 1)) {
+row += ".";
+continue;
+}
+const d = x + (y - 3) * 0.7 - at, k = Math.exp(-(d / 1.8) * (d / 1.8));
+row += k < 0.12 ? "." : String(Math.min(3, Math.round(k * 3.4)));
+}
+rows.push(row);
+}
+let data = "! XPM2\n" + w + " 5 5 1\n. c none";
+for (let i = 0; i < 4; i++) data += "\n" + i + " c " + GLINT[i];
+return bitmap("o_gl", data + "\n" + rows.join("\n"), 70 - 1 - w, 9 + 1, 6);
+}
+async function newBestShine() {
+own_("o_fl");
+await post([wire(film("o_fl", "best_flakes", 0, 0, 3, false))]);
+const s = "BEST " + Math.min(st.best, 99);
+for (let at = -3; at <= smallWidth(s) + 3; at += 3) {
+await post([wire(glintEl(s, at))]);
+await sleep(20);
+}
+await wipe(["o_gl"]);
+}
+function own_(id) {
+if (loose.indexOf(id) < 0) loose.push(id);
+}
 async function gameOver() {
 if (onPage !== "over") {
 st.rounds += g.passed;
@@ -932,7 +977,10 @@ for (let i = 0; i <= steps; i++) {             // the score counts up
 await show(overEls(steps ? Math.round(g.passed * i / steps) : 0));
 await sleep(60);
 }
-if (g.newBest) snd("superb");
+if (g.newBest) {
+snd("superb");
+await newBestShine();
+}
 await trFlush();
 overHint = false;
 overTurn = Date.now() + 2600;

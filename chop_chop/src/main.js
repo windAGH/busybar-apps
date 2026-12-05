@@ -647,37 +647,42 @@ rows += keys[c];
 return "! XPM2\n" + grid[0].length + " " + grid.length + " " + (pal.length + 1) + " 1\n. c none\n" + pal.join("\n") + rows;
 }
 const GLINT_MIX = [0, 0.3, 0.6, 0.9];
+const SQ_TONE = [0, 1, 3, 4, 5];           // the tones of a squashed word's five rows
+function squashRows(rows) {
+for (const r of [2, 3, 1, 4]) if (rows[r] === rows[r + 1]) return [0, 1, 2, 3, 4, 5].filter((k) => k !== r);
+return [0, 1, 3, 4, 5];
+}
 function chopWidth(s) {
 let w = -1;
 for (let i = 0; i < s.length; i++) w += D.chop[s[i]][0].length + 1;
 return w;
 }
-function chopXpm(s, tone, glint) {
-const t = D.tones[tone], w = chopWidth(s), lit = [];
-for (let r = 0; r < 6; r++) lit.push([]);
+function chopXpm(s, tone, glint, word) {
+const t = D.tones[tone], w = chopWidth(s), sq = word === "squash", n = sq ? 5 : 6, top = sq ? 1 : 0, lit = [];
+for (let r = 0; r < n; r++) lit.push([]);
 let x0 = 0;
 for (let i = 0; i < s.length; i++) {
-const rows = D.chop[s[i]];
-for (let r = 0; r < 6; r++) for (let k = 0; k < rows[r].length; k++) lit[r][x0 + k] = rows[r][k] === "#";
+const rows = D.chop[s[i]], keep = sq ? squashRows(rows) : [0, 1, 2, 3, 4, 5];
+for (let r = 0; r < n; r++) for (let k = 0; k < rows[0].length; k++) lit[r][x0 + k] = rows[keep[r]][k] === "#";
 x0 += rows[0].length + 1;
 }
 const grid = [];
-for (let y = 0; y < 8; y++) grid.push(new Array(w).fill(null));
+for (let y = 0; y < (word ? 7 : 8); y++) grid.push(new Array(w).fill(null));
 for (let x = 0; x < w; x++) {
-for (let e = 0; e < 2; e++) {                  // the light above (from the top row) and below (from the foot)
-const src = lit[e ? 5 : 0], n = 2 * (src[x] ? 1 : 0) + (src[x - 1] ? 1 : 0) + (src[x + 1] ? 1 : 0);
-if (n >= 1) grid[e ? 7 : 0][x] = t[6 + 2 * e + (n >= 3 ? 0 : 1)];
+for (let e = 0; e < (word ? 1 : 2); e++) {     // the light above (from the top row) and below (from the foot)
+const src = lit[e ? n - 1 : 0], c = 2 * (src[x] ? 1 : 0) + (src[x - 1] ? 1 : 0) + (src[x + 1] ? 1 : 0);
+if (c >= 1) grid[e ? 7 : top][x] = t[6 + 2 * e + (c >= 3 ? 0 : 1)];
 }
-for (let gy = 0; gy < 6; gy++) {
+for (let gy = 0; gy < n; gy++) {
 if (!lit[gy][x]) continue;
-let c = t[gy];
+let c = t[sq ? SQ_TONE[gy] : gy];
 if (glint !== undefined) {
 const d = x + gy * 0.6 - glint;
 const a = Math.max(0, Math.min(1, d < 0 ? 1 - Math.abs(d) / 2.2 : 1 - d));
 const f = GLINT_MIX[a > 0.75 ? 3 : a > 0.4 ? 2 : a > 0.1 ? 1 : 0];
 if (f) c = hexOf(mixOf(rgbOf(c), [255, 255, 255], f));
 }
-grid[gy + 1][x] = c;
+grid[top + gy + 1][x] = c;
 }
 }
 return xpmOf(grid);
@@ -1176,7 +1181,7 @@ function resultEls(pct, line, lay, word, at, run) {
 const els = [black(), still(text("n", "" + pct, "bold", lay.n, 6, WHITE, "top_right", 4)), small("p", "%", lay.p, 8, GREY),
 small("l", line, lay.l, 8, run ? AMBER : GREY)];
 const w = chopWidth(word), vx = 36 - ((w + 1) >> 1), edge = at === 2 || at === 4;
-els.push(bitmap("v", chopXpm(word, word), at < 0 ? OFF : vx, at === 8 ? 1 : 0, 3),
+els.push(bitmap("v", chopXpm(word, word, undefined, at === 8 ? "squash" : word), at < 0 ? OFF : vx, 0, 3),
 rect("vc", edge ? vx - 2 : OFF, at + 1, w + 4, Math.max(1, 7 - at), "#000000FF", 4),
 rect("ve", edge ? vx - 2 : OFF, at + 1, w + 4, 1, "#ECF4FFFF", 5));
 return tag(els, "r");
@@ -1192,12 +1197,16 @@ await show(resultEls(Math.round(got * steps[i]), line, lay, word, -1));
 await sleep(55);
 }
 await sleep(120);
+if (word === "RUINED") {                         // (no word cut in: the RUINED film is the verdict - r2 12/05)
+await sleep(250);
+return false;
+}
 const t0 = Date.now();
 for (const at of [2, 4, 7]) {                    // the blade falls (40 ms a step, as the page changes' black)
 await show(resultEls(got, line, lay, word, at));
 await sleep(40);
 }
-await show(resultEls(got, last, lay, word, 8, run));     // it lands: the word a row low, the run's line comes on
+await show(resultEls(got, last, lay, word, 8, run));     // it lands (squashed a row), the run's line comes on
 await sleep(50);
 await show(resultEls(got, last, lay, word, 9, run));
 const cut = Date.now() - t0;                     // (the page holds as long as before: the cut-in is taken off its time)
@@ -1206,8 +1215,8 @@ await send([topFilm("zz_fl", "flash", 0, TOP_Z)]);
 await sleep(D.flash + 60);
 await wipe(["zz_fl"]);
 }
-await sleep(Math.max(250, (word === "RUINED" ? 700 : 1000) - cut));
-return word !== "RUINED";
+await sleep(Math.max(250, 1000 - cut));
+return true;
 }
 function overEls(total, line, colour, glint) {
 const els = hints([black()]);
