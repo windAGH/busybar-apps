@@ -1,7 +1,7 @@
 {
   "name": "slosh",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A tank of water on the BUSY Bar: push it, tilt it, watch the waves, and float a rubber duck on it.",
   "author": "Dennis Zhang",
   "license": "MIT",
