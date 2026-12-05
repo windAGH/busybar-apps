@@ -516,6 +516,8 @@ pickRhythm();
 const lv = g.rhythm[4];         // (a new level is told when its first rhythm comes, not one of the level under it)
 g.lvUp = g.top > 0 && lv > g.top ? lv : 0;
 g.top = Math.max(g.top, lv);
+} else {
+g.lvUp = 0;                     // (told once: not again when the same round is played again, after a lost heart or a pause)
 }
 await draw("card", cardEls(g.passed + 1, g.shown));
 const cardAt = Date.now();

@@ -1135,7 +1135,7 @@ for (let q = 3; q >= 0 && top < 0; q--) {
 const p = st.grid[k * 4 + q];
 if (p && !pc[p].gone) top = q;
 }
-const start = top > r ? cellY(k * 4 + top) - 7 : cellY(c) - D.ptAt[1] + 4;
+const start = top >= r ? cellY(k * 4 + top) - 7 : cellY(c) - D.ptAt[1] + 4;
 return Math.max(0, start - 4);
 }
 function pointsEl(c, n) {

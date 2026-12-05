@@ -825,9 +825,16 @@ let claim = null;                   // { t: the bag, t0, hy: the row the hand re
 let nextClaim = 0;
 function startClaim(now, st) {
 let best = null, far = 1e9;
+const room = Math.ceil(SPEED[speed] * (C_GRIP + C_PULL) / 1000) + 2;
 for (let i = 0; i < B.things.length; i++) {
 const t = B.things[i], l = leftOf(t, st, now), c = l + t.w / 2;
 if (K[t.k].s || t.ag || t.w > 22 || l < WALL + 6 || l + t.w > EDGE - 4 || c < 24 || c > 52) continue;
+let near = false;
+for (let j = 0; j < B.things.length && !near; j++) {
+const o = B.things[j], ol = leftOf(o, st, now);
+if (o !== t && ol < l && ol + o.w > l - room) near = true;
+}
+if (near) continue;
 const d = Math.abs(c - 38) + rnd(12);
 if (d < far) {
 far = d;
@@ -904,7 +911,7 @@ const beat = Math.floor((now - t.born) / kind.ms);
 const frame = kind.q ? kind.q[beat % kind.q.length] : beat % kind.n;
 used[t.slot] = 1;
 const left = leftOf(t, st, now);
-if (cl && claim && t === claim.t) list.push(["t" + t.slot, 0, kind.f + t.v, "f" + frame, cl.left, t.y + cl.dy, Z.thing + i, 20]);
+if (cl && claim && t === claim.t) list.push(["t" + t.slot, 0, kind.f + t.v, "f" + frame, cl.left, t.y + cl.dy, Z.thing + SLOTS, 20]);
 else if (left + t.w <= WALL - 2) list.push(["t" + t.slot, 0, kind.f + t.v, "f0", -90, t.y, Z.thing + i, 120]);   // (waiting, its film loaded)
 else list.push(["t" + t.slot, 0, kind.f + t.v, "f" + frame, left + dx, t.y, Z.thing + i, 20]);
 if (kind.gl && light === "night") {
