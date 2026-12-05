@@ -356,7 +356,7 @@ st.g = true;
 await save();
 }
 function titleEls() {
-return [rect("t_bg", 0, 0, 72, 16, BLACK, 0), film("t_pic", "title", 0, 0, 1, true)].concat(bookEls(-1));
+return [rect("t_bg", 0, 0, 72, 16, BLACK, 0), film("t_pic", "title", 0, 0, 1, true), film("t_idle", "title_idle", 0, 0, 2, true)].concat(bookEls(-1));
 }
 function cardEls() {                // the card that says so, for a moment
 return [rect("c_bg", 0, 0, 72, 16, BLACK, 0), film("c_coin", "coin_big", 6, 2, 1),
@@ -404,6 +404,8 @@ if (want === "diamond") return [stopAt(0, "d"), stopAt(1, "d"), stopAt(2, "d")];
 if (want === "small") return [stopAt(0, "l"), stopAt(1, "l"), stopAt(2, "l")];
 if (want === "pair") return [stopAt(0, "c"), stopAt(1, "b"), stopAt(2, "c")];
 if (want === "near") return [stopAt(0, "7"), stopAt(1, "7"), stopAt(2, "7", true)];
+if (want === "bells") return [stopAt(0, "b"), stopAt(1, "b"), stopAt(2, "b")];
+if (want === "clovers") return [stopAt(0, "v"), stopAt(1, "v"), stopAt(2, "v")];
 for (;;) {
 const s = [rnd(D.strips[0].length), rnd(D.strips[1].length), rnd(D.strips[2].length)];
 if (want !== "lose" || payout([D.strips[0][s[0]], D.strips[1][s[1]], D.strips[2][s[2]]]) === 0) return s;
@@ -411,7 +413,12 @@ if (want !== "lose" || payout([D.strips[0][s[0]], D.strips[1][s[1]], D.strips[2]
 }
 async function stopReels(res, outs, tease, first) {
 for (let k = 0; k < 3 && !stopped; k++) {
-if (k === 2 && tease) await sleep(650);        // two sevens or two diamonds: the third reel makes you wait
+if (k === 2 && tease) {                        // two sevens or two diamonds: the third reel makes you wait - its seams
+const w0 = Date.now(), el = film("g_tz", "tease", RX[0], 0, 6);   // glow and beat like a heart meanwhile (a film
+el.timeout = 3;                              // of the wait's length that dies away as the reel stops; the bar forgets it)
+await post([wire(el)]);
+await until(w0 + 650);
+}
 const t0 = Date.now(), one = [sym("a", res[k], k, -10), sym("b", outs[k], k, 6), away(reel(k))];
 if (first) one.unshift(plate(k, 0));           // (the very first page: the drum comes with its first symbol)
 await put(one);
@@ -480,6 +487,7 @@ const lights = [];
 for (let k = 0; k < 3; k++) {
 if (three || res[k] === "c") lights.push(film("g_u" + k, "lit", RX[k], 0, 2), film("g_h" + k, "hit", RX[k], 0, 6));
 }
+if (three && (res[0] === "b" || res[0] === "v")) lights.push(film("g_mq", "marquee", 0, 0, 6));    // more won, more light:
 const t0 = Date.now();
 await put(lights);
 if (big) {
@@ -561,6 +569,19 @@ backs++;
 return true;
 };
 const IDLE = 5000;                  // a page at rest looks at the settings again this often (nothing is drawn for that)
+const GLEAM_AT = 3000;              // the game page at rest: this long after it came to rest a gleam crosses its symbols
+async function gleam() {
+const parts = [];
+for (let k = 0; k < 3; k++) {
+const el = film("g_gl" + k, "gl" + k + "_" + D.names[face[k]], RX[k], 0, 4);
+el.timeout = 2;
+parts.push(wire(el));
+}
+const c = film("g_ct", "coin_turn", 5, 1, 3);
+c.timeout = 2;
+parts.push(wire(c));
+await post(parts);
+}
 async function step() {
 if (mode === "title") {                          // the main screen: it waits for a key
 await draw("title", titleEls());
@@ -574,7 +595,13 @@ await guide("");
 }
 } else if (mode === "game") {
 await draw("game", gameEls());
-await nap(dirty ? 1500 : IDLE);                 // (a new bet is kept once the knob has rested a moment)
+if (dirty) {
+await nap(1500);                             // (a new bet is kept once the knob has rested a moment)
+} else {
+await nap(GLEAM_AT);
+if (!(ctl.turn || ctl.ok || ctl.start || stopped)) await gleam();
+await nap(IDLE - GLEAM_AT);
+}
 const k = keys();
 if (k.start) return spin();
 if (k.turn) await setBet(k.turn);

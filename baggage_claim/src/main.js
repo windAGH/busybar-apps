@@ -11,7 +11,7 @@
 // four belts and the things on them, the band, the flaps, the tag, the picture, the next belt, one look, the start).
 // All pictures are films in animations/, drawn by the author's own code; nothing is fetched from anywhere.
 
-const D = {"app":"io.github.windagh.baggage_claim","name":"Baggage Claim","kinds":[{"f":"hard","v":[[16,12,9,6],[16,12,9,6],[16,12,9,6],[18,12,11,6],[17,13,9,7],[16,12,9,6],[16,12,9,6],[17,13,9,7],[18,12,11,6]],"n":1,"ms":1000,"lat":0,"y":[-4.0,4.0],"g":[40,44]},{"f":"cabin","v":[[12,10,7,5],[13,11,7,6],[12,10,7,5],[12,10,7,5],[13,11,7,6]],"n":1,"ms":1000,"lat":0,"y":[-3.0,3.0],"g":[44,47]},{"f":"duffel","v":[[17,10,9,5],[17,10,9,5],[17,11,9,6],[17,10,9,5]],"n":1,"ms":1000,"lat":0,"y":[-3.0,3.0],"g":[34,52]},{"f":"backpack","v":[[12,12,7,6],[12,13,7,7],[12,12,7,6],[12,13,7,7]],"n":1,"ms":1000,"lat":0,"y":[-4.6,4.6],"g":[42,39]},{"f":"guitar","v":[[25,12,11,6],[25,12,11,6],[25,12,11,6]],"n":1,"ms":1000,"lat":0,"y":[-4.0,4.0],"g":[32,65]},{"f":"golf","v":[[22,10,12,5],[22,10,12,5],[22,10,12,5]],"n":1,"ms":1000,"lat":0,"y":[-3.0,3.0],"g":[41,50]},{"f":"skis","v":[[27,7,14,3],[27,7,14,3],[27,7,14,3]],"n":1,"ms":1000,"lat":0,"y":[-2.0,3.2],"g":[24,44]},{"f":"surf","v":[[29,8,15,4],[29,8,15,4],[29,8,15,4]],"n":1,"ms":1000,"lat":0,"y":[-3.0,3.1],"g":[46,51]},{"f":"box","v":[[13,12,7,6],[14,14,8,7],[13,12,7,6]],"n":1,"ms":1000,"lat":0,"y":[-4.0,4.0],"g":[36,40]},{"f":"pet","v":[[14,13,8,7],[14,13,8,7],[14,13,8,7]],"n":2,"ms":220,"lat":0,"y":[-4.0,4.0],"g":[30,46],"q":[0,0,0,0,0,0,0,0,0,0,0,0,0,1]},{"f":"pram","v":[[13,13,8,7],[13,13,8,7],[13,13,8,7]],"n":1,"ms":1000,"lat":0,"y":[-4.0,4.0],"g":[28,65]},{"f":"hatbox","v":[[11,12,6,6],[11,12,6,6],[11,12,6,6]],"n":1,"ms":1000,"lat":0,"y":[-4.0,4.0],"g":[37,56]},{"f":"cello","v":[[28,14,14,7],[28,14,14,7],[28,14,14,7]],"n":1,"ms":1000,"lat":0,"y":[-4.5,4.5],"g":[30,57]},{"f":"cooler","v":[[13,13,7,7],[13,13,7,7],[14,15,8,8]],"n":1,"ms":1000,"lat":0,"y":[-4.0,4.0],"g":[41,52]},{"f":"stickers","v":[[16,13,9,7],[16,13,9,7]],"n":1,"ms":1000,"lat":0,"y":[-4.0,4.0],"g":[24,45]},{"f":"wrapped","v":[[16,13,9,7],[16,13,9,7],[16,13,9,7]],"n":1,"ms":1000,"lat":0,"y":[-4.5,4.5],"g":[40,60]},{"f":"duo","v":[[22,12,12,6],[22,12,12,6],[22,12,12,6]],"n":1,"ms":1000,"lat":0,"y":[-4.0,4.0],"g":[52,59]},{"f":"briefcase","v":[[12,10,6,6],[13,11,7,6],[12,10,6,6]],"n":1,"ms":1000,"lat":0,"y":[-4.8,3.0],"g":[44,54]},{"f":"flightcase","v":[[15,12,8,6],[15,12,8,6]],"n":1,"ms":1000,"lat":0,"y":[-4.0,4.0],"g":[51,50]},{"f":"umbrella","v":[[25,7,13,3],[25,6,13,4],[25,9,13,4]],"n":1,"ms":1000,"lat":0,"y":[-2.0,3.1],"g":[44,67]},{"f":"trunk","v":[[16,13,9,7],[16,13,9,7]],"n":1,"ms":1000,"lat":0,"y":[-4.0,4.0],"g":[31,44]},{"f":"sleeper","v":[[28,13,16,7],[28,13,16,7],[28,13,16,7]],"n":8,"ms":420,"lat":0,"y":[-4.2,4.2],"g":[32,41],"s":1,"ni":4},{"f":"cat","v":[[16,13,9,7],[16,13,9,7],[16,13,9,7]],"n":8,"ms":200,"lat":0,"y":[-4.0,4.0],"g":[30,62],"s":1},{"f":"dog","v":[[22,12,11,6],[22,12,11,6],[22,12,11,6]],"n":6,"ms":140,"lat":0,"y":[-4.9,4.9],"g":[41,60],"s":1},{"f":"burst","v":[[27,11,16,6],[27,11,16,6]],"n":4,"ms":320,"lat":0,"y":[-4.0,4.0],"g":[50,62],"s":1},{"f":"shoe","v":[[15,9,8,4],[15,9,8,4],[15,9,8,4]],"n":4,"ms":300,"lat":0,"y":[-3.0,3.9],"g":[47,49],"s":1},{"f":"fishbowl","v":[[11,13,6,7]],"n":12,"ms":220,"lat":0,"y":[-4.5,4.5],"g":[40,51],"s":1},{"f":"cactus","v":[[12,15,8,9]],"n":4,"ms":180,"lat":2,"y":[-2.9,2.8],"g":[34,47],"s":1},{"f":"duck","v":[[12,10,7,5]],"n":8,"ms":260,"lat":0,"y":[-3.0,3.0],"g":[26,56],"s":1},{"f":"vacuum","v":[[11,12,6,6]],"n":6,"ms":170,"lat":0,"y":[-4.5,5.2],"g":[36,48],"s":1,"ag":1},{"f":"balloon","v":[[14,16,8,9],[14,16,8,9],[14,16,8,9]],"n":8,"ms":300,"lat":1,"y":[-2.0,4.0],"g":[39,40],"s":1},{"f":"pizza","v":[[13,15,7,9]],"n":9,"ms":220,"lat":1,"y":[-4.5,4.5],"g":[37,49],"s":1},{"f":"glow","v":[[18,15,9,8]],"n":6,"ms":200,"lat":0,"y":[-4.0,4.0],"g":[54,39],"q":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,3,3,3,3,3,3,4,5],"s":1},{"f":"snowman","v":[[10,13,5,11]],"n":8,"ms":380,"lat":3,"y":[-1.5,1.0],"g":[44,60],"s":1,"mo":[12,1,2]},{"f":"present","v":[[12,14,7,8],[12,14,7,8],[12,14,7,8]],"n":8,"ms":220,"lat":0,"y":[-4.0,4.0],"g":[39,51],"s":1,"mo":[12]},{"f":"notmine","v":[[51,12,27,6]],"n":4,"ms":320,"lat":0,"y":[-4.0,4.0],"g":[43,44],"s":1},{"f":"twins","v":[[35,12,19,6]],"n":6,"ms":240,"lat":0,"y":[-4.0,4.0],"g":[48,59],"s":1},{"f":"toaster","v":[[17,13,11,7]],"n":5,"ms":130,"lat":0,"y":[-3.0,3.9],"g":[38,38],"q":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,3,3,3,3,3,3,3,3,4],"s":1},{"f":"penguin","v":[[12,11,6,9]],"n":6,"ms":200,"lat":3,"y":[-1.5,1.0],"g":[38,52],"s":1},{"f":"disco","v":[[18,12,9,6]],"n":8,"ms":160,"lat":1,"y":[-3.0,3.0],"g":[47,55],"s":1},{"f":"cake","v":[[11,13,6,7]],"n":6,"ms":150,"lat":1,"y":[-4.5,4.5],"g":[26,52],"s":1},{"f":"pumpkin","v":[[16,14,8,7]],"n":8,"ms":140,"lat":1,"y":[-3.9,3.8],"g":[39,64],"s":1,"mo":[10]}],"none":[38,47],"speeds":[0,3,6,12],"pitch":12,"flapMs":900,"reach":5,"shutUp":850,"shutDown":450,"strikeMs":1150,"pages":5,"fadeMs":400,"pressPage":2,"pressX":60,"startPage":0,"startX":32,"sets":["22","13","04","24","34"],"ptr":"! XPM2\n7 4 3 1\n. c none\na c #FFB028\nk c #05060A\n...k...\n..kak..\n.kaaak.\nkaaaaak"};
+const D = {"app":"io.github.windagh.baggage_claim","name":"Baggage Claim","kinds":[{"f":"hard","v":[[16,12,9,6],[16,12,9,6],[16,12,9,6],[18,12,11,6],[17,13,9,7],[16,12,9,6],[16,12,9,6],[17,13,9,7],[18,12,11,6]],"n":1,"ms":1000,"lat":0,"y":[-4.0,4.0],"g":[40,44]},{"f":"cabin","v":[[12,10,7,5],[13,11,7,6],[12,10,7,5],[12,10,7,5],[13,11,7,6]],"n":1,"ms":1000,"lat":0,"y":[-3.0,3.0],"g":[44,47]},{"f":"duffel","v":[[17,10,9,5],[17,10,9,5],[17,11,9,6],[17,10,9,5]],"n":1,"ms":1000,"lat":0,"y":[-3.0,3.0],"g":[34,52]},{"f":"backpack","v":[[12,12,7,6],[12,13,7,7],[12,12,7,6],[12,13,7,7]],"n":1,"ms":1000,"lat":0,"y":[-4.6,4.6],"g":[42,39]},{"f":"guitar","v":[[25,12,11,6],[25,12,11,6],[25,12,11,6]],"n":1,"ms":1000,"lat":0,"y":[-4.0,4.0],"g":[32,65]},{"f":"golf","v":[[22,10,12,5],[22,10,12,5],[22,10,12,5]],"n":1,"ms":1000,"lat":0,"y":[-3.0,3.0],"g":[41,50]},{"f":"skis","v":[[27,7,14,3],[27,7,14,3],[27,7,14,3]],"n":1,"ms":1000,"lat":0,"y":[-2.0,3.2],"g":[24,44]},{"f":"surf","v":[[29,8,15,4],[29,8,15,4],[29,8,15,4]],"n":1,"ms":1000,"lat":0,"y":[-3.0,3.1],"g":[46,51]},{"f":"box","v":[[13,12,7,6],[14,14,8,7],[13,12,7,6]],"n":1,"ms":1000,"lat":0,"y":[-4.0,4.0],"g":[36,40]},{"f":"pet","v":[[14,13,8,7],[14,13,8,7],[14,13,8,7]],"n":2,"ms":220,"lat":0,"y":[-4.0,4.0],"g":[30,46],"q":[0,0,0,0,0,0,0,0,0,0,0,0,0,1]},{"f":"pram","v":[[13,13,8,7],[13,13,8,7],[13,13,8,7]],"n":1,"ms":1000,"lat":0,"y":[-4.0,4.0],"g":[28,65]},{"f":"hatbox","v":[[11,12,6,6],[11,12,6,6],[11,12,6,6]],"n":1,"ms":1000,"lat":0,"y":[-4.0,4.0],"g":[37,56]},{"f":"cello","v":[[28,14,14,7],[28,14,14,7],[28,14,14,7]],"n":1,"ms":1000,"lat":0,"y":[-4.5,4.5],"g":[30,57]},{"f":"cooler","v":[[13,13,7,7],[13,13,7,7],[14,15,8,8]],"n":1,"ms":1000,"lat":0,"y":[-4.0,4.0],"g":[41,52]},{"f":"stickers","v":[[16,13,9,7],[16,13,9,7]],"n":1,"ms":1000,"lat":0,"y":[-4.0,4.0],"g":[24,45]},{"f":"wrapped","v":[[16,13,9,7],[16,13,9,7],[16,13,9,7]],"n":1,"ms":1000,"lat":0,"y":[-4.5,4.5],"g":[40,60]},{"f":"duo","v":[[22,12,12,6],[22,12,12,6],[22,12,12,6]],"n":1,"ms":1000,"lat":0,"y":[-4.0,4.0],"g":[52,59]},{"f":"briefcase","v":[[12,10,6,6],[13,11,7,6],[12,10,6,6]],"n":1,"ms":1000,"lat":0,"y":[-4.8,3.0],"g":[44,54]},{"f":"flightcase","v":[[15,12,8,6],[15,12,8,6]],"n":1,"ms":1000,"lat":0,"y":[-4.0,4.0],"g":[51,50]},{"f":"umbrella","v":[[25,7,13,3],[25,6,13,4],[25,9,13,4]],"n":1,"ms":1000,"lat":0,"y":[-2.0,3.1],"g":[44,67]},{"f":"trunk","v":[[16,13,9,7],[16,13,9,7]],"n":1,"ms":1000,"lat":0,"y":[-4.0,4.0],"g":[31,44]},{"f":"sleeper","v":[[28,13,16,7],[28,13,16,7],[28,13,16,7]],"n":8,"ms":420,"lat":0,"y":[-4.2,4.2],"g":[32,41],"s":1,"ni":4},{"f":"cat","v":[[16,13,9,7],[16,13,9,7],[16,13,9,7]],"n":8,"ms":200,"lat":0,"y":[-4.0,4.0],"g":[30,62],"s":1},{"f":"dog","v":[[22,12,11,6],[22,12,11,6],[22,12,11,6]],"n":6,"ms":140,"lat":0,"y":[-4.9,4.9],"g":[41,60],"s":1},{"f":"burst","v":[[27,11,16,6],[27,11,16,6]],"n":4,"ms":320,"lat":0,"y":[-4.0,4.0],"g":[50,62],"s":1},{"f":"shoe","v":[[15,9,8,4],[15,9,8,4],[15,9,8,4]],"n":4,"ms":300,"lat":0,"y":[-3.0,3.9],"g":[47,49],"s":1},{"f":"fishbowl","v":[[11,13,6,7]],"n":12,"ms":220,"lat":0,"y":[-4.5,4.5],"g":[40,51],"s":1},{"f":"cactus","v":[[12,15,8,9]],"n":4,"ms":180,"lat":2,"y":[-2.9,2.8],"g":[34,47],"s":1},{"f":"duck","v":[[12,10,7,5]],"n":8,"ms":260,"lat":0,"y":[-3.0,3.0],"g":[26,56],"s":1},{"f":"vacuum","v":[[11,12,6,6]],"n":6,"ms":170,"lat":0,"y":[-4.5,5.2],"g":[36,48],"s":1,"ag":1,"gl":8},{"f":"balloon","v":[[14,16,8,9],[14,16,8,9],[14,16,8,9]],"n":8,"ms":300,"lat":1,"y":[-2.0,4.0],"g":[39,40],"s":1},{"f":"pizza","v":[[13,15,7,9]],"n":9,"ms":220,"lat":1,"y":[-4.5,4.5],"g":[37,49],"s":1},{"f":"glow","v":[[18,15,9,8]],"n":6,"ms":200,"lat":0,"y":[-4.0,4.0],"g":[54,39],"q":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,3,3,3,3,3,3,4,5],"s":1,"gl":8},{"f":"snowman","v":[[10,13,5,11]],"n":8,"ms":380,"lat":3,"y":[-1.5,1.0],"g":[44,60],"s":1,"mo":[12,1,2]},{"f":"present","v":[[12,14,7,8],[12,14,7,8],[12,14,7,8]],"n":8,"ms":220,"lat":0,"y":[-4.0,4.0],"g":[39,51],"s":1,"mo":[12]},{"f":"notmine","v":[[51,12,27,6]],"n":4,"ms":320,"lat":0,"y":[-4.0,4.0],"g":[43,44],"s":1},{"f":"twins","v":[[35,12,19,6]],"n":6,"ms":240,"lat":0,"y":[-4.0,4.0],"g":[48,59],"s":1},{"f":"toaster","v":[[17,13,11,7]],"n":5,"ms":130,"lat":0,"y":[-3.0,3.9],"g":[38,38],"q":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,3,3,3,3,3,3,3,3,4],"s":1},{"f":"penguin","v":[[12,11,6,9]],"n":6,"ms":200,"lat":3,"y":[-1.5,1.0],"g":[38,52],"s":1},{"f":"disco","v":[[18,12,9,6]],"n":8,"ms":160,"lat":1,"y":[-3.0,3.0],"g":[47,55],"s":1,"gl":8},{"f":"cake","v":[[11,13,6,7]],"n":6,"ms":150,"lat":1,"y":[-4.5,4.5],"g":[26,52],"s":1,"gl":8},{"f":"pumpkin","v":[[16,14,8,7]],"n":8,"ms":140,"lat":1,"y":[-3.9,3.8],"g":[39,64],"s":1,"mo":[10],"gl":8}],"none":[38,47],"speeds":[0,3,6,12],"pitch":12,"flapMs":900,"reach":5,"shutUp":850,"shutDown":450,"strikeMs":1150,"pages":5,"fadeMs":400,"pressPage":2,"pressX":60,"startPage":0,"startX":32,"sets":["22","13","04","24","34"],"ptr":"! XPM2\n7 4 3 1\n. c none\na c #FFB028\nk c #05060A\n...k...\n..kak..\n.kaaak.\nkaaaaak","dim":{"c":88,"ms":300}};
 // ===== core.js =====
 const APP = D.app;
 const API = "http://localhost/api/";
@@ -487,7 +487,7 @@ const MID = 8;                      // the row things lie about
 const SLOTS = 7;                    // places for things on screen
 const K = D.kinds, SPEED = D.speeds, PITCH = D.pitch;
 const BUSY = [1, 0.6, 1.6, 1];      // how far apart things come on each belt (2 is the busy one, 3 the quiet one)
-const Z = { ground: 1, slats: 2, thing: 10, wall: 40, flap: 41, shade: 50, tag: 60, lift: 64, title: 66, cover: 70,
+const Z = { ground: 1, slats: 2, thing: 10, wall: 40, flap: 41, shade: 50, glow: 52, dim: 55, tag: 60, lift: 64, title: 66, cover: 70,
 shutter: 80, signs: 82, splash: 90 };
 const TITLE_MS = 4000;              // the main screen stands this long over the running belt, then fades by itself
 const SPLASH_MS = 1500;             // the author's mark at the start (animations/splash.anim) plays this long
@@ -784,6 +784,32 @@ if (c >= sx + 4 && c <= sx + sw - 7) list.push(["gp", 2, D.ptr, "", c - 1, 5, Z.
 }
 return moving;
 }
+const DIM_OFF = ["dm", 0, "dim", "o", OFFX, 0, Z.dim, 120];
+let dimGone = 0;                    // the dim's "x" has played to its end then: it may go out of sight
+function setDim(list, now, st, dx) {
+let el = DIM_OFF;
+if (tag) {
+const e = now - tag.t0, leaving = tag.cut || e >= T_IN + T_A + T_FEED + T_B;
+let c = 88;                                          // (no thing named: the pool lies out of the picture)
+if (tag.t) c = clamp(Math.round(leftOf(tag.t, st, now) + tag.t.w / 2) + dx, -16, 88);
+el = ["dm", 1, "dim", leaving ? "x" : "i", c - D.dim.c, 0, Z.dim, 20];
+if (leaving) dimGone = now + D.dim.ms + 120;
+} else if (now < dimGone) {                            // (the tag has gone, the dim's last frames still play)
+el = ["dm", 1, "dim", "x", sent.dm && dimLastX !== null ? dimLastX : OFFX, 0, Z.dim, 20];
+}
+dimLastX = el[4] === OFFX ? null : el[4];
+dimLast = el;
+putDim(list, el);
+}
+function putDim(list, el) {
+for (let i = 0; i < list.length; i++) {
+if (list[i][0] === "dm") {
+list[i] = el;
+return;
+}
+}
+}
+let dimLastX = null, dimLast = DIM_OFF;       // (a belt change keeps the dim as it was while the slab comes down over it)
 let lastNow = 0, checkDue = 0, flashEnd = 0;
 let fixed = [];                     // the hall's standing pictures
 function hall() {
@@ -791,7 +817,7 @@ fixed = [["bg", 0, "ground", "default", 0, 0, Z.ground, 120], ["wl", 0, "wall" +
 ["sh", 0, "shade_" + light, "n", 0, 0, Z.shade, 120], ["sh", 0, "shade_" + light, "f", 0, 0, Z.shade, 120]];
 }
 function picture(now, st, dx, pace) {
-const list = [fixed[0], slats(now, pace)], used = [];
+const list = [fixed[0], slats(now, pace)], used = [], lamps = [];
 for (let i = 0; i < B.things.length; i++) {
 const t = B.things[i], kind = K[t.k];
 const beat = Math.floor((now - t.born) / kind.ms);
@@ -800,11 +826,17 @@ used[t.slot] = 1;
 const left = leftOf(t, st, now);
 if (left + t.w <= WALL - 2) list.push(["t" + t.slot, 0, kind.f + t.v, "f0", -90, t.y, Z.thing + i, 120]);   // (waiting, its film loaded)
 else list.push(["t" + t.slot, 0, kind.f + t.v, "f" + frame, left + dx, t.y, Z.thing + i, 20]);
+if (kind.gl && light === "night") {
+const out = left < WALL, half = left < WALL + 2;
+lamps.push(["n" + t.slot, 0, "n_" + kind.f, (half && !out ? "h" : "f") + frame, out ? OFFX : left + dx - kind.gl, 0, Z.glow + i, out ? 120 : 20]);
+}
 }
 for (let n = 0; n < SLOTS; n++) {                      // the places not in use wait off-screen
 if (!used[n]) list.push(["t" + n, 0, K[0].f + "0", "f0", OFFX, 0, Z.thing, 120]);
 }
 list.push(fixed[1], flaps(now, st, dx), now < flashEnd ? fixed[3] : fixed[2]);    // (the lamps flare: no dark between the pools)
+for (let i = 0; i < lamps.length; i++) list.push(lamps[i]);
+list.push(DIM_OFF);                                    // (the tag's light: always there, out of sight; see setDim)
 list.push(DOWN, markOk(false), markStart(false));      // (the shutter that can come down, the guide's two marks that
 if (title) list.push(title.fade ? TITLE_OFF : TITLE_ON, ["sn", 0, "start", "a", title.fade ? OFFX : D.startX, 0, Z.title + 1, 120]);   // are films: always there, out of sight)
 list.push(SLAB);                                       // (the slab between two floors: always there, out of sight; the last)
@@ -847,6 +879,9 @@ const to = (belt + 1) % 4, pace = halt ? 0 : speed;
 const slab = (y) => ["lf", 0, "lift", "n" + (to + 1), 0, y, Z.lift, 120];
 tag = null;                                            // (a tag that was out goes with the belt it belonged to)
 let list = picture(now, Math.floor(dist), 0, pace);
+putDim(list, dimLast);                                 // (its dim stays till the slab covers the picture)
+dimLast = DIM_OFF;
+dimGone = 0;
 for (let i = 0; i < SLAB_IN.length; i++) {
 list[list.length - 1] = slab(SLAB_IN[i]);
 await sync(list, 0);
@@ -931,6 +966,7 @@ openTag(now, st);
 }
 }
 if (tag && tagEls(list, now, st)) quick = true;
+setDim(list, now, st, dx);
 if (now < flashEnd) quick = true;
 await sync(list, 0);
 if (now >= checkDue) {

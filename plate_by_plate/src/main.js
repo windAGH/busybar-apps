@@ -10,7 +10,7 @@
 // "Start over", the ceremony for a finished menu, the one step that is repeated, the settings, the start with the
 // author's mark).
 
-const D = {"app":"io.github.windagh.plate_by_plate","name":"Plate by Plate","items":[{"n":["SALMON","NIGIRI"],"t":1,"e":[16,9]},{"n":["TUNA","NIGIRI"],"t":2,"e":[16,9]},{"n":["SHRIMP","NIGIRI"],"t":1,"e":[16,8]},{"n":["SWEET","OMELETTE"],"t":0,"e":[16,9]},{"n":["GRILLED","EEL"],"t":2,"e":[16,9]},{"n":["SQUID","NIGIRI"],"t":1,"e":[17,9]},{"n":["SCALLOP","NIGIRI"],"t":2,"e":[16,9]},{"n":["SALMON","ROE"],"t":3,"e":[15,10]},{"n":["SEA","URCHIN"],"t":3,"e":[17,10]},{"n":["CUCUMBER","ROLL"],"t":0,"e":[17,10]},{"n":["TUNA","ROLL"],"t":0,"e":[17,10]},{"n":["BIG","ROLL"],"t":2,"e":[16,11]},{"n":["INSIDE-","OUT ROLL"],"t":2,"e":[17,10]},{"n":["TOFU","POUCH"],"t":0,"e":[16,9]},{"n":["HAND","ROLL"],"t":2,"e":[18,10]},{"n":["EDAMAME","BEANS"],"t":0,"e":[16,9]},{"n":["MISO","SOUP"],"t":0,"e":[16,9]},{"n":["CUSTARD","PUDDING"],"t":1,"e":[15,10]},{"n":["MATCHA","ICE"],"t":1,"e":[17,12]},{"n":["MELON","SLICE"],"t":2,"e":[16,9]},{"n":["FATTY","TUNA"],"t":4,"e":[16,9]},{"n":["LOBSTER","TAIL"],"t":4,"e":[17,9]},{"n":["GOLD","LEAF"],"t":4,"e":[16,9]}],"key":["#FF7A32","#E02438","#FF966E","#FFCE38","#BE601E","#DCE6FF","#FFE8C4","#FF5A14","#F4A41E","#60D25A","#C82846","#FF96AA","#FF9628","#E29632","#508268","#78D242","#D63C28","#FFD678","#8CC446","#B4EC7C","#FF96A6","#F03C1E","#FFD232"],"tier":[["#BEFFCC","#42CC70","#106032","#E2FFE8","#1A763E"],["#B8DEFF","#4096FF","#103C96","#DFF0FF","#1A4EAB"],["#FFAA96","#F6463E","#821012","#FFD9D0","#991B1B"],["#E4C4FF","#B268FA","#4C1E8C","#F3E4FF","#602DA2"],["#FFF6B4","#FFC82C","#AA6406","#FFFBDD","#BB780E"]],"speed":[3,4.5,6],"guide":5,"swallow":250,"charm":[{"n":"LUCKY CAT","d":[".ccd.","cbccd","bbccd",".bcd.",".bcc."]},{"n":"DARUMA","d":["..d..",".ccd.","abccd","aabbc",".aaa."]},{"n":"TEA CUP","d":[".....",".....",".bbd.",".bbd.",".aab."]},{"n":"FISH KITE","d":[".....","ccccc","cbbcc","bb..c","....."]},{"n":"TINY CHEF","d":[".ccd.",".bcd.",".bbd.",".cbd.",".bcc."]},{"n":"LANTERN","d":["..c..",".bbc.","abbbc",".abc.","..a.."]},{"n":"TORII","d":["baabc","ababc",".bbc.",".b.c.",".b.a."]},{"n":"MT FUJI","d":["...bd","..cbc",".bbd.",".bbc.","aaaab"]},{"n":"KOKESHI","d":["..c..",".bbc.",".bbd.",".bcd.",".abc."]},{"n":"SAKURA","d":["..d..",".ccd.","bcccd",".ccd.",".b.b."]}],"dimPal":["a c #20140E","b c #382418","c c #563A26","d c #966A42","e c #281609","f c #40240E","g c #5E3616","h c #824C20","i c #AA662C"],"shelf":"eeeeeeeeeeffffffffgggghhhhhiii","pile":{"x":[35,43],"max":4,"shade":"#46220C"},"f":{"dn0":[1,11,350],"dn1":[1,11,350],"dn2":[1,11,350],"dn3":[1,11,350],"dn4":[1,11,350],"dome":[0,0,1000],"bar":[0,0,1000],"belt0":[0,12,2000],"belt1":[0,12,1333],"belt2":[0,12,1000],"rest":[53,10,1000],"herald":[0,9,1300],"tap":[29,0,1300],"guide_0":[0,0,1000],"guide_1":[0,0,1000],"guide_2":[0,0,1000],"guide_3":[0,0,1000],"guide_4":[0,0,1000],"title":[0,0,800],"title_out":[0,0,300],"whl_dn":[53,0,2000],"whl_up":[53,0,2000],"night":[0,0,1000],"night_in":[0,0,1000],"veil":[0,0,1000],"veil_in":[0,0,300],"veil_out":[0,0,450],"rise":[0,0,500],"settle":[0,0,400],"sink1":[0,0,400],"sink2":[0,0,650],"lift":[0,0,750],"cover":[0,0,550],"glow":[1,0,2400],"glow2":[1,0,2400],"crumb":[0,0,350],"blank":[0,0,1000],"yum":[0,0,700],"twk":[0,0,800],"table":[0,0,1000],"pan_dn":[0,0,600],"pan_up":[0,0,600],"lamp_on":[0,0,350],"lamp_off":[0,0,250],"belt_in":[0,0,300],"in0":[49,6,650],"in1":[49,6,650],"in2":[49,6,650],"in3":[49,6,650],"in4":[49,6,650],"dark_out":[0,0,350],"open":[0,0,200],"dark_in":[0,0,300],"stage_in":[0,0,300],"stage_out":[0,0,350],"capsule":[0,0,3050],"pop":[0,0,600],"spark":[0,0,2000],"c0":[10,1,1000],"c1":[10,1,1000],"c2":[10,1,1000],"c3":[10,1,1000],"c4":[10,1,1000],"c5":[10,1,1000],"c6":[10,1,1000],"c7":[10,1,1000],"c8":[10,1,1000],"c9":[10,1,1000],"tube":[0,0,1700],"gift":[2,1,350]},"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4},"smallGap":1,"xl":{"0":7,"1":4,"2":7,"3":7,"4":7,"5":7,"6":7,"7":7,"8":7,"9":7},"bold":{"0":6,"1":6,"2":6,"3":6,"4":6,"5":6,"6":6,"7":6,"8":6,"9":6},"normal":{"0":5,"1":5,"2":5,"3":5,"4":5,"5":5,"6":5,"7":5,"8":5,"9":5}};
+const D = {"app":"io.github.windagh.plate_by_plate","name":"Plate by Plate","items":[{"n":["SALMON","NIGIRI"],"t":1,"e":[16,9]},{"n":["TUNA","NIGIRI"],"t":2,"e":[16,9]},{"n":["SHRIMP","NIGIRI"],"t":1,"e":[16,8]},{"n":["SWEET","OMELETTE"],"t":0,"e":[16,9]},{"n":["GRILLED","EEL"],"t":2,"e":[16,9]},{"n":["SQUID","NIGIRI"],"t":1,"e":[17,9]},{"n":["SCALLOP","NIGIRI"],"t":2,"e":[16,9]},{"n":["SALMON","ROE"],"t":3,"e":[15,10]},{"n":["SEA","URCHIN"],"t":3,"e":[17,10]},{"n":["CUCUMBER","ROLL"],"t":0,"e":[17,10]},{"n":["TUNA","ROLL"],"t":0,"e":[17,10]},{"n":["BIG","ROLL"],"t":2,"e":[16,11]},{"n":["INSIDE-","OUT ROLL"],"t":2,"e":[17,10]},{"n":["TOFU","POUCH"],"t":0,"e":[16,9]},{"n":["HAND","ROLL"],"t":2,"e":[18,10]},{"n":["EDAMAME","BEANS"],"t":0,"e":[16,9]},{"n":["MISO","SOUP"],"t":0,"e":[16,9]},{"n":["CUSTARD","PUDDING"],"t":1,"e":[15,10]},{"n":["MATCHA","ICE"],"t":1,"e":[17,12]},{"n":["MELON","SLICE"],"t":2,"e":[16,9]},{"n":["FATTY","TUNA"],"t":4,"e":[16,9]},{"n":["LOBSTER","TAIL"],"t":4,"e":[17,9]},{"n":["GOLD","LEAF"],"t":4,"e":[16,9]}],"key":["#FF7A32","#E02438","#FF966E","#FFCE38","#BE601E","#DCE6FF","#FFE8C4","#FF5A14","#F4A41E","#60D25A","#C82846","#FF96AA","#FF9628","#E29632","#508268","#78D242","#D63C28","#FFD678","#8CC446","#B4EC7C","#FF96A6","#F03C1E","#FFD232"],"tier":[["#BEFFCC","#42CC70","#106032","#E2FFE8","#1A763E"],["#B8DEFF","#4096FF","#103C96","#DFF0FF","#1A4EAB"],["#FFAA96","#F6463E","#821012","#FFD9D0","#991B1B"],["#E4C4FF","#B268FA","#4C1E8C","#F3E4FF","#602DA2"],["#FFF6B4","#FFC82C","#AA6406","#FFFBDD","#BB780E"]],"speed":[3,4.5,6],"guide":5,"crx":4,"swallow":250,"charm":[{"n":"LUCKY CAT","d":[".ccd.","cbccd","bbccd",".bcd.",".bcc."]},{"n":"DARUMA","d":["..d..",".ccd.","abccd","aabbc",".aaa."]},{"n":"TEA CUP","d":[".....",".....",".bbd.",".bbd.",".aab."]},{"n":"FISH KITE","d":[".....","ccccc","cbbcc","bb..c","....."]},{"n":"TINY CHEF","d":[".ccd.",".bcd.",".bbd.",".cbd.",".bcc."]},{"n":"LANTERN","d":["..c..",".bbc.","abbbc",".abc.","..a.."]},{"n":"TORII","d":["baabc","ababc",".bbc.",".b.c.",".b.a."]},{"n":"MT FUJI","d":["...bd","..cbc",".bbd.",".bbc.","aaaab"]},{"n":"KOKESHI","d":["..c..",".bbc.",".bbd.",".bcd.",".abc."]},{"n":"SAKURA","d":["..d..",".ccd.","bcccd",".ccd.",".b.b."]}],"dimPal":["a c #20140E","b c #382418","c c #563A26","d c #966A42","e c #281609","f c #40240E","g c #5E3616","h c #824C20","i c #AA662C"],"shelf":"eeeeeeeeeeffffffffgggghhhhhiii","pile":{"x":[35,43],"max":4,"shade":"#46220C"},"f":{"dn0":[1,11,350],"dn1":[1,11,350],"dn2":[1,11,350],"dn3":[1,11,350],"dn4":[1,11,350],"dome":[0,0,1000],"bar":[0,0,1000],"dl1":[0,0,1000],"dl2":[0,0,350],"belt0":[0,12,2000],"belt1":[0,12,1333],"belt2":[0,12,1000],"rest":[53,10,1000],"herald":[0,9,1300],"tap":[29,0,1300],"guide_0":[0,0,1000],"guide_1":[0,0,1000],"guide_2":[0,0,1000],"guide_3":[0,0,1000],"guide_4":[0,0,1000],"title":[0,0,800],"title_out":[0,0,300],"whl_dn":[53,0,2000],"whl_up":[53,0,2000],"night_t":[0,0,1000],"night_dn":[0,0,300],"night_up":[0,0,300],"night":[0,0,1000],"night_in":[0,0,1000],"veil":[0,0,1000],"veil_in":[0,0,300],"veil_out":[0,0,450],"rise":[0,0,500],"settle":[0,0,400],"sink1":[0,0,400],"sink2":[0,0,650],"lift":[0,0,750],"cover":[0,0,550],"glow":[1,0,2400],"glow2":[1,0,2400],"crumb":[0,0,350],"u0":[1,0,500],"cr0":[0,0,400],"u1":[1,0,500],"cr1":[0,0,400],"u2":[1,0,500],"cr2":[0,0,400],"u3":[1,0,500],"cr3":[0,0,400],"u4":[1,0,500],"cr4":[0,0,400],"u5":[1,0,500],"cr5":[0,0,400],"u6":[1,0,500],"cr6":[0,0,400],"u7":[1,0,500],"cr7":[0,0,400],"u8":[1,0,500],"cr8":[0,0,400],"u9":[1,0,500],"cr9":[0,0,400],"u10":[1,0,500],"cr10":[0,0,400],"u11":[1,0,500],"cr11":[0,0,400],"u12":[1,0,500],"cr12":[0,0,400],"u13":[1,0,500],"cr13":[0,0,400],"u14":[1,0,500],"cr14":[0,0,400],"u15":[1,0,500],"cr15":[0,0,400],"u16":[1,0,500],"cr16":[0,0,400],"u17":[1,0,500],"cr17":[0,0,400],"u18":[1,0,500],"cr18":[0,0,400],"u19":[1,0,500],"cr19":[0,0,400],"u20":[1,0,500],"cr20":[0,0,400],"u21":[1,0,500],"cr21":[0,0,400],"u22":[1,0,500],"cr22":[0,0,400],"mm":[6,0,950],"blank":[0,0,1000],"yum":[0,0,700],"twk":[0,0,800],"table":[0,0,1000],"pan_dn":[0,0,600],"pan_up":[0,0,600],"lamp_on":[0,0,350],"lamp_off":[0,0,250],"belt_in":[0,0,300],"in0":[49,6,650],"in1":[49,6,650],"in2":[49,6,650],"in3":[49,6,650],"in4":[49,6,650],"dark_out":[0,0,350],"open":[0,0,200],"dark_in":[0,0,300],"stage_in":[0,0,300],"stage_out":[0,0,350],"capsule":[0,0,3050],"pop":[0,0,600],"spark":[0,0,2000],"c0":[10,1,1000],"c1":[10,1,1000],"c2":[10,1,1000],"c3":[10,1,1000],"c4":[10,1,1000],"c5":[10,1,1000],"c6":[10,1,1000],"c7":[10,1,1000],"c8":[10,1,1000],"c9":[10,1,1000],"tube":[0,0,1700],"gift":[2,1,350]},"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4},"smallGap":1,"xl":{"0":7,"1":4,"2":7,"3":7,"4":7,"5":7,"6":7,"7":7,"8":7,"9":7},"bold":{"0":6,"1":6,"2":6,"3":6,"4":6,"5":6,"6":6,"7":6,"8":6,"9":6},"normal":{"0":5,"1":5,"2":5,"3":5,"4":5,"5":5,"6":5,"7":5,"8":5,"9":5}};
 // ===== core.js =====
 const APP = D.app;
 const API = "http://localhost/api/";
@@ -482,7 +482,7 @@ if (wake) wake();
 const N = D.items.length, NC = D.charm.length, F = D.f;
 const SPOT = 28, PW = 15;            // a plate's left edge when it is right in front of you; its width
 const LOOP_T = 3600;                 // a looping film is not sent again while it runs (it would start anew)
-const GOLD = "#FFCE46", DIMC = "#968C82", WHITEC = "#FFFFFF";
+const GOLD = "#FFCE46", DIMC = "#968C82", WHITEC = "#FFFFFF", CREAM = "#FFE2B0";
 const Z = { bar: 10, belt: 12, plate: 20, cup: 30, rest: 31, table: 40, pan: 55, night: 60, veil: 100, show: 200, hint: 300, book: 800 };
 const st = { v: 1, met: "", all: 0, day: "", today: 0, a: [], b: [], more: 0, back: 0, charms: "", order: [], done: false, rs: null, seen: false };
 const PMAX = D.pile.max;             // plates in one of the two piles on the table
@@ -814,7 +814,7 @@ const isNight = () => nightsOn && (hour() >= 23 || hour() < 6);
 const isBusy = () => (hour() >= 11.5 && hour() < 13.5) || (hour() >= 18 && hour() < 20.5);
 const gap = () => (isNight() ? 36 + pick(15) : isBusy() ? 17 + pick(3) : 21 + pick(7));
 let nightOn = false;
-const nightEl = () => long(film("ngt", "night", Z.night));
+const nightEl = (f) => long(film("ngt", f || (mode === "table" ? "night_t" : "night"), Z.night));
 async function nightCheck(quick) {
 const want = isNight();
 if (want === nightOn) {
@@ -887,6 +887,13 @@ function pPart(id, s) {                          // a part for a request, noted 
 pSent[id] = s;
 return s;
 }
+let dlFile = "dl1";
+function dlWire(x, y, file) {
+dlFile = file;
+return '{"id":"pl","type":"animation","path":"animations/' + file + '.anim","x":' + x + ',"y":' + y +
+',"align":"top_left","loop":false,"section":"default","timeout":' + LOOP_T + ',"z_index":' + (Z.plate + 1) + "}";
+}
+const dlRest = () => dlWire(OFF, 1, dlFile);
 function beltParts(all) {
 const want = {}, parts = [];
 for (let i = 0; i < plates.length; i++) {
@@ -897,6 +904,16 @@ for (let i = 0; i < PIDS.length; i++) {
 const s = want[PIDS[i]] || restWire(PIDS[i]);
 if (all || pSent[PIDS[i]] !== s) parts.push(pPart(PIDS[i], s));
 }
+let lit = null, ld = 99;                       // the plate in the lamp's light, if one is near it
+for (let i = 0; i < plates.length; i++) {
+const d = Math.abs(colOf(plates[i]) - SPOT);
+if (d <= 4 && d < ld) {
+lit = plates[i];
+ld = d;
+}
+}
+const ls = lit ? dlWire(colOf(lit), 1, ld <= 2 ? "dl2" : "dl1") : dlRest();
+if (all || pSent.pl !== ls) parts.push(pPart("pl", ls));
 return parts;
 }
 async function beltTick(all) {
@@ -906,6 +923,7 @@ if (parts.length) {
 const a = Date.now();
 if (!(await post(parts))) {                    // refused: nothing is taken for granted, the next step says all of it again
 for (let i = 0; i < PIDS.length; i++) pSent[PIDS[i]] = "";
+pSent.pl = "";
 }
 if (TR) {                                      // the measuring build: what a belt step costs, a line every half minute
 const d = Date.now() - a;
@@ -975,6 +993,7 @@ for (let i = 0; i < steps.length; i++) await steps[i]();
 function platesAway() {                          // all six plate elements off the screen (your table, the ceremony)
 const parts = [];
 for (let i = 0; i < PIDS.length; i++) parts.push(pPart(PIDS[i], restWire(PIDS[i])));
+parts.push(pPart("pl", dlRest()));
 return parts;
 }
 let cur = null, bites = 0, plAt = 0;
@@ -1035,14 +1054,14 @@ cur = { k: best.k, id: best.id };
 bites = 0;
 pv.lines = [];
 plates.splice(plates.indexOf(best), 1);
-await post([pPart(cur.id, plateWire(cur, SPOT, 0))]);
+await post([pPart(cur.id, plateWire(cur, SPOT, 0)), pPart("pl", dlWire(SPOT, 0, "dl2"))]);
 await sleep(110);
-const vin = play("veil_in", Z.veil, 0, 0, true), rise = play("rise", Z.veil + 10, undefined, undefined, true);
-await post([vin.part, rise.part, pPart(cur.id, restWire(cur.id))]);     // (its element on the belt: off-screen, free again)
+const vin = play("veil_in", Z.veil, 0, 0, true), up = play("u" + cur.k, Z.veil + 10, undefined, undefined, true);
+await post([vin.part, up.part, pPart(cur.id, restWire(cur.id)), pPart("pl", dlRest())]);     // (its element on the belt: off-screen, free again)
 freeIds.push(cur.id);
-await sleep(ms("rise") + 150);
+await sleep(ms("u" + cur.k) + 150);
 await post([sc(vGlow()), sc(vPlate(0)), sc(vItem(0, true)), sc(vDome()), sc(vVeil()), vin.off()]);
-await post([play("settle", Z.veil + 11).part, rise.off()]);
+await post([up.off()]);
 const t1 = Date.now();
 await post([sc(vItem(1, false)), sc(vItem(2, false))]);     // the two bitten states: their pictures now, off-screen (a bite only moves them)
 await sleep(ms("settle") + 300 - (Date.now() - t1));        // the light thins away; a breath, the plate under its dome
@@ -1063,8 +1082,10 @@ hints = 0;
 async function bite() {
 bites++;
 const it = D.items[cur.k], n = bites;
-if (n < 3) {
-await post([sc(vItem(n, true))].concat(scOff(["v_i" + (n - 1)]), [play("crumb", Z.veil + 6, 2 + it.e[n - 1] - 6, 1).part]));
+if (n < 3) {                                   // (the plate gives a row under the bite and comes back: one small request more)
+await post([sc(vItem(n, true, 1)), sc(vPlate(1))].concat(scOff(["v_i" + (n - 1)]), [play("cr" + cur.k, Z.veil + 6, 2 + it.e[n - 1] - D.crx, 0).part]));
+await sleep(90);
+await post([sc(vItem(n, true)), sc(vPlate(0))]);
 return;
 }
 newDay();
@@ -1077,8 +1098,11 @@ st.met = setBit(st.met, cur.k);
 st.all++;
 st.today++;
 addPlate(it.t);
-pv.lines = [["v_t1", "MM!", 0, GOLD], ["v_t2", fresh ? "NEW " + count(st.met) + "/" + N : st.today + " TODAY", 7, fresh ? GOLD : DIMC]];
-await post(scOff(["v_i2"]).concat([play("crumb", Z.veil + 6, 2, 1).part], lineParts(pv.lines), [play("yum", Z.veil + 9).part]));
+pv.lines = [["v_t2", fresh ? "NEW " + count(st.met) + "/" + N : st.today + " TODAY", 7, fresh ? GOLD : CREAM]];
+const mm = play("mm", Z.veil + 9, undefined, undefined, true);
+await post(scOff(["v_i2"]).concat([mm.part], scOff(["v_t1"]), [sc(vPlate(1)), play("cr" + cur.k, Z.veil + 6, 14 - D.crx, 0).part], lineParts(pv.lines)));
+await sleep(90);
+await post([sc(vPlate(0))]);
 const beat = Date.now();
 await save();                                    // now the picture stands still: the one moment to write, and waited for
 await beltCatch();                               // and the belt, still in the dark, is put where it is by now
@@ -1086,7 +1110,7 @@ await sleep((fresh ? 1500 : 1000) - (Date.now() - beat));
 const off = scOff();
 await post([play("dn" + it.t, Z.veil + 13, 1, 11).part, off[0], play("veil_out", Z.veil + 12, 0, 0).part].concat(off.slice(1, 6)));
 const swept = Date.now();
-if (off.length > 6) await post(off.slice(6));
+await post(off.slice(6).concat([mm.off()]));    // (and MM!'s film, back to rest)
 await sleep(Math.max(ms("veil_out"), 350) + 60 - (Date.now() - swept));
 beltGo();
 mode = "belt";
@@ -1247,7 +1271,7 @@ mode = "table";
 hints = 0;
 refill();
 const pan = play("pan_dn", Z.pan, 0, 0, true);
-await post([pan.part]);                                            // the view goes down; the table is still dark
+await send([pan.part].concat(nightOn ? [nightEl("night_dn")] : []));     // the view goes down; the table is still dark
 await sleep(ms("pan_dn") + 140);
 await postAll(park(["bar", "blt", "rst"]).concat(platesAway()), 8);   // under the film, which stands: the bar goes ...
 await showTable();                                                 // ... and the table is laid
@@ -1264,7 +1288,7 @@ if (dirty) await save();                         // the dim table stands still: 
 await postAll(park(TABLE_IDS), 8);
 await barUp();
 const pan = play("pan_up", Z.pan + 2, 0, 0, true);
-await post([pan.part, lamp.off()]);
+await send([pan.part, lamp.off()].concat(nightOn ? [nightEl("night_up")] : []));
 await sleep(ms("pan_up") + 120);
 beltAt = Math.max(beltAt, Date.now() - 20000);                     // (the belt ran on meanwhile, but not for hours)
 await beltCatch();
