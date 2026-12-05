@@ -1,7 +1,7 @@
 {
   "name": "chop_chop",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Chop Chop on the BUSY Bar: cut the food into even pieces before the time runs out.",
   "author": "Dennis Zhang",
   "license": "MIT",
