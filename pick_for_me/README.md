@@ -1,6 +1,6 @@
 # Pick For Me
 
-Cannot decide? A reel picks for you. Choose a list, spin, and the reel slows down in three clicks and lands on one answer in large letters.
+Cannot decide? A reel picks for you. Choose a list, spin, and the list's words roll down a dark drum, slow down and land on one answer in large letters.
 
 ![Pick For Me on the BUSY Bar: 10 screens, each 72 x 16 pixels, shown six times as large](preview.png)
 
@@ -8,8 +8,8 @@ Cannot decide? A reel picks for you. Choose a list, spin, and the reel slows dow
 
 ## What you see
 
-- The reel: a wide drum that shows the name of the list, with the list's icon beside it.
-- A spin: the reel blurs, two options click past, and the third stays. That is the answer, in the largest letters that fit, with a short flash of light.
+- The reel: a dark drum under a warm light that shows the name of the list, with the list's icon beside it.
+- A spin: the list's words blur past, slow down, run a little past their place and spring back. The one that stays is the answer, in the largest letters that fit, in its own colour with a soft light round it and one sweep of light.
 - Eight lists: Eat, Drink, Wear, Move, Watch, Go, Yes / No, and My list with options of your own.
 - Wear answers with a colour and shows a shirt in that colour beside the word.
 - Yes / No answers YES or NO with even chances and, once in a while, ASK AGAIN.
