@@ -10,7 +10,7 @@ The app has to be told what is playing: by Vinyl for Mac, a small program for yo
 
 ## What you see
 
-- **The turntable**: every album gets one of twelve records, always the same one. The arm comes down when the music starts and lifts when it pauses.
+- **The turntable**: every album gets one of 23 records (clear, marbled, gold, splatter...), always the same one. The arm comes down when the music starts and lifts when it pauses.
 - **Lyrics**: two rows that take turns: the bright one is being sung, the dim one comes next.
 - **Song info**: title, artist and album, one at a time; long names scroll up.
 - **Waves**: a ribbon of light in the record's colours (it does not hear the music).
