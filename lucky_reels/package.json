@@ -1,7 +1,7 @@
 {
   "name": "lucky_reels",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A three-reel slot machine with play coins on the BUSY Bar: spin, set the bet, hit the jackpot. No real money.",
   "author": "Dennis Zhang",
   "license": "MIT",
