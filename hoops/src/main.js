@@ -258,6 +258,51 @@ function image(id, path, x, y, z, w) {
     _solid: w !== undefined };
 }
 
+// A time of day, a player's number: in our own digits (D.sd, the scores' digits: bold, upright, seven rows, the 1
+// three columns wide; 12/05: they were the bar's bold digits, whose 0 is slashed and whose 2 slants, next to our
+// upright scores). ":" is two dots of 2 x 2 (rows 1-2 and 4-5). One dark column between two. Tone as the scores'
+// ("w" white to a warm white). y = the top row.
+const digitsMade = new Map();
+
+function digitsWide(s) {
+  let w = s.length - 1;
+  for (let i = 0; i < s.length; i++) w += s[i] === ":" ? 2 : D.sd.w[s.charCodeAt(i) - 48] || 5;
+  return w;
+}
+
+function digitsEl(id, s, x, y, tone, z) {
+  const key = s + tone;
+  let data = digitsMade.get(key);
+  if (!data) {
+    const lines = ["", "", "", "", "", "", ""], keys = "abcdefg";
+    for (let i = 0; i < s.length; i++) {
+      const d = s.charCodeAt(i) - 48, colon = s[i] === ":";
+      const w = colon ? 2 : D.sd.w[d], rows = colon ? [0, 3, 3, 0, 3, 3, 0] : D.sd.r[d];
+      for (let r = 0; r < 7; r++) {
+        for (let k = w - 1; k >= 0; k--) lines[r] += rows[r] >> k & 1 ? keys[r] : ".";
+        if (i < s.length - 1) lines[r] += ".";
+      }
+    }
+    data = "! XPM2\n" + lines[0].length + " 7 8 1\n. c none\n";
+    for (let r = 0; r < 7; r++) data += keys[r] + " c " + D.sd.t[tone][r] + "\n";
+    data += lines.join("\n");
+    if (digitsMade.size > 16) digitsMade.clear();
+    digitsMade.set(key, data);
+  }
+  return { id: id, type: "xpmbitmap", x: x, y: y, align: "top_left", timeout: T, z_index: z === undefined ? 4 : z, data: data };
+}
+
+/** A kick-off / tip-off time ("7:30", "PM") centred on the screen: hours, colon and minutes as three pictures apart
+ *  (so that the light of a page change passes between them, ids p + "m2" / "mc" / "mm"), the digits on rows y to
+ *  y + 6, and AM / PM after them in the small letters, faint, on the digits' bottom five rows (p + "m3"). */
+function clockEls(p, hour, ampm, y, faint) {
+  const hh = hour.split(":")[0], mm = hour.split(":")[1];
+  const hw = digitsWide(hour), x0 = 36 - ((hw + 2 + smallWidth(ampm)) >> 1);
+  const cx = x0 + digitsWide(hh) + 1;
+  return [digitsEl(p + "m2", hh, x0, y, "w"), digitsEl(p + "mc", ":", cx, y, "w"), digitsEl(p + "mm", mm, cx + 3, y, "w"),
+    text(p + "m3", ampm, "small", x0 + hw + 2, y, faint)];
+}
+
 /** The columns an element covers: [first, last]. */
 function span(el) {
   let w = el._w;
@@ -1165,7 +1210,8 @@ const LOADPAGE = { id: "load", kind: "load", state: "pre", away: "", home: "", s
 function loadEls(p) {
   // the app's name in bold, a slow light crossing it every 1.8 s (animations/name.anim; 12/04: the name in faint
   // small letters, then LOADING in grey - two pages, like a placeholder)
-  const els = [{ id: p + "e", type: "animation", path: "animations/name.anim", x: 36 - (D.nameW >> 1), y: 1, align: "top_left",
+  // (rows 0-8: 12/05 one row up, so that a dark row is left between the tails of p, g, y and the count under it)
+  const els = [{ id: p + "e", type: "animation", path: "animations/name.anim", x: 36 - (D.nameW >> 1), y: 0, align: "top_left",
     loop: true, section: "default", timeout: STILL, z_index: 3, _w: D.nameW }];
   if (roundUntil && todayIds.length) {
     let n = 0;
@@ -1847,7 +1893,9 @@ function middleOf(els, p, g) {
     return;
   }
   if (/DELAY|SUSPEND/.test(g.status)) {
-    els.push(text(p + "m1", "Delay", "small", 36, 4, WARN, "top_mid"));
+    // "Delay" over the quarter, as the football strip has it (12/05: alone on the scores' rows it left one dark column to a
+    // score of two digits, "54Delay61")
+    els.push(text(p + "m1", "Delay", "small", 36, 0, WARN, "top_mid"), text(p + "m2", periodName(g), "small", 36, 7, SOFT, "top_mid"));
     return;
   }
   // what the middle says for five seconds; then, three seconds each, what there is to add: a run that is on (not
@@ -1996,7 +2044,7 @@ function gameEls(g, p) {
   cap(els, p + "ta", g.away, "a", !loseA);
   cap(els, p + "th", g.home, "h", !loseH);
   if (off(g)) {                                  // postponed, cancelled
-    els.push(text(p + "m1", /CANCEL/.test(g.status) ? "Cancelled" : "Postponed", "small", 36, 2, SOFT, "top_mid"));
+    els.push(text(p + "m1", /CANCEL/.test(g.status) ? "Cancelled" : "Postponed", "small", 36, 4, SOFT, "top_mid"));      // rows 6-10: on the scores' middle, as the football strip
     return els;
   }
   if (soon(g)) {
@@ -2032,14 +2080,8 @@ function gameEls(g, p) {
       lt.getUTCDate() === today.getUTCDate();
     const hour = (lt.getUTCHours() % 12 || 12) + ":" + pad2(lt.getUTCMinutes());
     const ampm = lt.getUTCHours() < 12 ? "AM" : "PM";
-    const hw = textWidth(hour, "bold");
-    const x0 = 36 - ((hw + 2 + smallWidth(ampm)) >> 1);
-    const hh = hour.split(":")[0];
-    const cx = x0 + textWidth(hh, "bold") + 1;
-    els.push(text(p + "m2", hh, "bold", x0, -1, WHITE), text(p + "mc", ":", "bold", cx, -1, WHITE),
-      text(p + "mm", hour.split(":")[1], "bold", cx + 2, -1, WHITE), text(p + "m3", ampm, "small", x0 + hw + 2, 1, FAINT),
-      text(p + "m1", same ? "Today" : DAYS[lt.getUTCDay()], "small", 36, 7, SOFT, "top_mid"));
-    return els;
+    // (the time in our own digits, as the scores: clockEls; 12/05: the bar's bold ones before)
+    return els.concat(clockEls(p, hour, ampm, 1, FAINT), [text(p + "m1", same ? "Today" : DAYS[lt.getUTCDay()], "small", 36, 7, SOFT, "top_mid")]);
   }
   const tight = g.as >= 100 || g.hs >= 100;
   els.push(score(p + "sa", g.as, 0, loseA ? "d" : "w", tight), score(p + "sh", g.hs, 1, loseH ? "d" : "w", tight));

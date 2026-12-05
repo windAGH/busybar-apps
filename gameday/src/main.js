@@ -160,6 +160,40 @@ function image(id, path, x, y, z, w) {
 return { id: id, type: "image", path: path, x: x, y: y, align: "top_left", timeout: STILL, z_index: z, _w: w,
 _solid: w !== undefined };
 }
+const digitsMade = new Map();
+function digitsWide(s) {
+let w = s.length - 1;
+for (let i = 0; i < s.length; i++) w += s[i] === ":" ? 2 : D.sd.w[s.charCodeAt(i) - 48] || 5;
+return w;
+}
+function digitsEl(id, s, x, y, tone, z) {
+const key = s + tone;
+let data = digitsMade.get(key);
+if (!data) {
+const lines = ["", "", "", "", "", "", ""], keys = "abcdefg";
+for (let i = 0; i < s.length; i++) {
+const d = s.charCodeAt(i) - 48, colon = s[i] === ":";
+const w = colon ? 2 : D.sd.w[d], rows = colon ? [0, 3, 3, 0, 3, 3, 0] : D.sd.r[d];
+for (let r = 0; r < 7; r++) {
+for (let k = w - 1; k >= 0; k--) lines[r] += rows[r] >> k & 1 ? keys[r] : ".";
+if (i < s.length - 1) lines[r] += ".";
+}
+}
+data = "! XPM2\n" + lines[0].length + " 7 8 1\n. c none\n";
+for (let r = 0; r < 7; r++) data += keys[r] + " c " + D.sd.t[tone][r] + "\n";
+data += lines.join("\n");
+if (digitsMade.size > 16) digitsMade.clear();
+digitsMade.set(key, data);
+}
+return { id: id, type: "xpmbitmap", x: x, y: y, align: "top_left", timeout: T, z_index: z === undefined ? 4 : z, data: data };
+}
+function clockEls(p, hour, ampm, y, faint) {
+const hh = hour.split(":")[0], mm = hour.split(":")[1];
+const hw = digitsWide(hour), x0 = 36 - ((hw + 2 + smallWidth(ampm)) >> 1);
+const cx = x0 + digitsWide(hh) + 1;
+return [digitsEl(p + "m2", hh, x0, y, "w"), digitsEl(p + "mc", ":", cx, y, "w"), digitsEl(p + "mm", mm, cx + 3, y, "w"),
+text(p + "m3", ampm, "small", x0 + hw + 2, y, faint)];
+}
 function span(el) {
 let w = el._w;
 if (w === undefined) {
@@ -1275,7 +1309,7 @@ else if (!mineToCome() && (firstOn() || !bandOpen())) startDone = true;
 return startDone;
 }
 function loadEls(p) {
-const els = [{ id: p + "e", type: "animation", path: "animations/name.anim", x: 36 - (D.nameW >> 1), y: 1, align: "top_left",
+const els = [{ id: p + "e", type: "animation", path: "animations/name.anim", x: 36 - (D.nameW >> 1), y: 0, align: "top_left",
 loop: true, section: "default", timeout: STILL, z_index: 3, _w: D.nameW }];
 if (roundUntil && gameIds.length) {
 let n = 0;
@@ -1521,7 +1555,7 @@ const els = [];
 cap(els, p + "ta", g.away, "a", !loseA, !on);
 cap(els, p + "th", g.home, "h", !loseH, !on);
 if (off(g)) {                                  // postponed, cancelled: the two teams and the word, no score
-els.push(text(p + "m1", /CANCEL/.test(g.status) ? "Cancelled" : "Postponed", "small", 36, 5, SOFT, "top_mid"));
+els.push(text(p + "m1", /CANCEL/.test(g.status) ? "Cancelled" : "Postponed", "small", 36, 4, SOFT, "top_mid"));   // rows 6-10
 return els;
 }
 if (soon(g)) {
@@ -1532,7 +1566,7 @@ if (left > 0) {
 els.push(text(p + "m1", "Kick", "small", 36, -1, LIVE, "top_mid"),
 text(p + "m2", Math.floor(left / 60) + ":" + pad2(left % 60), "small", 36, 6, hot || WHITE, "top_mid"));
 } else {
-els.push(text(p + "m1", "Soon", "small", 36, 2, LIVE, "top_mid"));     // due, and the feed has not started it yet
+els.push(text(p + "m1", "Soon", "small", 36, 4, LIVE, "top_mid"));     // due, and the feed has not started it yet
 }
 const room = rooms(g);
 els.push(scoreEl(p + "sa", "0", centred(5, room[0], true), 5, "d"),
@@ -1560,21 +1594,15 @@ if (ra_ && rh_ && wa <= ra[1] - ra[0] + 1 && wh <= rh[1] - rh[0] + 1) {
 els.push(text(p + "ra", ra_, "small", centred(wa, ra, true), -1, g.rank_a ? SOFT : FAINT),
 text(p + "rh", rh_, "small", centred(wh, rh, false), -1, g.rank_h ? SOFT : FAINT));
 }
-const hw = textWidth(hour, "bold");
-const x0 = 36 - ((hw + 2 + smallWidth(ampm)) >> 1);
-const hh = hour.split(":")[0];                // hours, colon and minutes apart, so the light of a page change
-const cx = x0 + textWidth(hh, "bold") + 1;    // passes between them
-els.push(text(p + "m1", day, "small", 36, -1, SOFT, "top_mid"), text(p + "m2", hh, "bold", x0, 6, WHITE),
-text(p + "mc", ":", "bold", cx, 6, WHITE), text(p + "mm", hour.split(":")[1], "bold", cx + 2, 6, WHITE),
-text(p + "m3", ampm, "small", x0 + hw + 2, 8, FAINT));
-return els;
+return els.concat([text(p + "m1", day, "small", 36, -1, SOFT, "top_mid")], clockEls(p, hour, ampm, 8, FAINT));
 }
-const y = over ? 6 : 3;                        // live: rows 5-11, so that the timeout marks (row 3) and the digits
+const y = 3;                                   // rows 5-11, so that the timeout marks (row 3) and the digits together
 const room = rooms(g);
 els.push(scoreEl(p + "sa", String(g.as), centred(digitsWidth(String(g.as)), room[0], true), y + 2, loseA ? "d" : "w"),
 scoreEl(p + "sh", String(g.hs), centred(digitsWidth(String(g.hs)), room[1], false), y + 2, loseH ? "d" : "w"));
 if (over) {
-els.push(text(p + "m1", g.period > 4 ? "Final/" + otName(g.period) : "Final", "small", 36, -1, SOFT, "top_mid"));
+els.push(text(p + "m1", "Final", "small", 36, -1, SOFT, "top_mid"));
+if (g.period > 4) els.push(text(p + "m2", otName(g.period), "small", 36, 6, FAINT, "top_mid"));
 return els;
 }
 if (isHalf(g)) {
@@ -1588,7 +1616,7 @@ section: "n" + Math.max(1, Math.min(32, Math.ceil(32 * left / HALFTIME_MS))), ti
 text(p + "m1", "Half", "small", 36, -1, LIVE, "top_mid"),
 text(p + "m2", Math.floor(sec / 60) + ":" + pad2(sec % 60), "small", 36, 6, SOFT, "top_mid"));
 } else {
-els.push(text(p + "m1", "Half", "small", 36, 2, LIVE, "top_mid"));
+els.push(text(p + "m1", "Half", "small", 36, 4, LIVE, "top_mid"));
 }
 return els;
 }
@@ -1660,19 +1688,23 @@ color: colour, timeout: T, z_index: SIGN_Z + up + 7 });
 };
 let room = 66, edge = right ? 67 : 4;    // columns for the writing; where it starts (or, on the right, ends)
 if (who.num) {
-const w = textWidth(who.num, "bold"), x0 = right ? 64 - w : 2;
+const w = digitsWide(who.num), x0 = right ? 64 - w : 2;
 words.push({ id: "zz_s1", type: "rectangle", x: x0, y: 2, width: w + 6, height: 11, radius: 3, fill: "solid",
 fill_colors: [shade], border_width: 0, timeout: T, z_index: SIGN_Z + up + 5 });
-put("zz_s2", who.num, "bold", x0 + 3, 2, WHITE);
+words.push(digitsEl("zz_s2", who.num, x0 + 3, 4, "w", SIGN_Z + up + 7));
 edge = right ? x0 - 5 : w + 12;
-room = right ? edge - 2 : 70 - edge;
+room = right ? edge : 70 - edge;
 }
 const full = who.first ? who.first + ". " + who.name : who.name, mid = !who.num;
 if (mid) {
 edge = 36;
 room = 66;
 }
-const align = mid ? "top_mid" : right ? "top_right" : "top_left", what = who.what || SIGN_WORD[kind];
+const align = mid ? "top_mid" : right ? "top_right" : "top_left";
+let what = who.what || SIGN_WORD[kind];
+if (smallWidth(what) > room) what = what.replace(/ RETURN$/, " RET");
+while (what.indexOf(" ") > 0 && smallWidth(what) > room) what = what.slice(0, what.lastIndexOf(" "));
+while (what.length > 1 && smallWidth(what) > room) what = what.slice(0, -1);
 const tight = who.first ? who.first + "." + who.name : who.name;
 if (textWidth(tight, "bold") <= room && smallWidth(what) <= room) {
 put("zz_s3", tight, "bold", edge, -1, WHITE, align);            // rows 1-7, and under it rows 9-13
