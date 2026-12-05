@@ -8,7 +8,7 @@
 // (the week's games read one small request at a time, one game as a strip, the carousel, the controls, the
 // big-play signs, the season's end), then the settings and the start.
 
-const D = {"app":"io.github.windagh.gameday","team":{"ARI":"#D0103A","ATL":"#E0183C","BAL":"#7A4BD6","BUF":"#2460E8","CAR":"#10A0EA","CHI":"#FA5A12","CIN":"#FB4F14","CLE":"#FF5014","DAL":"#C4D0DE","DEN":"#FB4F14","DET":"#1E90E0","GB":"#FFB612","HOU":"#E21030","IND":"#2A66E8","JAX":"#1AA8A4","KC":"#E8162F","LAC":"#1C9BF0","LAR":"#3565F0","LV":"#C8CDD2","MIA":"#08B8BA","MIN":"#7A45D8","NE":"#D81432","NO":"#D3BC8D","NYG":"#3358DC","NYJ":"#20B06C","PHI":"#14907A","PIT":"#FFB612","SEA":"#69C828","SF":"#DC1C24","TB":"#DA1616","TEN":"#4B92DB","WSH":"#B82642","AFC":"#D81E2E","NFC":"#2452C4"},"tall":{"w":{"A":[2046,33,33,2046],"B":[2047,1057,1057,990],"C":[1022,1025,1025,1025],"D":[2047,1025,1025,1022],"E":[2047,1057,1057,1025],"F":[2047,33,33,1],"G":[1022,1025,1057,2017],"H":[2047,32,32,2047],"I":[1025,2047,1025],"J":[768,1024,1025,1023],"K":[2047,32,216,1799],"L":[2047,1024,1024,1024],"M":[2047,6,56,6,2047],"N":[2047,30,224,2047],"O":[1022,1025,1025,1022],"P":[2047,33,33,30],"Q":[1022,1025,769,1278],"R":[2047,33,225,1822],"S":[1054,1057,1057,961],"T":[1,2047,1],"U":[1023,1024,1024,1023],"V":[31,992,1024,992,31],"W":[2047,768,224,768,2047],"X":[1799,248,248,1799],"Y":[31,2016,31],"Z":[1793,1249,1049,1031]},"n":{"A":[2046,33,2046],"B":[2047,1057,990],"C":[1022,1025,1025],"D":[2047,1025,1022],"E":[2047,1057,1025],"F":[2047,33,1],"G":[1022,1025,2017],"H":[2047,32,2047],"I":[2047],"J":[768,1024,1023],"K":[2047,32,2015],"L":[2047,1024,1024],"M":[2047,30,2047],"N":[2047,1,2046],"O":[1022,1025,1022],"P":[2047,33,30],"Q":[1022,1793,2046],"R":[2047,33,2014],"S":[1054,1057,961],"T":[1,2047,1],"U":[2047,1024,2047],"V":[255,1792,255],"W":[2047,960,2047],"X":[1799,248,1799],"Y":[31,2016,31],"Z":[1793,1249,1055]}},"logo":{"ARI":[14,13,0,0],"ATL":[14,13,0,0],"BAL":[14,14,0,0],"BUF":[14,14,0,0],"CAR":[14,14,0,0],"CHI":[14,13,0,0],"CIN":[14,13,0,0],"CLE":[14,14,0,0],"DAL":[12,14,1,1],"DEN":[14,14,0,0],"DET":[14,13,0,0],"GB":[14,9,0,0],"HOU":[13,14,1,1],"IND":[12,13,1,1],"JAX":[14,14,0,0],"KC":[14,9,0,0],"LAC":[14,14,0,0],"LAR":[14,14,0,0],"LV":[12,10,1,1],"MIA":[14,14,0,0],"MIN":[14,14,0,0],"NE":[14,9,0,0],"NO":[13,9,0,1],"NYG":[14,13,0,0],"NYJ":[14,13,0,0],"PHI":[14,13,0,0],"PIT":[12,12,1,1],"SEA":[14,14,0,0],"SF":[14,9,0,0],"TB":[14,8,0,0],"TEN":[12,13,1,1],"WSH":[14,14,0,0],"AFC":[14,14,0,0],"NFC":[14,14,0,0],"XXX":[14,0]},"name":"Gameday","card":300,"roll":150,"swap":733,"sign":{"td":1300,"fg":1300,"safety":1300,"two":1300,"int":1300,"fumble":1300,"sack":1300,"who":2200,"kick":1400,"final":1300,"ot":1300},"plate":{"ARI":"#D0103A","ATL":"#E0183C","BAL":"#7A4BD6","BUF":"#2460E8","CAR":"#0557A3","CHI":"#AE2306","CIN":"#AF1B07","CLE":"#B21B07","DAL":"#888E9B","DEN":"#AF1B07","DET":"#0F4F9C","GB":"#B26506","HOU":"#E21030","IND":"#2A66E8","JAX":"#0E6A75","KC":"#E8162F","LAC":"#0D54A7","LAR":"#3565F0","LV":"#30333A","MIA":"#006E82","MIN":"#7A45D8","NE":"#D81432","NO":"#937B60","NYG":"#3358DC","NYJ":"#127B58","PHI":"#0A6461","PIT":"#B26506","SEA":"#368C17","SF":"#DC1C24","TB":"#DA1616","TEN":"#305599","WSH":"#B82642","AFC":"#D81E2E","NFC":"#2452C4"},"shade":{"ARI":"#58002B","ATL":"#5F032C","BAL":"#281B5B","BUF":"#090C62","CAR":"#001245","CHI":"#4A0007","CIN":"#4A000B","CLE":"#4B000B","DAL":"#393942","DEN":"#4A000B","DET":"#020E42","GB":"#4B1600","HOU":"#600028","IND":"#0B1062","JAX":"#022032","KC":"#620227","LAC":"#000E47","LAR":"#111066","LV":"#141419","MIA":"#002037","MIN":"#26185C","NE":"#5C0227","NO":"#3E2D27","NYG":"#13105D","NYJ":"#043431","PHI":"#01212A","PIT":"#4B1600","SEA":"#063B06","SF":"#5D0520","TB":"#5C031A","TEN":"#111541","WSH":"#4E0B2A","AFC":"#5C0624","NFC":"#0A0C53"},"ink":{"ARI":"#EE2551","ATL":"#E82B4D","BAL":"#7A4BD6","BUF":"#2B65E9","CAR":"#23ABF0","CHI":"#FA5F19","CIN":"#FB5218","CLE":"#FF5014","DAL":"#C4D0DE","DEN":"#FB5218","DET":"#3099E3","GB":"#FFB714","HOU":"#EF2443","IND":"#2B67E8","JAX":"#34E0DB","KC":"#EB2940","LAC":"#239EF0","LAR":"#3565F0","LV":"#C8CDD2","MIA":"#1EF3F5","MIN":"#7A45D8","NE":"#EB2846","NO":"#D3BC8D","NYG":"#375BDD","NYJ":"#38DB8E","PHI":"#31E2C3","PIT":"#FFB714","SEA":"#7BD83C","SF":"#E52F36","TB":"#E92A2A","TEN":"#4B92DB","WSH":"#D73D5A","AFC":"#E23140","NFC":"#3967DB"},"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4},"smallGap":1,"xl":{"0":7,"1":4,"2":7,"3":7,"4":7,"5":7,"6":7,"7":7,"8":7,"9":7},"bold":{"0":6,"1":6,"2":6,"3":6,"4":6,"5":6,"6":6,"7":6,"8":6,"9":6},"normal":{"0":5,"1":5,"2":5,"3":5,"4":5,"5":5,"6":5,"7":5,"8":5,"9":5}};
+const D = {"app":"io.github.windagh.gameday","team":{"ARI":"#D0103A","ATL":"#E0183C","BAL":"#7A4BD6","BUF":"#2460E8","CAR":"#10A0EA","CHI":"#FA5A12","CIN":"#FB4F14","CLE":"#FF5014","DAL":"#C4D0DE","DEN":"#FB4F14","DET":"#1E90E0","GB":"#FFB612","HOU":"#E21030","IND":"#2A66E8","JAX":"#1AA8A4","KC":"#E8162F","LAC":"#1C9BF0","LAR":"#3565F0","LV":"#C8CDD2","MIA":"#08B8BA","MIN":"#7A45D8","NE":"#D81432","NO":"#D3BC8D","NYG":"#3358DC","NYJ":"#20B06C","PHI":"#14907A","PIT":"#FFB612","SEA":"#69C828","SF":"#DC1C24","TB":"#DA1616","TEN":"#4B92DB","WSH":"#B82642","AFC":"#D81E2E","NFC":"#2452C4"},"tall":{"w":{"A":[2046,33,33,2046],"B":[2047,1057,1057,990],"C":[1022,1025,1025,1025],"D":[2047,1025,1025,1022],"E":[2047,1057,1057,1025],"F":[2047,33,33,1],"G":[1022,1025,1057,2017],"H":[2047,32,32,2047],"I":[1025,2047,1025],"J":[768,1024,1025,1023],"K":[2047,32,216,1799],"L":[2047,1024,1024,1024],"M":[2047,6,56,6,2047],"N":[2047,30,224,2047],"O":[1022,1025,1025,1022],"P":[2047,33,33,30],"Q":[1022,1025,769,1278],"R":[2047,33,225,1822],"S":[1054,1057,1057,961],"T":[1,2047,1],"U":[1023,1024,1024,1023],"V":[31,992,1024,992,31],"W":[2047,768,224,768,2047],"X":[1799,248,248,1799],"Y":[31,2016,31],"Z":[1793,1249,1049,1031]},"n":{"A":[2046,33,2046],"B":[2047,1057,990],"C":[1022,1025,1025],"D":[2047,1025,1022],"E":[2047,1057,1025],"F":[2047,33,1],"G":[1022,1025,2017],"H":[2047,32,2047],"I":[2047],"J":[768,1024,1023],"K":[2047,32,2015],"L":[2047,1024,1024],"M":[2047,30,2047],"N":[2047,1,2046],"O":[1022,1025,1022],"P":[2047,33,30],"Q":[1022,1793,2046],"R":[2047,33,2014],"S":[1054,1057,961],"T":[1,2047,1],"U":[2047,1024,2047],"V":[255,1792,255],"W":[2047,960,2047],"X":[1799,248,1799],"Y":[31,2016,31],"Z":[1793,1249,1055]}},"logo":{"ARI":[14,13,0,0],"ATL":[14,13,0,0],"BAL":[14,14,0,0],"BUF":[14,14,0,0],"CAR":[14,14,0,0],"CHI":[14,13,0,0],"CIN":[14,13,0,0],"CLE":[14,14,0,0],"DAL":[12,14,1,1],"DEN":[14,14,0,0],"DET":[14,13,0,0],"GB":[14,9,0,0],"HOU":[13,14,1,1],"IND":[12,13,1,1],"JAX":[14,14,0,0],"KC":[14,9,0,0],"LAC":[14,14,0,0],"LAR":[14,14,0,0],"LV":[12,10,1,1],"MIA":[14,14,0,0],"MIN":[14,14,0,0],"NE":[14,9,0,0],"NO":[13,9,0,1],"NYG":[14,13,0,0],"NYJ":[14,13,0,0],"PHI":[14,13,0,0],"PIT":[12,12,1,1],"SEA":[14,14,0,0],"SF":[14,9,0,0],"TB":[14,8,0,0],"TEN":[12,13,1,1],"WSH":[14,14,0,0],"AFC":[14,14,0,0],"NFC":[14,14,0,0],"XXX":[14,0]},"name":"Gameday","card":300,"roll":150,"nameW":44,"swap":733,"sign":{"td":1300,"fg":1300,"safety":1300,"two":1300,"int":1300,"fumble":1300,"sack":1300,"who":2200,"kick":1400,"final":1300,"ot":1300},"plate":{"ARI":"#D0103A","ATL":"#E0183C","BAL":"#7A4BD6","BUF":"#2460E8","CAR":"#0557A3","CHI":"#AE2306","CIN":"#AF1B07","CLE":"#B21B07","DAL":"#888E9B","DEN":"#AF1B07","DET":"#0F4F9C","GB":"#B26506","HOU":"#E21030","IND":"#2A66E8","JAX":"#0E6A75","KC":"#E8162F","LAC":"#0D54A7","LAR":"#3565F0","LV":"#30333A","MIA":"#006E82","MIN":"#7A45D8","NE":"#D81432","NO":"#937B60","NYG":"#3358DC","NYJ":"#127B58","PHI":"#0A6461","PIT":"#B26506","SEA":"#368C17","SF":"#DC1C24","TB":"#DA1616","TEN":"#305599","WSH":"#B82642","AFC":"#D81E2E","NFC":"#2452C4"},"shade":{"ARI":"#58002B","ATL":"#5F032C","BAL":"#281B5B","BUF":"#090C62","CAR":"#001245","CHI":"#4A0007","CIN":"#4A000B","CLE":"#4B000B","DAL":"#393942","DEN":"#4A000B","DET":"#020E42","GB":"#4B1600","HOU":"#600028","IND":"#0B1062","JAX":"#022032","KC":"#620227","LAC":"#000E47","LAR":"#111066","LV":"#141419","MIA":"#002037","MIN":"#26185C","NE":"#5C0227","NO":"#3E2D27","NYG":"#13105D","NYJ":"#043431","PHI":"#01212A","PIT":"#4B1600","SEA":"#063B06","SF":"#5D0520","TB":"#5C031A","TEN":"#111541","WSH":"#4E0B2A","AFC":"#5C0624","NFC":"#0A0C53"},"ink":{"ARI":"#EE2551","ATL":"#E82B4D","BAL":"#7A4BD6","BUF":"#2B65E9","CAR":"#23ABF0","CHI":"#FA5F19","CIN":"#FB5218","CLE":"#FF5014","DAL":"#C4D0DE","DEN":"#FB5218","DET":"#3099E3","GB":"#FFB714","HOU":"#EF2443","IND":"#2B67E8","JAX":"#34E0DB","KC":"#EB2940","LAC":"#239EF0","LAR":"#3565F0","LV":"#C8CDD2","MIA":"#1EF3F5","MIN":"#7A45D8","NE":"#EB2846","NO":"#D3BC8D","NYG":"#375BDD","NYJ":"#38DB8E","PHI":"#31E2C3","PIT":"#FFB714","SEA":"#7BD83C","SF":"#E52F36","TB":"#E92A2A","TEN":"#4B92DB","WSH":"#D73D5A","AFC":"#E23140","NFC":"#3967DB"},"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4,"#":5},"smallGap":1,"xl":{"0":7,"1":4,"2":7,"3":7,"4":7,"5":7,"6":7,"7":7,"8":7,"9":7},"bold":{"A":6,"B":6,"C":6,"D":6,"E":5,"F":5,"G":6,"H":6,"I":4,"J":5,"K":6,"L":5,"M":9,"N":7,"O":6,"P":6,"Q":6,"R":6,"S":6,"T":6,"U":6,"V":7,"W":10,"X":6,"Y":6,"Z":6,"0":6,"1":6,"2":6,"3":6,"4":6,"5":6,"6":6,"7":6,"8":6,"9":6,"+":6,"-":3," ":4,"'":1,".":2},"normal":{"0":5,"1":5,"2":5,"3":5,"4":5,"5":5,"6":5,"7":5,"8":5,"9":5},"sd":{"w":[5,3,5,5,5,5,5,5,5,5],"r":[[14,27,27,27,27,27,14],[3,7,3,3,3,3,7],[14,27,3,6,12,24,31],[30,3,3,14,3,3,30],[3,7,11,19,31,3,3],[31,24,30,3,3,27,14],[14,24,24,30,27,27,14],[31,3,3,6,6,12,12],[14,27,27,14,27,27,14],[14,27,27,15,3,3,14]],"t":{"w":["#FFFFFF","#FFFCF7","#FFF7ED","#FFF2E1","#FFEDD5","#FFE8C8","#FFE2BA"],"d":["#6E6E70","#6D6C6C","#6C6A67","#6B6762","#6A645C","#696156","#685E50"],"g":["#FFECA0","#FDE492","#FADA7F","#F7CE6A","#F3C254","#F0B53C","#ECA824"],"l":["#96783A","#927437","#8C6E33","#85682E","#7F6229","#775B24","#70541E"]}}};
 // ===== core.js =====
 const APP = D.app;
 const API = "http://localhost/api/";
@@ -209,6 +209,7 @@ const got = await call("POST", "display/draw",
 if (!got.ok) {
 errs.draw++;
 report("draw", got.status + " " + got.text.slice(0, 80));
+if (got.status !== 400) unsure();
 }
 return got.ok;
 }
@@ -284,6 +285,7 @@ if (ctl.held !== markOn || markOn) await mark();
 if (labelEnd) await unlabel();
 const now = Date.now(), lost = unanswered;
 let batch = [];
+let refused = false;
 const flush = async () => {
 if (batch.length === 0) return;
 const sent = batch;
@@ -293,6 +295,8 @@ const at = Date.now();
 for (let i = 0; i < sent.length; i++) {
 live.set(sent[i].el.id, { s: sent[i].s, t: at, el: sent[i].el });
 }
+} else {
+refused = true;
 }
 };
 for (let i = 0; i < els.length; i++) {
@@ -303,9 +307,10 @@ if (old && old.s === s && now - old.t < 400 * el.timeout) continue;
 batch.push({ el: el, s: s });
 if (batch.length === 4) await flush();       // (four: the pieces of a strip's middle go in one request)
 if (unanswered !== lost) return;             // the bar is not answering: this pass is over, the next one starts afresh
+if (refused) return;                         // the screen is another app's: so is the rest; the next pass sends all
 }
 await flush();
-if (partial || unanswered !== lost) return;
+if (partial || unanswered !== lost || refused) return;
 const keep = new Set();
 for (let i = 0; i < els.length; i++) keep.add(els[i].id);
 const stale = [];
@@ -503,7 +508,7 @@ const BREAK_TOUR = false;           // true: when the game on show goes into a b
 const BREAK_WAIT = 18000;
 const FINAL_STAY = 20000;           // ms the final of the game on show stays before another game takes its place
 const TIMEOUT_MS = 120000;          // how long a timeout usually takes on air; only used for the estimate
-const HALFTIME_MS = 13 * 60000;     // an NFL halftime (the title game's is about twice that); estimate only
+const HALFTIME_MS = (D.halftime || 13) * 60000;     // an NFL halftime (the title game's is about twice that); estimate only
 const SOON_MS = 3600000;            // from this long before kick-off a game counts as "on"
 let downStays = false;              // setting "Down & distance" = always: it keeps its row, clock and quarter take turns
 let teamsAsText = !!D.lettersOnly;  // the two teams as their three letters instead of their logos
@@ -514,9 +519,13 @@ let scoresWanted = true;            // false: the app does not show scores at al
 let onlyMine = false;               // true: only the followed team's game (when it has one this week)
 let mainId = null;                  // Scores app: THE game (the one it stays on)
 let onScreen = null;                // the game on screen
-const LIST_HOSTS = ["https://sports.core.api.espn.com"], LIST_PATH = "/v2/sports/football/leagues/nfl/events?limit=40";
+const LEAGUE = D.league || "nfl", COLLEGE = LEAGUE === "college-football";
+const LIST_HOSTS = ["https://sports.core.api.espn.com"], LIST_PATH = "/v2/sports/football/leagues/" + LEAGUE + "/events?limit=40";
 const GAME_HOSTS = ["https://site.api.espn.com", "https://site.web.api.espn.com"];
-const GAME_PATH = "/apis/site/v2/sports/football/nfl/scoreboard/";
+const GAME_PATH = "/apis/site/v2/sports/football/" + LEAGUE + "/scoreboard/";
+function teamKey(abbr) {
+return COLLEGE ? String((D.teamId || {})[abbr] || "") : abbr.toLowerCase();
+}
 for (let i = 0; i < (D.dead || 0); i++) GAME_HOSTS[i] = LIST_HOSTS[i] = "https://dead" + i + ".espn.invalid";     // test builds
 const STALE_MS = 150000;            // a live game's numbers older than this are shown as not fresh
 callWait = 7000;
@@ -563,7 +572,8 @@ function keepWeek() {
 const st = {};
 for (let i = 0; i < gameIds.length; i++) if (lastKnown[gameIds[i]]) st[gameIds[i]] = lastKnown[gameIds[i]];
 lastDirty = false;
-call("POST", "storage/write?path=/ext/data/week.json", JSON.stringify({ at: Date.now(), ids: gameIds, st: st }), "application/octet-stream");
+call("POST", "storage/write?path=/ext/data/week.json", JSON.stringify({ at: Date.now(), list: listAt, team: TEAMS[0], ids: gameIds,
+st: st }), "application/octet-stream");
 }
 let roundUntil = 0;
 function allSeen() {
@@ -598,14 +608,71 @@ out.push(v - i);
 }
 return out;
 }
+let listAt = 0;
+const ranked = {};                  // team number -> AP rank, from the last poll read
+async function collegeIds() {
+const week = [];
+for (const group of ["80", "81"]) {            // FBS, FCS
+const got = await getJsonAny(LIST_HOSTS, LIST_PATH.replace("limit=40", "limit=200&groups=" + group));
+const items = got.items || [];
+for (let i = 0; i < items.length; i++) {
+const m = /\/events\/(\d+)/.exec(items[i].$ref || "");
+if (m && week.indexOf(m[1]) === -1) week.push(m[1]);
+}
+}
+const teams = [];
+const mine = teamKey(TEAMS[0]);
+if (mine) teams.push(mine);
+let year = new Date().getUTCFullYear() - (new Date().getUTCMonth() < 6 ? 1 : 0);
+try {
+const index = await getJsonAny(LIST_HOSTS, "/v2/sports/football/leagues/" + LEAGUE + "/rankings");
+const items = index.items || [];
+let ref = "";
+for (let i = 0; i < items.length && !ref; i++) if (/\/rankings\/1\?/.test(items[i].$ref || "")) ref = items[i].$ref;
+const y = /\/seasons\/(\d{4})\//.exec(ref);
+if (y) year = Number(y[1]);
+if (ref) {
+const poll = await getJson(ref.replace(/^http:/, "https:"));
+const ranks = poll.ranks || [];
+for (const k in ranked) delete ranked[k];
+for (let i = 0; i < ranks.length; i++) {
+const m = /\/teams\/(\d+)/.exec((ranks[i].team || {}).$ref || "");
+if (m) {
+ranked[m[1]] = ranks[i].current;
+if (teams.indexOf(m[1]) === -1) teams.push(m[1]);
+}
+}
+}
+} catch (err) {
+report("poll", err);                         // without the poll: the followed team's game alone
+}
+const want = {};
+for (let i = 0; i < teams.length; i++) {
+try {
+const got = await getJsonAny(LIST_HOSTS, "/v2/sports/football/leagues/" + LEAGUE + "/seasons/" + year + "/teams/" + teams[i] + "/events?limit=30");
+const items = got.items || [];
+for (let k = 0; k < items.length; k++) {
+const m = /\/events\/(\d+)/.exec(items[k].$ref || "");
+if (m) want[m[1]] = true;
+}
+} catch (err) {
+if (i === 0) throw err;                    // not even the followed team's: tried again later
+}
+}
+listAt = Date.now();
+return week.filter((id) => want[id]);
+}
 async function loadList() {
 let ids = [];
 try {
+if (COLLEGE) ids = await collegeIds();
+else {
 const got = await getJsonAny(LIST_HOSTS, LIST_PATH);
 const items = got.items || [];
 for (let i = 0; i < items.length; i++) {
 const m = /\/events\/(\d+)/.exec(items[i].$ref || "");
 if (m) ids.push(m[1]);
+}
 }
 } catch (err) {                                // no list: the one kept from last time, if it is under a week old
 const kept = await call("GET", "storage/read?path=/ext/data/week.json");
@@ -619,7 +686,7 @@ if (kept.ok && old && old.ids && old.ids.length && Date.now() - old.at < 7 * 864
 gameIds = old.ids;
 lastKnown = old.st || lastKnown;
 } else {                                     // nothing kept either: at least the followed team's next game
-const team = await getJsonAny(GAME_HOSTS, "/apis/site/v2/sports/football/nfl/teams/" + TEAMS[0].toLowerCase());
+const team = await getJsonAny(GAME_HOSTS, "/apis/site/v2/sports/football/" + LEAGUE + "/teams/" + teamKey(TEAMS[0]));
 const next = (team.team && team.team.nextEvent) || [];
 gameIds = next.map((e) => String(e.id)).filter((id) => /^\d+$/.test(id));
 }
@@ -642,6 +709,10 @@ function utc(s) {                                // "2026-11-26T01:00Z"
 const m = /(\d+)-(\d+)-(\d+)T(\d+):(\d+)/.exec(s || "");
 return m ? Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3]), Number(m[4]), Number(m[5])) : 0;
 }
+function rankOf(c) {
+const r = Number(((c || {}).curatedRank || {}).current) || 0;
+return r >= 1 && r <= 25 ? r : 0;
+}
 function record(c) {
 const r = c.records && c.records[0];
 return (r && r.summary) || "";
@@ -663,7 +734,7 @@ lookWho(s);
 }
 async function lookWho(s) {
 try {
-const base = "/v2/sports/football/leagues/nfl/events/" + s.id + "/competitions/" + s.id + "/plays?limit=";
+const base = "/v2/sports/football/leagues/" + LEAGUE + "/events/" + s.id + "/competitions/" + s.id + "/plays?limit=";
 const n = Number((await getJsonAny(LIST_HOSTS, base + "1")).count) || 0;
 if (!n) return;
 const per = 6, page = Math.ceil(n / per);
@@ -866,7 +937,7 @@ const g = {
 id: id, away: abbrOf(t.away), home: abbrOf(t.home),
 as: parseInt(t.away.score, 10) || 0, hs: parseInt(t.home.score, 10) || 0,
 state: st.type.state, period: st.period || 0, clock: st.displayClock || "", detail: st.type.shortDetail || "",
-start: utc(e.date), rec_a: record(t.away), rec_h: record(t.home),
+start: utc(e.date), rec_a: record(t.away), rec_h: record(t.home), rank_a: rankOf(t.away), rank_h: rankOf(t.home),
 down_text: sit.shortDownDistanceText || "", distance: sit.distance, redzone: !!sit.isRedZone,
 poss: null, spot: null,
 status: st.type.name || "", last: (sit.lastPlay && sit.lastPlay.type && sit.lastPlay.type.text) || "",
@@ -926,6 +997,9 @@ spot(before, g, lp);
 report("sign", err);                         // a sign is a bonus: never in the way of the scores
 }
 games.set(id, g);
+}
+function otName(period) {
+return period > 5 ? (period - 4) + "OT" : "OT";
 }
 function isHalf(g) {
 return g.state === "in" && /half/i.test(g.detail);
@@ -993,6 +1067,17 @@ const kept = await call("GET", "storage/read?path=/ext/data/week.json");
 try {
 const old = JSON.parse(kept.text);
 if (kept.ok && old && old.st && Date.now() - old.at < 7 * 86400000) lastKnown = old.st;
+if (COLLEGE && kept.ok && old && old.ids && old.list && old.team === TEAMS[0] && Date.now() - old.list < 6 * 3600000) {
+gameIds = old.ids;                       // (college: the thirty requests of the list are not made again)
+listAt = old.list;
+listLoaded = true;
+listDue = old.list + 6 * 3600000;
+if (!roundUntil) roundUntil = Date.now() + 45000;
+}
+} catch (e) {
+}
+try {
+if (listLoaded && !keptUsed) useKept();
 } catch (e) {
 }
 }
@@ -1007,12 +1092,12 @@ if (listLoaded && !keptUsed) useKept();
 listDue = Date.now() + 6 * 3600000;
 return true;
 }
-if (listLoaded && gameIds.length && mineFor !== TEAMS[0] + gameIds[0]) {       // which of the week's games is the followed team's
+if (listLoaded && gameIds.length && teamKey(TEAMS[0]) && mineFor !== TEAMS[0] + gameIds[0]) {       // which of the week's games is the followed team's (not asked for a team the league does not know)
 mineFor = TEAMS[0] + gameIds[0];
 mineIds = null;
 let ids = [];
 try {
-const got = await getJsonAny(LIST_HOSTS, "/v2/sports/football/leagues/nfl/teams/" + TEAMS[0].toLowerCase() + "/events?limit=5");
+const got = await getJsonAny(LIST_HOSTS, "/v2/sports/football/leagues/" + LEAGUE + "/teams/" + teamKey(TEAMS[0]) + "/events?limit=" + (COLLEGE ? 25 : 5));
 const items = got.items || [];
 for (let i = 0; i < items.length; i++) {
 const m = /\/events\/(\d+)/.exec(items[i].$ref || "");
@@ -1070,7 +1155,7 @@ got.kick = utc((await getJsonAny(LIST_HOSTS, base + (year + 1) + "/types/2")).st
 return got;
 }
 async function seasonFeed(now) {
-if (now < seasonDue || !quiet()) return false;
+if (COLLEGE || now < seasonDue || !quiet()) return false;       // (college: no champions' banner yet)
 seasonDue = now + 600000;                      // if it fails: again in ten minutes, without the whole app backing off
 try {
 season = await loadSeason();
@@ -1087,12 +1172,15 @@ const now = seasonNow(), page = (kind) => ({ id: kind, kind: kind, state: "post"
 if (now - season.at < CHAMP_MS) return [page("champ"), page("title")];
 return season.kick > now ? [page("off"), page("kick")] : [page("off")];
 }
+let champFirst = 0;                 // when the champions' banner was first shown
 function seasonEls(g, p) {
 if (g.kind === "champ") {
-const els = [];
+const els = [], now = Date.now();
+if (!champFirst) champFirst = now;
+const first = now - champFirst < 7000;
 cap(els, p + "ta", season.win, "a", false, true);
-els.push({ id: p + "ch", type: "animation", path: "animations/champ.anim", x: 0, y: 0, align: "top_left", loop: true,
-section: "default", timeout: STILL, z_index: 6, _w: 72 });
+els.push({ id: p + "ch", type: "animation", path: "animations/champ.anim", x: 0, y: 0, align: "top_left", loop: !first,
+section: first ? "first" : "again", timeout: STILL, z_index: 6, _w: 72 });
 let name = season.names[2];
 for (let i = 1; i >= 0; i--) if (season.names[i] && smallWidth(season.names[i]) <= 42) name = season.names[i];
 els.push(text(p + "m1", name, "small", 36, 7, "#FFE9A8FF", "top_mid", 5));         // (under the plate)
@@ -1104,17 +1192,25 @@ cap(els, p + "ta", t.away, "a", awayWon, true);
 cap(els, p + "th", t.home, "h", !awayWon, true);
 els.push({ id: p + "ch", type: "animation", path: "animations/champ2.anim", x: 0, y: 0, align: "top_left", loop: true,
 section: awayWon ? "away" : "home", timeout: STILL, z_index: 6, _w: 72 });
-const room = rooms(t), win = "#FFD45AFF", lose = "#8E6E2CFF";
-els.push(text(p + "sa", String(t.as), "normal", centred(digitsWidth(String(t.as)), room[0], true), 5, awayWon ? win : lose, "top_left", 5),
-text(p + "sh", String(t.hs), "normal", centred(digitsWidth(String(t.hs)), room[1], false), 5, awayWon ? lose : win, "top_left", 5));
+const room = rooms(t);
+els.push(scoreEl(p + "sa", String(t.as), centred(digitsWidth(String(t.as)), room[0], true), 7, awayWon ? "g" : "l", 5),
+scoreEl(p + "sh", String(t.hs), centred(digitsWidth(String(t.hs)), room[1], false), 7, awayWon ? "l" : "g", 5));
 return els;
 }
-if (g.kind === "kick") {
-const days = Math.ceil((season.kick - seasonNow()) / 86400000);
-return [text(p + "m1", "NEXT KICKOFF", "small", 36, 0, FAINT, "top_mid"),
-text(p + "m2", days <= 1 ? "TOMORROW" : "IN " + days + " DAYS", "small", 36, 7, WHITE, "top_mid")];
-}
+if (g.kind === "kick") return countdownEls(p, Math.ceil((season.kick - seasonNow()) / 86400000), "KICKOFF");
 return [image(p + "cd", "images/card_off.png", 0, 0, 0, 72)];
+}
+function countdownEls(p, days, what) {
+days = Math.max(1, days);
+const num = String(days), one = days === 1 ? "DAY TO" : "DAYS TO";
+const nw = textWidth(num, "extra_large"), tw = Math.max(smallWidth(one), smallWidth(what));
+const x0 = 36 - ((nw + 5 + tw) >> 1), x1 = x0 + nw + 5;
+return [{ id: p + "bg", type: "animation", path: "animations/season.anim", x: 0, y: 0, align: "top_left", loop: true,
+section: "default", timeout: STILL, z_index: 0, _w: 72, _solid: true },
+text(p + "m0", num, "extra_large", x0 + 1, 2, "#2A1A08FF", "top_left", 2),
+text(p + "m1", num, "extra_large", x0, 1, "#FFE6C2FF", "top_left", 3),
+text(p + "m2", one, "small", x1, 2, "#C9D4E4FF", "top_left", 3),
+text(p + "m3", what, "small", x1, 8, WHITE, "top_left", 3)];
 }
 function allGames() {
 const all = [];
@@ -1170,11 +1266,12 @@ else if (!mineToCome() && (firstOn() || !bandOpen())) startDone = true;
 return startDone;
 }
 function loadEls(p) {
-const els = [text(p + "e", "LOADING", "small", 36, -1, SOFT, "top_mid")];
+const els = [{ id: p + "e", type: "animation", path: "animations/name.anim", x: 36 - (D.nameW >> 1), y: 1, align: "top_left",
+loop: true, section: "default", timeout: STILL, z_index: 3, _w: D.nameW }];
 if (roundUntil && gameIds.length) {
 let n = 0;
 for (let i = 0; i < gameIds.length; i++) if (games.get(gameIds[i])) n++;
-els.push(text(p + "m2", n + " OF " + gameIds.length, "small", 36, 6, FAINT, "top_mid"));
+els.push(text(p + "m2", n + " OF " + gameIds.length, "small", 36, 8, FAINT, "top_mid"));
 }
 els.push(bar(p + "hb0", 4, 15, 64, 1, "#FFFFFF1C", 1),
 { id: p + "hfg", type: "animation", path: "animations/flow_g.anim", x: 4, y: 15, align: "top_left", loop: true,
@@ -1260,10 +1357,18 @@ made.w = w + gaps;
 made.data = "! XPM2\n" + made.w + " 11 2 1\n. c none\na c " + GREY + "\n" + lines.join("\n");
 return made;
 }
+function fileOf(abbr) {
+return abbr.replace(/&/g, "and").replace(/-/g, "_");
+}
 function cap(els, id, abbr, side, strong, low) {
 const known = !!D.team[abbr], word = known ? null : tallWord(abbr);
 const letters = teamsAsText && (known || word.w > 0 || !!D.lettersOnly);   // (no name at all: the helmet stays)
-const el = image(id, "images/team_" + (known ? abbr : "XXX") + "_" + side + (strong ? 1 : 0) + "_" +
+if (COLLEGE && known) {
+els.push(image(id, "images/team_" + fileOf(abbr) + "_" + side + (letters ? "t" : "") + ".png", side === "a" ? 0 : 42, 0, 0, 30),
+bar(id + "d", strong ? OFF : side === "a" ? 0 : 42, 0, 30, 16, "#00000090", 0));
+return;
+}
+const el = image(id, "images/team_" + (known ? fileOf(abbr) : "XXX") + "_" + side + (strong ? 1 : 0) + "_" +
 (letters ? "t" : "") + (low ? "l" : "u") + ".png", side === "a" ? 0 : 42, 0, 0, 30);
 els.push(el);
 if (known || !word.w) return;
@@ -1287,14 +1392,38 @@ const left = x0 + (!teamsAsText && d.length > 2 ? d[x0 === 0 ? 2 : 3] : (14 - w)
 return [left, left + w - 1];
 }
 function centred(w, room, oddToTheRight) {
-const spare = Math.max(0, room[1] - room[0] + 1 - w);
+const spare = room[1] - room[0] + 1 - w;
+if (spare < 0) return oddToTheRight ? room[0] : room[1] - w + 1;    // wider than its room: it keeps to its mark's side
 return room[0] + (spare >> 1) + (oddToTheRight ? spare % 2 : 0);
 }
-function rooms(g) {                              // [away score's room, home score's room]
-return [[logoSpan(g.away, 0)[1] + 2, MID[0] - 2], [MID[1] + 2, logoSpan(g.home, 58)[0] - 2]];
+function rooms(g) {
+return [[logoSpan(g.away, 0)[1] + 2, MID[0] - 3], [MID[1] + 3, logoSpan(g.home, 58)[0] - 2]];
 }
-function digitsWidth(s) {                        // font "normal": 5 a digit, 1 between
-return s.length * 5 + s.length - 1;
+const scoreMade = new Map();
+function digitsWidth(s) {
+let w = s.length - 1;
+for (let i = 0; i < s.length; i++) w += D.sd.w[s.charCodeAt(i) - 48] || 5;
+return w;
+}
+function scoreEl(id, s, x, y, tone, z) {
+const key = s + tone;
+let data = scoreMade.get(key);
+if (!data) {
+const lines = ["", "", "", "", "", "", ""], keys = "abcdefg";
+for (let i = 0; i < s.length; i++) {
+const d = s.charCodeAt(i) - 48, w = D.sd.w[d], rows = D.sd.r[d];
+for (let r = 0; r < 7; r++) {
+for (let k = w - 1; k >= 0; k--) lines[r] += rows[r] >> k & 1 ? keys[r] : ".";
+if (i < s.length - 1) lines[r] += ".";
+}
+}
+data = "! XPM2\n" + lines[0].length + " 7 8 1\n. c none\n";
+for (let r = 0; r < 7; r++) data += keys[r] + " c " + D.sd.t[tone][r] + "\n";
+data += lines.join("\n");
+if (scoreMade.size > 12) scoreMade.clear();
+scoreMade.set(key, data);
+}
+return { id: id, type: "xpmbitmap", x: x, y: y, align: "top_left", timeout: T, z_index: z === undefined ? 4 : z, data: data };
 }
 function shortDown(s) {                          // "2nd & 7" -> "2&7", "1st & Goal" -> "1&G"
 const m = /^\s*(\d)\w*\s*&\s*(\w+)/.exec(s || "");
@@ -1313,6 +1442,19 @@ tones = "a c " + tone(0.38, 0) + "\nb c " + tone(0.6, 0) + "\nc c " + tone(0.85,
 }
 return "! XPM2\n" + width + " 1 8 1\n" + tones + "\ne c #" + hex(96 + 159 * k) +
 hex(10 + 34 * k) + hex(14 + 30 * k) + "\nf c #C85A5A\ng c #F08C8C\nh c #FFD0D0\n";
+}
+const chains = new Map();
+function chainTarget(g, step) {
+const words = g.down_text || "", first = /^1st/.test(words) || /& ?Goal/i.test(words);
+const c = chains.get(g.id);
+if (!c || c.poss !== g.poss || (first && (c.words !== words || (g.spot - c.target) * step >= 0))) {
+if (chains.size > 80) chains.clear();      // (games long gone)
+const target = g.spot + g.distance * step;
+chains.set(g.id, { poss: g.poss, words: words, target: target });
+return target;
+}
+c.words = words;
+return c.target;
 }
 function field(els, p, g, phase, at) {
 const spot = at === undefined || at === null ? g.spot : at;
@@ -1336,7 +1478,7 @@ els.push(bar(p + "za", 1, 15, 3, 1, teamColour(g.away), 1), bar(p + "zh", 68, 15
 if (bx === null) return;
 if (dx !== null) els.push(bar(p + "fs", dx, 15, 1, 1, "#FFFFFFFF", 4));
 if (g.distance && step !== 0 && g.spot !== null) {
-const target = g.spot + g.distance * step, from = target - 10 * step;
+const target = chainTarget(g, step), from = target - 10 * step;
 const px = (yd) => Math.min(Math.max(4 + Math.round(yd * 63 / 100), 4), 67);
 if (target > 0 && target < 100) {
 els.push(bar(p + "fd", px(target), 14, 1, 2, "#FFD21AFF", 5));
@@ -1356,14 +1498,13 @@ function gameEls(g, p, phase, at) {
 if (g && g.kind === "load") return loadEls(p); // the place of the games still to come
 if (g && g.kind) return seasonEls(g, p);       // a page of the season's end, not a game
 if (!g) {                                      // nothing to show: say why
-if (listLoaded && gameIds.length === 0 && seasonAsked && !seasonItems()) {   // (not before we know whether the season is over)
+if (listLoaded && gameIds.length === 0 && (seasonAsked || COLLEGE) && !seasonItems()) {   // (not before we know whether the season
 return [image(p + "cd", "images/card_noweek.png", 0, 0, 0, 72)];        // "NO GAMES / THIS WEEK"
 }
 if (offline && fails > 0 && games.size === 0) {
 return [image(p + "cd", "images/card_" + (wifiUp ? "nodata" : "nowifi") + ".png", 0, 0, 0, 72)];
 }
-if (!nameSince || Date.now() - nameSince < NAME_MS) return [text(p + "e", D.name, "small", 36, 5, FAINT, "top_mid")];   // the name, quietly
-return loadEls(p);                           // nothing to show yet: LOADING
+return loadEls(p);                           // nothing to show yet: the name, its light passing, the line
 }
 const on = isOn(g), over = g.state === "post";
 const loseA = over && g.as < g.hs, loseH = over && g.hs < g.as;
@@ -1385,8 +1526,8 @@ text(p + "m2", Math.floor(left / 60) + ":" + pad2(left % 60), "small", 36, 6, ho
 els.push(text(p + "m1", "Soon", "small", 36, 2, LIVE, "top_mid"));     // due, and the feed has not started it yet
 }
 const room = rooms(g);
-els.push(text(p + "sa", "0", "normal", centred(5, room[0], true), 3, FAINT),
-text(p + "sh", "0", "normal", centred(5, room[1], false), 3, FAINT),
+els.push(scoreEl(p + "sa", "0", centred(5, room[0], true), 5, "d"),
+scoreEl(p + "sh", "0", centred(5, room[1], false), 5, "d"),
 bar(p + "za", 1, 15, 3, 1, teamColour(g.away), 1), bar(p + "zh", 68, 15, 3, 1, teamColour(g.home), 1),
 bar(p + "hb0", 4, 15, 64, 1, "#FFFFFF1C", 1));
 if (left > 0) {
@@ -1403,11 +1544,12 @@ lt.getUTCDate() === today.getUTCDate();
 const day = same ? "Today" : DAYS[lt.getUTCDay()];
 const hour = (lt.getUTCHours() % 12 || 12) + ":" + pad2(lt.getUTCMinutes());
 const ampm = lt.getUTCHours() < 12 ? "AM" : "PM";
-const dw = smallWidth(day), d0 = 36 - (dw >> 1), wa = smallWidth(g.rec_a || ""), wh = smallWidth(g.rec_h || "");
+const ra_ = g.rank_a ? "#" + g.rank_a : g.rec_a || "", rh_ = g.rank_h ? "#" + g.rank_h : g.rec_h || "";   // (college: the rank)
+const dw = smallWidth(day), d0 = 36 - (dw >> 1), wa = smallWidth(ra_), wh = smallWidth(rh_);
 const ra = [logoSpan(g.away, 0)[1] + 2, d0 - 2], rh = [d0 + dw + 1, logoSpan(g.home, 58)[0] - 2];
-if (g.rec_a && g.rec_h && wa <= ra[1] - ra[0] + 1 && wh <= rh[1] - rh[0] + 1) {
-els.push(text(p + "ra", g.rec_a, "small", centred(wa, ra, true), -1, FAINT),
-text(p + "rh", g.rec_h, "small", centred(wh, rh, false), -1, FAINT));
+if (ra_ && rh_ && wa <= ra[1] - ra[0] + 1 && wh <= rh[1] - rh[0] + 1) {
+els.push(text(p + "ra", ra_, "small", centred(wa, ra, true), -1, g.rank_a ? SOFT : FAINT),
+text(p + "rh", rh_, "small", centred(wh, rh, false), -1, g.rank_h ? SOFT : FAINT));
 }
 const hw = textWidth(hour, "bold");
 const x0 = 36 - ((hw + 2 + smallWidth(ampm)) >> 1);
@@ -1420,10 +1562,10 @@ return els;
 }
 const y = over ? 6 : 3;                        // live: rows 5-11, so that the timeout marks (row 3) and the digits
 const room = rooms(g);
-els.push(text(p + "sa", String(g.as), "normal", centred(digitsWidth(String(g.as)), room[0], true), y, loseA ? FAINT : WHITE),
-text(p + "sh", String(g.hs), "normal", centred(digitsWidth(String(g.hs)), room[1], false), y, loseH ? FAINT : WHITE));
+els.push(scoreEl(p + "sa", String(g.as), centred(digitsWidth(String(g.as)), room[0], true), y + 2, loseA ? "d" : "w"),
+scoreEl(p + "sh", String(g.hs), centred(digitsWidth(String(g.hs)), room[1], false), y + 2, loseH ? "d" : "w"));
 if (over) {
-els.push(text(p + "m1", g.period > 4 ? "Final/OT" : "Final", "small", 36, -1, SOFT, "top_mid"));
+els.push(text(p + "m1", g.period > 4 ? "Final/" + otName(g.period) : "Final", "small", 36, -1, SOFT, "top_mid"));
 return els;
 }
 if (isHalf(g)) {
@@ -1447,25 +1589,25 @@ const left = timeoutLeft(g);
 if (g.word && Date.now() - g.wordAt < WORD_MS && left <= 0 && !/DELAY|SUSPEND/.test(g.status)) {
 const team = g.word.by === "away" ? g.away : g.home;
 els.push(text(p + "m1", g.word.a, "small", 36, -1, ((D.ink || {})[team] || GREY) + "FF", "top_mid"),
-text(p + "m2", g.word.b || clockText(g), "small", 36, 6, g.word.first ? LIVE : g.word.b ? WHITE : SOFT, "top_mid"));
+text(p + "m2", g.word.b || clockText(g), "small", 36, 6, g.word.first ? LIVE : g.word.b || !inBreak(g) ? WHITE : SOFT, "top_mid"));
 } else if (left > 0) {                         // a timeout is on: the clock and the quarter take turns on top, and
 const own = g.timeout_by === "away" || g.timeout_by === "home";
 const showQ = Math.floor(Date.now() / 1000) % 4 >= 2;
-els.push(text(p + "m1", showQ ? (g.period > 4 ? "OT" : "Q" + Math.max(1, g.period)) : clockText(g), "small", 36, -1, showQ ? LIVE : WHITE, "top_mid"),
+els.push(text(p + "m1", showQ ? (g.period > 4 ? otName(g.period) : "Q" + Math.max(1, g.period)) : clockText(g), "small", 36, -1, showQ ? LIVE : SOFT, "top_mid"),   // (the clock stands: soft)
 text(p + "m2", own ? "T/O" : "TV", "small", 36, 6, own ? DOWN : SOFT, "top_mid"));
 } else if (/DELAY|SUSPEND/.test(g.status)) {   // stopped by the weather or the like: "Delay" over the quarter
 els.push(text(p + "m1", "Delay", "small", 36, -1, DOWN, "top_mid"),
-text(p + "m2", g.period > 4 ? "OT" : "Q" + Math.max(1, g.period), "small", 36, 6, SOFT, "top_mid"));
+text(p + "m2", g.period > 4 ? otName(g.period) : "Q" + Math.max(1, g.period), "small", 36, 6, SOFT, "top_mid"));
 } else {
 const old = Date.now() - g.at > STALE_MS;    // no fresh numbers for a while: the quarter goes grey, the clock blank
-const quarter = g.period > 4 ? "OT" : "Q" + Math.max(1, g.period);
+const quarter = g.period > 4 ? otName(g.period) : "Q" + Math.max(1, g.period);
 if (downStays && down !== "" && !old) {      // the down keeps the lower row; above it the clock, and for two
 const showQ = Math.floor(Date.now() / 1000) % 8 >= 6;                    // seconds in eight the quarter
-els.push(text(p + "m1", showQ ? quarter : clockText(g), "small", 36, -1, showQ ? LIVE : WHITE, "top_mid"),
+els.push(text(p + "m1", showQ ? quarter : clockText(g), "small", 36, -1, showQ ? LIVE : inBreak(g) ? SOFT : WHITE, "top_mid"),
 text(p + "m2", down, "small", 36, 6, DOWN, "top_mid"));
 } else {
 els.push(text(p + "m1", quarter, "small", 36, -1, old ? FAINT : LIVE, "top_mid"),
-text(p + "m2", old ? "--:--" : showDown ? down : clockText(g), "small", 36, 6, showDown && !old ? DOWN : SOFT, "top_mid"));
+text(p + "m2", old ? "--:--" : showDown ? down : clockText(g), "small", 36, 6, showDown && !old ? DOWN : old || inBreak(g) ? SOFT : WHITE, "top_mid"));
 }
 }
 timeouts(els, p, g);
@@ -1516,12 +1658,24 @@ put("zz_s2", who.num, "bold", x0 + 3, 2, WHITE);
 edge = right ? x0 - 5 : w + 12;
 room = right ? edge - 2 : 70 - edge;
 }
-let name = who.first ? who.first + ". " + who.name : who.name;
+const full = who.first ? who.first + ". " + who.name : who.name, mid = !who.num;
+if (mid) {
+edge = 36;
+room = 66;
+}
+const align = mid ? "top_mid" : right ? "top_right" : "top_left", what = who.what || SIGN_WORD[kind];
+const tight = who.first ? who.first + "." + who.name : who.name;
+if (textWidth(tight, "bold") <= room && smallWidth(what) <= room) {
+put("zz_s3", tight, "bold", edge, -1, WHITE, align);            // rows 1-7, and under it rows 9-13
+put("zz_s4", what, "small", edge, 8, "#E4F1FFFF", align);
+return words;
+}
+let name = full;
 if (smallWidth(name) > room && who.first) name = who.first + "." + who.name;
 if (smallWidth(name) > room) name = who.name;
 while (name.length > 1 && smallWidth(name) > room) name = name.slice(0, -1);
-put("zz_s3", name, "small", edge, 0, WHITE, right ? "top_right" : "top_left");            // rows 1-5, and under it rows 8-12
-put("zz_s4", who.what || SIGN_WORD[kind], "small", edge, 7, "#FFFFFFB0", right ? "top_right" : "top_left");
+put("zz_s3", name, "small", edge, 0, WHITE, align);               // rows 1-5, and under it rows 8-12
+put("zz_s4", what, "small", edge, 7, "#E4F1FFFF", align);
 return words;
 }
 const BIG_STAY = 2000;
