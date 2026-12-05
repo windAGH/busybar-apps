@@ -1,7 +1,7 @@
 {
   "name": "fish_tank",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A tank of pet fish on the BUSY Bar. Start: feed. Turn the knob: the lamp. OK: fish shop and status. Back: exit.",
   "author": "Dennis Zhang",
   "license": "MIT",

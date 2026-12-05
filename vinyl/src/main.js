@@ -653,6 +653,28 @@ for (let i = 0; i < FOLD.length; i++) out = out.replace(FOLD[i][0], FOLD[i][1]);
 return out.toUpperCase().replace(/[^A-Z0-9 .,:;!?'"()&+%\/\n\[\]-]/g, "").replace(/ +/g, " ");
 }
 const tidy = (s) => plain(s).replace(/\n/g, " ").replace(/\[/g, "(").replace(/\]/g, ")").replace(/^ +| +$/g, "");
+/** Where to break a word too wide for its row, after at most `most` letters: at the edge of a syllable (after a vowel
+*  before one consonant or a kept pair - CH SH TH PH WH CK GH QU - or between two consonants), as near the middle as
+*  it can be, at least three letters a side; PARA-CHUTES, not PARAC-HUTES. */
+function breakAt(word, most, room) {
+const isV = (k) => "AEIOUY".indexOf(word.charAt(k)) >= 0;
+const isC = (k) => /[A-Z]/.test(word.charAt(k)) && !isV(k);
+const two = (k) => ["CH", "SH", "TH", "PH", "WH", "CK", "GH", "QU"].indexOf(word.slice(k, k + 2)) >= 0;
+const onset = (k) => isC(k) && (isV(k + 1) || (two(k) && isV(k + 2)));
+let best = most, score = 1e9;
+for (let n = 2; n <= most; n++) {
+const a = n - 1, good = (isV(a) && onset(n)) || (isC(a) && !two(a) && isV(a - 1) && onset(n));
+let s = Math.abs(n - (word.length - n)) + (good ? 0 : 100);
+if (n < 3 || word.length - n < 3) s += 50;
+if (smallWidth(word.slice(n)) > room) s += 30;
+if (s <= score) {
+score = s;
+best = n;
+}
+}
+return best;
+}
+
 function wrap(s, room) {
 const parts = s.split(" "), rows = [];
 let line = "";
@@ -663,8 +685,7 @@ if (line) rows.push(line);
 line = "";
 let n = word.length - 1;
 while (n > 1 && smallWidth(word.slice(0, n) + "-") > room) n--;
-const half = Math.ceil(word.length / 2);       // (in two even halves if that does it: no single letter left over)
-if (half < n && smallWidth(word.slice(half)) <= room) n = half;
+n = breakAt(word, n, room);                   // (at a syllable's edge, near the middle)
 rows.push(word.slice(0, n) + "-");
 word = word.slice(n);
 }

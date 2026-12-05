@@ -977,8 +977,10 @@ const title = { on: false, level: 0, until: 0 };
 const TITLE_IDS = ["t_m0", "t_m1", "t_m2", "t_m3", "t_m4", "t_m5"];
 let afterTitle = null;
 function titleEls(level) {          // level 3 = all of it ... 1 = nearly gone
-const part = level / 3, shade = "#000814" + hex2(118 * part);
-return [grad("t_m0", 0, 0, 72, 16, shade, shade, 43),
+const part = level / 3, shade = "#000814" + hex2(118 * part), deep = "#000814" + hex2(212 * part);
+const veil = grad("t_m0", 0, 0, 72, 16, shade, deep, 43);
+veil.fill = "gradient_h";
+return [veil,
 still(text("t_m1", "FISH", "bold", 2, -1, faded(WHITE, part), "top_left", 44)),
 still(text("t_m2", "TANK", "bold", 2, 7, faded(AQUA, part), "top_left", 44)),
 film("t_m3", "start", level === 3 ? 33 : OFF, 0, 44), bitmap("t_m4", D.pressk[level - 1], 59, 0, 44),
