@@ -331,6 +331,7 @@ function spanDue(q, now) {
 }
 
 let netHold = 0;                    // after a failure nothing is asked for a while
+export let netDown = false;         // the last ask failed: a ticker that has nothing yet says so, asked or not
 
 export async function quotesFeed(now) {
   if (now < netHold) return false;
@@ -367,12 +368,14 @@ export async function quotesFeed(now) {
     await loadQuote(pick, k);
     view.hold = 0;
     view.fails = 0;
+    netDown = false;
   } catch (err) {                                // no source answered: again in 30 s, 1 minute, then every 2 minutes
     view.fails++;                                // (a symbol no source knows: every 10 minutes); everything waits 10 s
     view.unknown = !!(err && err.unknown);
     pick.ver++;                                  // (a symbol without numbers now says why: see cardEls)
     view.hold = Date.now() + (err && err.unknown ? SHUT_MS : Math.min(120000, 30000 * Math.pow(2, view.fails - 1)));
     netHold = Date.now() + 10000;
+    netDown = !view.unknown;
     throw err;
   }
   return true;

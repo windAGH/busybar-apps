@@ -18,6 +18,8 @@ export function parseSymbols(s) {
 export function labelOf(sym, width) {
   let s = sym.replace(/^\^/, "").replace(/-USD$|=X$|=F$/, "");
   if (!s) s = sym;
+  // too wide with its market's ending (005930.KS, RELIANCE.NS): the ending goes first, not the symbol's last letter
+  if (smallWidth(s) > (width || 31) && /^[^.]+\.[A-Z]{1,3}$/.test(s)) s = s.slice(0, s.indexOf("."));
   while (s.length > 1 && smallWidth(s) > (width || 31)) s = s.slice(0, -1);
   return s;
 }
@@ -40,6 +42,19 @@ export function normalWidth(s) {
  *  4 below one dollar), fewer when they do not fit the left side (31 columns): 355.58, 1234.5, 98848, 1.0987,
  *  0.1234, 123.4K. The decimal point is drawn by us, one pixel wide (the font's own takes three columns). */
 export function priceParts(p, hint) {
+  if (p > 0 && p < 0.00095) {
+    // Under a tenth of a cent (meme coins): four decimals would read 0.0000. As price sites write it, the zeros
+    // after the point are written once, their count in a small figure low beside it, then two digits:
+    // ["0", "0", "4", "12"] = 0.0(4)12 = 0.00001234.
+    let zeros = 0;
+    while (p * Math.pow(10, zeros + 1) < 1) zeros++;
+    let digits = Math.round(p * Math.pow(10, zeros + 2));
+    if (digits >= 100) {
+      zeros--;
+      digits = Math.round(digits / 10);
+    }
+    return ["0", "0", String(zeros), String(digits)];
+  }
   let unit = "", v = p;
   if (p >= 999999.5) {
     unit = "M";

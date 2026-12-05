@@ -2,7 +2,7 @@
 
 import { labelOf, normalWidth, pctOf, priceParts } from "./format.js";
 import { boxOf, COLS, coverOf, LX, X0 } from "./box.js";
-import { cfg, kindOf, rising, SPANS, staleOf, ui } from "./quotes.js";
+import { cfg, kindOf, netDown, rising, SPANS, staleOf, ui } from "./quotes.js";
 import { bar, drop, live, mark, post, remember, smallWidth, SOFT, STILL, text, WHITE, wire } from "./draw.js";
 import { ctl, run } from "./bar.js";
 import { D } from "./tables.js";
@@ -94,11 +94,16 @@ export function cardEls(q, pp, nod, now) {
     const w = normalWidth(parts[0]);
     els.push(still(bar(pp + "d", 2 + w + 1, 14, 1, 1, WHITE, z + 5)),
       still(text(pp + "q", parts[1], "normal", 2 + w + 3, 6, WHITE, "top_left", z + 5)));
+    if (parts[2]) {                              // a price under a tenth of a cent: the count of zeros, small and low
+      const x = 2 + w + 3 + normalWidth(parts[1]) + 1;
+      els.push(still(text(pp + "z", parts[2], "small", x, 8, SOFT, "top_left", z + 5)),
+        still(text(pp + "r", parts[3], "normal", x + smallWidth(parts[2]) + 1, 6, WHITE, "top_left", z + 5)));
+    }
   }
   const top = topRight(q, now);
   const right = els.length;
-  if (!q.has && q.views[0].fails) {              // nothing to show and the sources were asked: say why, quietly, in
-    const lost = q.views[0].unknown;             // the empty box - what happened and what to do
+  if (!q.has && (q.views[0].fails || netDown)) {      // nothing to show and the sources were asked (for this one, or
+    const lost = q.views[0].fails && q.views[0].unknown;      // the last ask failed): say why, quietly, in the empty box
     // Two short lines in the middle of the box, clear of its rim. The box is columns X0 - 71 and rows 0 - 15 with a
     // rim one pixel wide; the upper line stands on rows 2-6, the lower one on rows 8-12 (a "p" or a "y" reaches down
     // to row 13), and the widest of them, "see Setup" (33 columns), keeps a dark column either side: 37 - 69.
@@ -132,7 +137,7 @@ export function cardEls(q, pp, nod, now) {
 /** What a card is as a whole: which box, of which span. When this changes the card is exchanged in one step, not
  *  piece by piece. */
 export function lookOf(q) {
-  return (q.has ? kindOf(q, ui.span) + q.ext : "none" + q.views[0].fails) + ui.span + (q.views[ui.span].has ? "+" : "-") + (staleOf(q) ? "!" : "");
+  return (q.has ? kindOf(q, ui.span) + q.ext : "none" + q.views[0].fails + (netDown ? "x" : "")) + ui.span + (q.views[ui.span].has ? "+" : "-") + (staleOf(q) ? "!" : "");
 }
 
 /** What a card says besides: when only this changes, the elements that differ are sent. */

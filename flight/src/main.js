@@ -933,6 +933,16 @@ return out;
 function small(id, s, x, y, colour, align) {
 return still(text(id, s, "small", x, y, colour, align || "top_left", 4));
 }
+function line(id, s, x, y, colour, room) {
+const el = small(id, s, x, y, colour);
+if (smallWidth(s) > room) {
+el.width = room;
+el.scroll_rate = 800;           // columns a minute (as the search's line)
+el.scroll_start_delay = 1500;
+el.scroll_repeat_delay = 2500;
+}
+return el;
+}
 function tag(els, p) {
 for (let i = 0; i < els.length; i++) els[i].id = p + "_" + els[i].id;
 return els;
@@ -955,7 +965,7 @@ els.push(bitmap("ha", "! XPM2\n6 3 2 1\n. c none\na c " + grey + "\n..aa..\n.aaa
 small("h1", "NEXT", 31, -1, grey + "FF", "top_right"),
 bitmap("hb", press, 60, 0, 4), small("h3", "FIND", 58, -1, amber + "FF", "top_right"));
 } else {
-els.push(small("city", fit(cityOf(i), 68), 2, -1, WHITE));
+els.push(line("city", cityOf(i), 2, -1, WHITE, 68));
 if (both) els.push(small("land", land, 70, -1, GREY, "top_right"));
 }
 els.push(small("lab", label, 2, 8, DIM));                           // rows 9-13, level with the middle of the tiles (rows 7-15)
@@ -983,9 +993,9 @@ return out;
 const UP = "! XPM2\n6 3 2 1\n. c none\na c #C8CCD6\n..aa..\n.aaaa.\naaaaaa";
 const UP_OK = "! XPM2\n6 3 2 1\n. c none\na c #FFBE28\n..aa..\n.aaaa.\naaaaaa";
 function lobbyEls() {
-const loading = !whole && apDone > 0, where = loading ? "LOADING " + Math.floor(100 * apDone / D.sizes.length) + "%" : fit(cityOf(st.at), 44);
+const loading = !whole && apDone > 0, where = loading ? "LOADING " + Math.floor(100 * apDone / D.sizes.length) + "%" : cityOf(st.at);
 const els = [rect("bg", 0, 0, 72, 16, "#000000FF", 0), bitmap("up", UP, 33, 0, 4), small("log", "LOGBOOK", 22, 2, "#C8CCD6FF", "top_mid"),
-loading ? small("at", where, 1, 8, DIM) : small("at", where, 22, 8, DIM, "top_mid"),       // (the count is too wide for the middle)
+loading || smallWidth(where) > 44 ? line("at", where, 1, 8, DIM, smallWidth(where) <= 50 ? 50 : 48) : small("at", where, 22, 8, DIM, "top_mid"),
 bitmap("ok", UP_OK, 59, 0, 4), small("go1", "CHECK", 58, 2, AMBER, "top_mid"), small("go2", "IN", 58, 8, AMBER, "top_mid")];
 return tag(els, "y");
 }
@@ -1255,13 +1265,17 @@ return skyEls(rows).concat([film("ct" + tone, "city_" + tone, 0, 11, 1)]);
 function arrivedEls(i, now) {
 const els = arrivalSkyEls(i, now);
 if (wx) els.push(film("rn", "rain", 0, 0, 2));             // raining where it has landed: rain past the window
-if (late > 0 && Math.floor(now / 3000) % 2 === 1) els.push(small("w1", "DELAY " + hm(late), 2, -1, "#FFD21AFF"));
-else els.push(small("w1", "WELCOME TO", 2, -1, GREY));
 const t = new Date(now + offMin(i) * 60000), clock = t.getUTCHours() + ":" + pad2(t.getUTCMinutes());
-const name = cityOf(i), wide = textWidth(name, "bold") <= 58 - smallWidth(clock);       // (with room to spare: the bar's bold runs wide)
-if (wide) els.push(still(text("w2", name, "bold", 2, 6, WHITE, "top_left", 3)));
-else els.push(small("w2", fit(name, 66 - smallWidth(clock)), 2, 8, WHITE));
-els.push(small("w3", clock, 70, 8, AMBER, "top_right"));
+const room = 65 - smallWidth(clock);                       // the top line keeps 3 columns clear of the clock
+let delay = "DELAY " + hm(late);
+if (smallWidth(delay) > room) delay = "DELAY " + Math.floor(late / 60) + "H";
+if (late > 0 && Math.floor(now / 3000) % 2 === 1) els.push(small("w1", delay, 2, -1, "#FFD21AFF"));
+else els.push(small("w1", "WELCOME TO", 2, -1, GREY));
+els.push(small("w3", clock, 70, -1, AMBER, "top_right"));
+const name = cityOf(i);
+if (textWidth(name, "bold") <= 60) els.push(still(text("w2", name, "bold", 2, 5, WHITE, "top_left", 3)));   // (room to spare: the bar's bold runs wide)
+else if (smallWidth(name) <= 68) els.push(small("w2", name, 2, 6, WHITE));
+else els.push(line("w2", name, 2, 6, WHITE, 68));          // (longer than the row: it runs through slowly, never cut)
 return tag(els, "v");
 }
 function logEls(k) {
@@ -1464,8 +1478,12 @@ backs = 0;
 async function descent() {
 busy = true;
 try {
+const t0 = Date.now();
 await post([over("zz_ch", "chime", TOP_Z)]);
-await sleep(D.chime + 80);
+await sleep(1400);
+if (onPage === "fly0") await show(windowEls(Date.now()));
+else if (onPage === "fly1") await show(boardEls(Date.now()));
+await sleep(Math.max(0, D.chime + 80 - (Date.now() - t0)));
 await wipe(["zz_ch"]);
 } finally {
 busy = false;
@@ -1646,7 +1664,7 @@ if (!st.fly.warned && !st.fly.paused && fl0.left <= Math.min(900000, fl0.total /
 st.fly.warned = 1;
 save();
 await descent();
-since = Date.now();
+since = Date.now() - (onPage === "fly1" ? PAGE_MS : 0);       // (the page that was under the sign goes on)
 return;
 }
 const page = locked ? lockPage : Math.floor((now - since) / PAGE_MS) % 2;
