@@ -16,18 +16,20 @@ const D = {
   "app": "io.github.windagh.hoops",
   "name": "Hoops",
   "alias": {"GS":"GSW","NO":"NOP","NY":"NYK","SA":"SAS","UTAH":"UTA","WSH":"WAS"},
-  "bold": {" ":4,"'":1,"-":3,"0":6,"1":6,"2":6,"3":6,"4":6,"5":6,"6":6,"7":6,"8":6,"9":6,"A":6,"B":6,"C":6,"D":6,"E":5,"F":5,"G":6,"H":6,"I":4,"J":5,"K":6,"L":5,"M":9,"N":7,"O":6,"P":6,"Q":6,"R":6,"S":6,"T":6,"U":6,"V":7,"W":10,"X":6,"Y":6,"Z":6},
+  "bold": {" ":4,"'":1,"+":6,"-":3,".":2,"0":6,"1":6,"2":6,"3":6,"4":6,"5":6,"6":6,"7":6,"8":6,"9":6,"A":6,"B":6,"C":6,"D":6,"E":5,"F":5,"G":6,"H":6,"I":4,"J":5,"K":6,"L":5,"M":9,"N":7,"O":6,"P":6,"Q":6,"R":6,"S":6,"T":6,"U":6,"V":7,"W":10,"X":6,"Y":6,"Z":6},
   "card": 300,
   "dg": {"c":[[6,9,11,13,9,9,6],[2,6,10,2,2,2,15],[6,9,1,2,4,8,15],[6,9,1,6,1,9,6],[3,5,5,9,9,15,1],[15,8,8,14,1,1,14],[6,9,8,14,9,9,6],[15,1,2,2,4,4,4],[6,9,9,6,9,9,6],[6,9,9,7,1,9,6]],"n":[[14,17,19,21,25,17,14],[4,12,20,4,4,4,31],[14,17,1,6,8,16,31],[14,17,1,6,1,17,14],[6,10,10,18,18,31,2],[31,16,16,30,1,1,30],[14,17,16,30,17,17,14],[31,1,2,4,4,8,8],[14,17,17,14,17,17,14],[14,17,17,15,1,17,14]],"one":[1,3,1,1,1,1,1]},
   "espn": {"ATL":"atl","BKN":"bkn","BOS":"bos","CHA":"cha","CHI":"chi","CLE":"cle","DAL":"dal","DEN":"den","DET":"det","GSW":"gs","HOU":"hou","IND":"ind","LAC":"lac","LAL":"lal","MEM":"mem","MIA":"mia","MIL":"mil","MIN":"min","NOP":"no","NYK":"ny","OKC":"okc","ORL":"orl","PHI":"phi","PHX":"phx","POR":"por","SAC":"sac","SAS":"sa","TOR":"tor","UTA":"utah","WAS":"wsh"},
   "ink": {"ATL":"#FDB927","BKN":"#C8CAD0","BOS":"#3ADA76","CHA":"#7A45D8","CHI":"#E3314D","CLE":"#FDBB30","DAL":"#B8C4D0","DEN":"#FEC524","DET":"#E13245","GSW":"#FFC72C","HOU":"#C4CED4","IND":"#4367D0","LAC":"#E13245","LAL":"#7A45D8","MEM":"#F6B51E","MIA":"#F9A01B","MIL":"#EEE1C6","MIN":"#93DD36","NOP":"#D8B46A","NYK":"#FF7A1A","OKC":"#FF5A2A","ORL":"#C4CED4","PHI":"#EE2557","PHX":"#FF6A1A","POR":"#E03A3E","SAC":"#9AA6B2","SAS":"#C4CED4","TOR":"#C8A45C","UTA":"#6CAEDF","WAS":"#E92B48"},
   "line": {"ATL":"#E0283C","BKN":"#565B66","BOS":"#1E9E4E","CHA":"#12A5B8","CHI":"#DC1E3C","CLE":"#A81E4A","DAL":"#2A6BE0","DEN":"#2A4AA8","DET":"#2A50D0","GSW":"#2A55C8","HOU":"#E0183C","IND":"#FDBB30","LAC":"#2A4AA8","LAL":"#FDB927","MEM":"#5D82D0","MIA":"#B8183C","MIL":"#2C7A4B","MIN":"#2A66B0","NOP":"#27408F","NYK":"#1F6FE0","OKC":"#1A8CE0","ORL":"#1F6AE0","PHI":"#2A5FE8","PHX":"#6A3FD0","POR":"#E03A3E","SAC":"#7A45D8","SAS":"#C4CED4","TOR":"#D81E44","UTA":"#6A45D0","WAS":"#27408F"},
+  "nameW": 30,
   "normal": {" ":4,"'":1,"-":3,"0":5,"1":5,"2":5,"3":5,"4":5,"5":5,"6":5,"7":5,"8":5,"9":5,"A":5,"B":5,"C":5,"D":5,"E":5,"F":5,"G":5,"H":5,"I":3,"J":4,"K":5,"L":4,"M":7,"N":5,"O":5,"P":5,"Q":5,"R":5,"S":5,"T":5,"U":5,"V":5,"W":7,"X":5,"Y":5,"Z":5},
   "plate": {"ATL":"#E0283C","BKN":"#565B66","BOS":"#106B40","CHA":"#7A45D8","CHI":"#DC1E3C","CLE":"#A81E4A","DAL":"#2A6BE0","DEN":"#2A4AA8","DET":"#2A50D0","GSW":"#2A55C8","HOU":"#E0183C","IND":"#2A4AA8","LAC":"#2A4AA8","LAL":"#7A45D8","MEM":"#3B498D","MIA":"#B8183C","MIL":"#2C7A4B","MIN":"#2A66B0","NOP":"#27408F","NYK":"#1F6FE0","OKC":"#0C4797","ORL":"#1F6AE0","PHI":"#2A5FE8","PHX":"#6A3FD0","POR":"#E03A3E","SAC":"#7A45D8","SAS":"#3A3D44","TOR":"#D81E44","UTA":"#6A45D0","WAS":"#27408F"},
   "roll": 150,
+  "sd": {"r":[[14,27,27,27,27,27,14],[3,7,3,3,3,3,7],[14,27,3,6,12,24,31],[30,3,3,14,3,3,30],[3,7,11,19,31,3,3],[31,24,30,3,3,27,14],[14,24,24,30,27,27,14],[31,3,3,6,6,12,12],[14,27,27,14,27,27,14],[14,27,27,15,3,3,14]],"t":{"d":["#6E6E70","#6D6C6C","#6C6A67","#6B6762","#6A645C","#696156","#685E50"],"g":["#FFECA0","#FDE492","#FADA7F","#F7CE6A","#F3C254","#F0B53C","#ECA824"],"l":["#96783A","#927437","#8C6E33","#85682E","#7F6229","#775B24","#70541E"],"w":["#FFFFFF","#FFFCF7","#FFF7ED","#FFF2E1","#FFEDD5","#FFE8C8","#FFE2BA"]},"w":[5,3,5,5,5,5,5,5,5,5]},
   "shade": {"ATL":"#620B2B","BKN":"#25262D","BOS":"#042F26","CHA":"#28195F","CHI":"#60072C","CLE":"#4A082E","DAL":"#0C1562","DEN":"#0E0E4A","DET":"#0F0D5B","GSW":"#0D0E58","HOU":"#62042D","IND":"#0E0E4A","LAC":"#0E0E4A","LAL":"#28195F","MEM":"#1A173E","MIA":"#51052A","MIL":"#113529","MIN":"#0E1A4D","NOP":"#0E0E3F","NYK":"#071562","OKC":"#010B42","ORL":"#071362","PHI":"#0C0E66","PHX":"#24175B","POR":"#62142A","SAC":"#28195F","SAS":"#19191E","TOR":"#5F072F","UTA":"#26195B","WAS":"#0E0E3F"},
   "sign": {"final":1300,"lead":1200,"ot":1300,"run_a":1200,"run_h":1200,"three":1200,"who":1900},
-  "small": {" ":1,"%":4,"&":4,"+":3,",":1,"-":2,".":1,"/":2,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,":":1,"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3},
+  "small": {" ":1,"#":5,"%":4,"&":4,"+":3,",":1,"-":2,".":1,"/":2,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,":":1,"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3},
   "smallGap": 1,
   "team": {"ATL":"#E0283C","BKN":"#565B66","BOS":"#1E9E4E","CHA":"#12A5B8","CHI":"#DC1E3C","CLE":"#A81E4A","DAL":"#2A6BE0","DEN":"#2A4AA8","DET":"#2A50D0","GSW":"#2A55C8","HOU":"#E0183C","IND":"#FDBB30","LAC":"#2A4AA8","LAL":"#FDB927","MEM":"#5D82D0","MIA":"#B8183C","MIL":"#2C7A4B","MIN":"#2A66B0","NOP":"#27408F","NYK":"#1F6FE0","OKC":"#1A8CE0","ORL":"#1F6AE0","PHI":"#2A5FE8","PHX":"#6A3FD0","POR":"#E03A3E","SAC":"#7A45D8","SAS":"#C4CED4","TOR":"#D81E44","UTA":"#6A45D0","WAS":"#27408F"},
   "xl": {"0":7,"1":4,"2":7,"3":7,"4":7,"5":7,"6":7,"7":7,"8":7,"9":7}
@@ -321,6 +323,11 @@ async function post(parts) {
   if (!got.ok) {
     errs.draw++;
     report("draw", got.status + " " + got.text.slice(0, 80));
+    // Refused (another app has the screen, at a higher priority): what the bar still shows of ours afterwards is not
+    // known - the strip came back without its teams for seconds (12/04). Everything is taken as not on screen, so the
+    // first pass whose drawing is accepted again sends the whole page, not only what changed. (Not for a request the
+    // bar could not read at all: sending the same thing again would not help.)
+    if (got.status !== 400) unsure();
   }
   return got.ok;
 }
@@ -414,6 +421,7 @@ async function show(els, partial) {
   if (labelEnd) await unlabel();
   const now = Date.now(), lost = unanswered;
   let batch = [];
+  let refused = false;
   const flush = async () => {
     if (batch.length === 0) return;
     const sent = batch;
@@ -423,6 +431,8 @@ async function show(els, partial) {
       for (let i = 0; i < sent.length; i++) {
         live.set(sent[i].el.id, { s: sent[i].s, t: at, el: sent[i].el });
       }
+    } else {
+      refused = true;
     }
   };
   for (let i = 0; i < els.length; i++) {
@@ -433,9 +443,10 @@ async function show(els, partial) {
     batch.push({ el: el, s: s });
     if (batch.length === 4) await flush();       // (four: the pieces of a strip's middle go in one request)
     if (unanswered !== lost) return;             // the bar is not answering: this pass is over, the next one starts afresh
+    if (refused) return;                         // the screen is another app's: so is the rest; the next pass sends all
   }
   await flush();
-  if (partial || unanswered !== lost) return;
+  if (partial || unanswered !== lost || refused) return;
   const keep = new Set();
   for (let i = 0; i < els.length; i++) keep.add(els[i].id);
   const stale = [];
@@ -1151,11 +1162,14 @@ function bandOpen() {
 const LOADPAGE = { id: "load", kind: "load", state: "pre", away: "", home: "", start: 0 };
 
 function loadEls(p) {
-  const els = [text(p + "e", "LOADING", "small", 36, 0, SOFT, "top_mid")];
+  // the app's name in bold, a slow light crossing it every 1.8 s (animations/name.anim; 12/04: the name in faint
+  // small letters, then LOADING in grey - two pages, like a placeholder)
+  const els = [{ id: p + "e", type: "animation", path: "animations/name.anim", x: 36 - (D.nameW >> 1), y: 1, align: "top_left",
+    loop: true, section: "default", timeout: STILL, z_index: 3, _w: D.nameW }];
   if (roundUntil && todayIds.length) {
     let n = 0;
     for (let i = 0; i < todayIds.length; i++) if (games.get(todayIds[i])) n++;
-    els.push(text(p + "m2", n + " OF " + todayIds.length, "small", 36, 7, FAINT, "top_mid"));
+    els.push(text(p + "m2", n + " OF " + todayIds.length, "small", 36, 8, FAINT, "top_mid"));
   }
   // (the line of the hour before a game, its light running)
   els.push(bar(p + "hb0", LINE_X, 15, 2 * LINE_HALF, 1, "#FFFFFF1C", 1),
@@ -1610,23 +1624,29 @@ function score(id, n, side, colour, tight) {
   return Object.assign({}, el);
 }
 
-function scoreNew(id, n, side, colour, tight) {
-  const s = String(n);
+// 12/04: under 100 our own digits (made by the build: bold, upright, the 1 three columns), each row its own colour
+// of the tone - "w" white to a warm white, "d" dimmed (the side that lost, the 0 - 0 before a game), "g" / "l" the
+// Finals' gold and dull gold; and two dark columns at least between a score and the middle block (one when it
+// needs the room: the condensed scores of 100 and more).
+function scoreNew(id, n, side, tone, tight) {
+  const s = String(n), keys = "abcdefg";
   const lines = ["", "", "", "", "", "", ""];
   for (let i = 0; i < s.length; i++) {
     const d = s.charCodeAt(i) - 48;
     const slim = tight && d === 1;
-    const glyph = slim ? D.dg.one : (tight ? D.dg.c : D.dg.n)[d], w = slim ? 2 : tight ? 4 : 5;
+    const glyph = slim ? D.dg.one : tight ? D.dg.c[d] : D.sd.r[d], w = slim ? 2 : tight ? 4 : D.sd.w[d];
     for (let y = 0; y < 7; y++) {
-      for (let x = w - 1; x >= 0; x--) lines[y] += glyph[y] >> x & 1 ? "a" : ".";
+      for (let x = w - 1; x >= 0; x--) lines[y] += glyph[y] >> x & 1 ? keys[y] : ".";
       if (i < s.length - 1) lines[y] += ".";
     }
   }
-  const w = lines[0].length, room = ROOM[side];
+  const w = lines[0].length, room = ROOM[side].slice();
+  if (w <= room[1] - room[0]) room[side === 0 ? 1 : 0] += side === 0 ? -1 : 1;      // (the column next to the middle)
   const spare = Math.max(0, room[1] - room[0] + 1 - w);
   const x = room[0] + (spare >> 1) + (side === 0 ? spare % 2 : 0);
-  return { id: id, type: "xpmbitmap", x: x, y: 5, align: "top_left", timeout: T, z_index: 4,
-    data: "! XPM2\n" + w + " 7 2 1\n. c none\na c " + colour + "\n" + lines.join("\n") };
+  let data = "! XPM2\n" + w + " 7 8 1\n. c none\n";
+  for (let y = 0; y < 7; y++) data += keys[y] + " c " + D.sd.t[tone][y] + "\n";
+  return { id: id, type: "xpmbitmap", x: x, y: 5, align: "top_left", timeout: T, z_index: 4, data: data + lines.join("\n") };
 }
 
 function mixHex(a, b, k) {
@@ -1848,7 +1868,7 @@ function middleOf(els, p, g) {
   }
   if (g.word && now - g.wordAt < WORD_MS && !brk && !g.timeout_by) {     // the last play, in the colour of its team
     els.push(text(p + "m1", g.word, "small", 36, 0, ((D.ink || {})[g.wordBy === "away" ? g.away : g.home] || "#ECEEF2") + "FF", "top_mid"),
-      text(p + "m2", clockText(g), "small", 36, 7, SOFT, "top_mid"));
+      text(p + "m2", clockText(g), "small", 36, 7, clockStands(g) ? SOFT : WHITE, "top_mid"));
   } else if (what === "run") {
     els.push(text(p + "m1", g.run === "away" ? g.away : g.home, "small", 36, 0, WHITE, "top_mid"),
       text(p + "m2", g.runPts + "-0", "small", 36, 7, WARN, "top_mid"));
@@ -1863,9 +1883,26 @@ function middleOf(els, p, g) {
       text(p + "m3", "-", "small", x0 + smallWidth(a) + 1, 7, FAINT),
       text(p + "m4", h, "small", x0 + smallWidth(a) + 4, 7, g.foul_h >= 5 ? WARN : WHITE));
     return;
-  } else {
-    els.push(text(p + "m1", periodName(g), "small", 36, 0, LIVE, "top_mid"), text(p + "m2", clockText(g), "small", 36, 7, SOFT, "top_mid"));
+  } else {                                       // (12/04: the clock white while it runs, soft while it stands)
+    els.push(text(p + "m1", periodName(g), "small", 36, 0, LIVE, "top_mid"), text(p + "m2", clockText(g), "small", 36, 7, clockStands(g) ? SOFT : WHITE, "top_mid"));
   }
+}
+
+let champFirst = 0;                 // when the champions' banner was first shown
+
+/** The days to the next season (12/04): the number large in warm white, "DAYS TO / TIP-OFF" beside it, over a dark
+ *  arena with lights glowing in from the top corners and the warm wood of the court (animations/season.anim). */
+function countdownEls(p, days, what) {
+  days = Math.max(1, days);
+  const num = String(days), one = days === 1 ? "DAY TO" : "DAYS TO";
+  const nw = textWidth(num, "extra_large"), tw = Math.max(smallWidth(one), smallWidth(what));
+  const x0 = 36 - ((nw + 5 + tw) >> 1), x1 = x0 + nw + 5;
+  return [{ id: p + "bg", type: "animation", path: "animations/season.anim", x: 0, y: 0, align: "top_left", loop: true,
+    section: "default", timeout: STILL, z_index: 0, _w: 72, _solid: true },
+  text(p + "m0", num, "extra_large", x0 + 1, 2, "#2A1A08FF", "top_left", 2),
+  text(p + "m1", num, "extra_large", x0, 1, "#FFE6C2FF", "top_left", 3),
+  text(p + "m2", one, "small", x1, 2, "#C9D4E4FF", "top_left", 3),
+  text(p + "m3", what, "small", x1, 8, WHITE, "top_left", 3)];
 }
 
 /** One of the pages of the season's end (seasonItems). */
@@ -1874,10 +1911,14 @@ function seasonEls(g, p) {
     // The banner is one animation the bar plays by itself: first a gold plate over everything, then
     // see-through where the winner goes - its mark at the left, on a dim glow so that the gold leads, and under the
     // word its name as the feed writes it (the nickname; if that is too long for the room, the city; else the letters).
-    const els = [];
+    // The hit opens the banner the first time only (for the six seconds of that first visit); after that the
+    // gilded scene with a sweep of gold light across it (12/04: the hit came back every ten seconds).
+    const els = [], now = Date.now();
+    if (!champFirst) champFirst = now;
+    const first = now - champFirst < 7000;
     cap(els, p + "ta", season.win, "a", false);
-    els.push({ id: p + "ch", type: "animation", path: "animations/champ.anim", x: 0, y: 0, align: "top_left", loop: true,
-      section: "default", timeout: STILL, z_index: 6, _w: 72 });
+    els.push({ id: p + "ch", type: "animation", path: "animations/champ.anim", x: 0, y: 0, align: "top_left", loop: !first,
+      section: first ? "first" : "again", timeout: STILL, z_index: 6, _w: 72 });
     let name = season.names[2];
     for (let i = 1; i >= 0; i--) if (season.names[i] && smallWidth(season.names[i]) <= 42) name = season.names[i];
     els.push(text(p + "m1", name, "small", 36, 7, "#FFE9A8FF", "top_mid", 5));         // (under the plate)
@@ -1892,18 +1933,14 @@ function seasonEls(g, p) {
     cap(els, p + "th", season.home, "h", !awayWon);
     els.push({ id: p + "ch", type: "animation", path: "animations/champ2.anim", x: 0, y: 0, align: "top_left", loop: true,
       section: awayWon ? "away" : "home", timeout: STILL, z_index: 6, _w: 72 });
-    const win = "#FFD45A", lose = "#8E6E2C";
-    const a = score(p + "sa", season.wa, 0, awayWon ? win : lose, false), h = score(p + "sh", season.wh, 1, awayWon ? lose : win, false);
+    const lose = "#8E6E2C";
+    const a = score(p + "sa", season.wa, 0, awayWon ? "g" : "l", false), h = score(p + "sh", season.wh, 1, awayWon ? "l" : "g", false);
     a.y = h.y = 7;
     a.z_index = h.z_index = 5;
     els.push(a, h, bar(p + "sd", 34, 10, 4, 1, lose + "FF", 5));
     return els;
   }
-  if (g.kind === "tip") {
-    const days = Math.ceil((season.tip - seasonNow()) / 86400000);
-    return [text(p + "m1", "NEXT TIP-OFF", "small", 36, 0, FAINT, "top_mid"),
-      text(p + "m2", days <= 1 ? "TOMORROW" : "IN " + days + " DAYS", "small", 36, 7, WHITE, "top_mid")];
-  }
+  if (g.kind === "tip") return countdownEls(p, Math.ceil((season.tip - seasonNow()) / 86400000), "TIP-OFF");
   return [image(p + "cd", "images/card_off.png", 0, 0, 0, 72)];
 }
 
@@ -1939,8 +1976,7 @@ function gameEls(g, p) {
       // up and the hosts do not answer ("NO DATA / RETRYING").
       return [image(p + "cd", "images/card_" + (wifiUp ? "nodata" : "nowifi") + ".png", 0, 0, 0, 72)];
     }
-    if (!nameSince || Date.now() - nameSince < NAME_MS) return [text(p + "e", D.name, "small", 36, 4, FAINT, "top_mid")];   // the name, quietly
-    return loadEls(p);                           // nothing to show yet: LOADING
+    return loadEls(p);                           // nothing to show yet: the name, its light passing, the line
   }
   const over = g.state === "post";
   const loseA = over && g.as < g.hs, loseH = over && g.hs < g.as;
@@ -1966,7 +2002,7 @@ function gameEls(g, p) {
     } else {
       els.push(text(p + "m1", "Soon", "small", 36, 4, LIVE, "top_mid"));     // due, and the feed has not started it yet
     }
-    els.push(score(p + "sa", 0, 0, "#666666", false), score(p + "sh", 0, 1, "#666666", false));
+    els.push(score(p + "sa", 0, 0, "d", false), score(p + "sh", 0, 1, "d", false));
     midLine(els, p, 0);                          // (the faint track)
     if (left > 0) {
       const c = left <= 60 ? "r" : left <= 300 ? "o" : "g";
@@ -1994,7 +2030,7 @@ function gameEls(g, p) {
     return els;
   }
   const tight = g.as >= 100 || g.hs >= 100;
-  els.push(score(p + "sa", g.as, 0, loseA ? "#666666" : "#FFFFFF", tight), score(p + "sh", g.hs, 1, loseH ? "#666666" : "#FFFFFF", tight));
+  els.push(score(p + "sa", g.as, 0, loseA ? "d" : "w", tight), score(p + "sh", g.hs, 1, loseH ? "d" : "w", tight));
   if (over) {
     // "Final" stands over the middle, a little above the scores: with two scores over 100 only one column is left
     // on either side of the word, and on the scores' own rows that reads as one string. Under it the overtime.
@@ -2069,13 +2105,21 @@ function whoEls(who, shade, tag) {
   const xl = who.num ? textWidth(who.num, "extra_large") + 10 : 3;
   // a tag ("+2") at the right end takes its room from the name's: in a smaller font if need be - but only while the
   // name still goes on one line that way; else the name keeps all the room and the tag is left out
-  if (tag && name && smallWidth(name) > 70 - xl - textWidth(tag, "bold") - 4) tag = "";
-  const room = 70 - xl - (tag ? textWidth(tag, "bold") + 4 : 0);
+  if (tag && name && smallWidth(name) > 70 - xl - textWidth(tag, "bold") - 2) tag = "";
+  // (12/04: bold whenever it goes with two dark columns before the tag - BROWN +2 fell back to the thin letters)
+  const room = 70 - xl - (tag ? textWidth(tag, "bold") + 2 : 0);
   const font = textWidth(name, "bold") <= room ? "bold" : textWidth(name, "normal") <= room ? "normal" : "small";
   if (!name || smallWidth(name) <= room) {       // one line beside the number
-    const x = patch("extra_large", 14, 1);
+    let x = patch("extra_large", 14, 1);
+    if (!who.num && name) {                      // no number: the name (and the tag) in the middle of the card
+      const all = textWidth(name, font) + (tag ? 4 + textWidth(tag, "bold") : 0);
+      x = Math.max(3, 36 - (all >> 1));
+      line("zz_w2", name, font, x, font === "small" ? 3 : 2);
+      if (tag) line("zz_w4", tag, "bold", x + textWidth(name, font) + 4, 2, WARN);
+      return els;
+    }
     if (name) line("zz_w2", name, font, x, font === "small" ? 3 : 2);
-    if (tag && (name ? x + textWidth(name, font) : x) + 4 + textWidth(tag, "bold") <= 70) line("zz_w4", tag, "bold", 70 - textWidth(tag, "bold"), 2, WARN);
+    if (tag && (name ? x + textWidth(name, font) : x) + 2 + textWidth(tag, "bold") <= 70) line("zz_w4", tag, "bold", 70 - textWidth(tag, "bold"), 2, WARN);
     return els;
   }
   let cut = -1;                                  // two lines: at the last hyphen or space that leaves both parts short enough
@@ -2089,7 +2133,7 @@ function whoEls(who, shade, tag) {
     return els;
   }
   const x = patch("bold", 8, -1);                // one long word: the bottom line to itself
-  if (who.num) line("zz_w3", "3 POINTER", "small", x, 0, SOFT);
+  if (who.num) line("zz_w3", "3 POINTER", "small", x, 0, "#E4F1FFFF");
   while (name && smallWidth(name) > 66) name = name.slice(0, -1);
   line("zz_w2", name, "small", 3, 8);
   return els;
