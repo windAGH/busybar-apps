@@ -1,0 +1,1248 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "group": {
+      "label": "My conference",
+      "type": "enum",
+      "default": "b1g",
+      "options": [
+        {
+          "value": "sec",
+          "label": "SEC \u00b7 Big 12"
+        },
+        {
+          "value": "b1g",
+          "label": "Big Ten \u00b7 Pac-12"
+        },
+        {
+          "value": "acc",
+          "label": "ACC \u00b7 American"
+        },
+        {
+          "value": "mw",
+          "label": "MW \u00b7 Sun Belt \u00b7 Ind."
+        },
+        {
+          "value": "mac",
+          "label": "MAC \u00b7 CUSA"
+        },
+        {
+          "value": "sky",
+          "label": "Big Sky \u00b7 CAA"
+        },
+        {
+          "value": "ivy",
+          "label": "Ivy \u00b7 MEAC \u00b7 MVFC"
+        },
+        {
+          "value": "nec",
+          "label": "NEC \u00b7 OVC \u00b7 Patriot"
+        },
+        {
+          "value": "pio",
+          "label": "Pioneer \u00b7 SoCon \u00b7 Southland"
+        },
+        {
+          "value": "swac",
+          "label": "SWAC \u00b7 UAC"
+        }
+      ],
+      "description": "Where my team plays: its team is chosen in the line of the same name below."
+    },
+    "team_sec": {
+      "label": "Team: SEC \u00b7 Big 12",
+      "type": "enum",
+      "default": "ALA",
+      "options": [
+        {
+          "value": "ALA",
+          "label": "Alabama"
+        },
+        {
+          "value": "ARIZ",
+          "label": "Arizona"
+        },
+        {
+          "value": "ASU",
+          "label": "Arizona St"
+        },
+        {
+          "value": "ARK",
+          "label": "Arkansas"
+        },
+        {
+          "value": "AUB",
+          "label": "Auburn"
+        },
+        {
+          "value": "BAY",
+          "label": "Baylor"
+        },
+        {
+          "value": "BYU",
+          "label": "BYU"
+        },
+        {
+          "value": "CIN",
+          "label": "Cincinnati"
+        },
+        {
+          "value": "COLO",
+          "label": "Colorado"
+        },
+        {
+          "value": "FLA",
+          "label": "Florida"
+        },
+        {
+          "value": "UGA",
+          "label": "Georgia"
+        },
+        {
+          "value": "HOU",
+          "label": "Houston"
+        },
+        {
+          "value": "ISU",
+          "label": "Iowa State"
+        },
+        {
+          "value": "KU",
+          "label": "Kansas"
+        },
+        {
+          "value": "KSU",
+          "label": "Kansas St"
+        },
+        {
+          "value": "UK",
+          "label": "Kentucky"
+        },
+        {
+          "value": "LSU",
+          "label": "LSU"
+        },
+        {
+          "value": "MSST",
+          "label": "Mississippi St"
+        },
+        {
+          "value": "MIZ",
+          "label": "Missouri"
+        },
+        {
+          "value": "OU",
+          "label": "Oklahoma"
+        },
+        {
+          "value": "OKST",
+          "label": "Oklahoma St"
+        },
+        {
+          "value": "MISS",
+          "label": "Ole Miss"
+        },
+        {
+          "value": "SC",
+          "label": "South Carolina"
+        },
+        {
+          "value": "TCU",
+          "label": "TCU"
+        },
+        {
+          "value": "TENN",
+          "label": "Tennessee"
+        },
+        {
+          "value": "TEX",
+          "label": "Texas"
+        },
+        {
+          "value": "TA&M",
+          "label": "Texas A&M"
+        },
+        {
+          "value": "TTU",
+          "label": "Texas Tech"
+        },
+        {
+          "value": "UCF",
+          "label": "UCF"
+        },
+        {
+          "value": "UTAH",
+          "label": "Utah"
+        },
+        {
+          "value": "VAN",
+          "label": "Vanderbilt"
+        },
+        {
+          "value": "WVU",
+          "label": "West Virginia"
+        }
+      ],
+      "description": "My team, when My conference is SEC \u00b7 Big 12."
+    },
+    "team_b1g": {
+      "label": "Team: Big Ten \u00b7 Pac-12",
+      "type": "enum",
+      "default": "USC",
+      "options": [
+        {
+          "value": "BOIS",
+          "label": "Boise St"
+        },
+        {
+          "value": "CSU",
+          "label": "Colorado St"
+        },
+        {
+          "value": "FRES",
+          "label": "Fresno St"
+        },
+        {
+          "value": "ILL",
+          "label": "Illinois"
+        },
+        {
+          "value": "IU",
+          "label": "Indiana"
+        },
+        {
+          "value": "IOWA",
+          "label": "Iowa"
+        },
+        {
+          "value": "MD",
+          "label": "Maryland"
+        },
+        {
+          "value": "MICH",
+          "label": "Michigan"
+        },
+        {
+          "value": "MSU",
+          "label": "Michigan St"
+        },
+        {
+          "value": "MINN",
+          "label": "Minnesota"
+        },
+        {
+          "value": "NEB",
+          "label": "Nebraska"
+        },
+        {
+          "value": "NU",
+          "label": "Northwestern"
+        },
+        {
+          "value": "OSU",
+          "label": "Ohio State"
+        },
+        {
+          "value": "ORE",
+          "label": "Oregon"
+        },
+        {
+          "value": "ORST",
+          "label": "Oregon St"
+        },
+        {
+          "value": "PSU",
+          "label": "Penn State"
+        },
+        {
+          "value": "PUR",
+          "label": "Purdue"
+        },
+        {
+          "value": "RUTG",
+          "label": "Rutgers"
+        },
+        {
+          "value": "SDSU",
+          "label": "San Diego St"
+        },
+        {
+          "value": "TXST",
+          "label": "Texas St"
+        },
+        {
+          "value": "UCLA",
+          "label": "UCLA"
+        },
+        {
+          "value": "USC",
+          "label": "USC"
+        },
+        {
+          "value": "USU",
+          "label": "Utah State"
+        },
+        {
+          "value": "WASH",
+          "label": "Washington"
+        },
+        {
+          "value": "WSU",
+          "label": "Washington St"
+        },
+        {
+          "value": "WIS",
+          "label": "Wisconsin"
+        }
+      ],
+      "description": "My team, when My conference is Big Ten \u00b7 Pac-12."
+    },
+    "team_acc": {
+      "label": "Team: ACC \u00b7 American",
+      "type": "enum",
+      "default": "ARMY",
+      "options": [
+        {
+          "value": "ARMY",
+          "label": "Army"
+        },
+        {
+          "value": "BC",
+          "label": "Boston College"
+        },
+        {
+          "value": "CAL",
+          "label": "California"
+        },
+        {
+          "value": "CLT",
+          "label": "Charlotte"
+        },
+        {
+          "value": "CLEM",
+          "label": "Clemson"
+        },
+        {
+          "value": "DUKE",
+          "label": "Duke"
+        },
+        {
+          "value": "ECU",
+          "label": "East Carolina"
+        },
+        {
+          "value": "FAU",
+          "label": "FAU"
+        },
+        {
+          "value": "FSU",
+          "label": "Florida St"
+        },
+        {
+          "value": "GT",
+          "label": "Georgia Tech"
+        },
+        {
+          "value": "LOU",
+          "label": "Louisville"
+        },
+        {
+          "value": "MEM",
+          "label": "Memphis"
+        },
+        {
+          "value": "MIA",
+          "label": "Miami"
+        },
+        {
+          "value": "NAVY",
+          "label": "Navy"
+        },
+        {
+          "value": "NCSU",
+          "label": "NC State"
+        },
+        {
+          "value": "UNC",
+          "label": "North Carolina"
+        },
+        {
+          "value": "UNT",
+          "label": "North Texas"
+        },
+        {
+          "value": "PITT",
+          "label": "Pitt"
+        },
+        {
+          "value": "RICE",
+          "label": "Rice"
+        },
+        {
+          "value": "SMU",
+          "label": "SMU"
+        },
+        {
+          "value": "USF",
+          "label": "South Florida"
+        },
+        {
+          "value": "STAN",
+          "label": "Stanford"
+        },
+        {
+          "value": "SYR",
+          "label": "Syracuse"
+        },
+        {
+          "value": "TEM",
+          "label": "Temple"
+        },
+        {
+          "value": "TULN",
+          "label": "Tulane"
+        },
+        {
+          "value": "TLSA",
+          "label": "Tulsa"
+        },
+        {
+          "value": "UAB",
+          "label": "UAB"
+        },
+        {
+          "value": "UTSA",
+          "label": "UTSA"
+        },
+        {
+          "value": "UVA",
+          "label": "Virginia"
+        },
+        {
+          "value": "VT",
+          "label": "Virginia Tech"
+        },
+        {
+          "value": "WAKE",
+          "label": "Wake Forest"
+        }
+      ],
+      "description": "My team, when My conference is ACC \u00b7 American."
+    },
+    "team_mw": {
+      "label": "Team: MW \u00b7 Sun Belt \u00b7 Ind.",
+      "type": "enum",
+      "default": "AF",
+      "options": [
+        {
+          "value": "AF",
+          "label": "Air Force"
+        },
+        {
+          "value": "APP",
+          "label": "App State"
+        },
+        {
+          "value": "ARST",
+          "label": "Arkansas St"
+        },
+        {
+          "value": "CCU",
+          "label": "Coastal"
+        },
+        {
+          "value": "GASO",
+          "label": "GA Southern"
+        },
+        {
+          "value": "GAST",
+          "label": "Georgia St"
+        },
+        {
+          "value": "HAW",
+          "label": "Hawai'i"
+        },
+        {
+          "value": "JMU",
+          "label": "James Madison"
+        },
+        {
+          "value": "UL",
+          "label": "Louisiana"
+        },
+        {
+          "value": "LT",
+          "label": "Louisiana Tech"
+        },
+        {
+          "value": "MRSH",
+          "label": "Marshall"
+        },
+        {
+          "value": "NDSU",
+          "label": "N Dakota St"
+        },
+        {
+          "value": "NIU",
+          "label": "N Illinois"
+        },
+        {
+          "value": "NEV",
+          "label": "Nevada"
+        },
+        {
+          "value": "UNM",
+          "label": "New Mexico"
+        },
+        {
+          "value": "ND",
+          "label": "Notre Dame"
+        },
+        {
+          "value": "ODU",
+          "label": "Old Dominion"
+        },
+        {
+          "value": "SJSU",
+          "label": "San Jos\u00e9 St"
+        },
+        {
+          "value": "USA",
+          "label": "South Alabama"
+        },
+        {
+          "value": "USM",
+          "label": "Southern Miss"
+        },
+        {
+          "value": "TROY",
+          "label": "Troy"
+        },
+        {
+          "value": "CONN",
+          "label": "UConn"
+        },
+        {
+          "value": "ULM",
+          "label": "UL Monroe"
+        },
+        {
+          "value": "UNLV",
+          "label": "UNLV"
+        },
+        {
+          "value": "UTEP",
+          "label": "UTEP"
+        },
+        {
+          "value": "WYO",
+          "label": "Wyoming"
+        }
+      ],
+      "description": "My team, when My conference is MW \u00b7 Sun Belt \u00b7 Ind.."
+    },
+    "team_mac": {
+      "label": "Team: MAC \u00b7 CUSA",
+      "type": "enum",
+      "default": "AKR",
+      "options": [
+        {
+          "value": "AKR",
+          "label": "Akron"
+        },
+        {
+          "value": "BALL",
+          "label": "Ball State"
+        },
+        {
+          "value": "BGSU",
+          "label": "Bowling Green"
+        },
+        {
+          "value": "BUF",
+          "label": "Buffalo"
+        },
+        {
+          "value": "CMU",
+          "label": "C Michigan"
+        },
+        {
+          "value": "DEL",
+          "label": "Delaware"
+        },
+        {
+          "value": "EMU",
+          "label": "E Michigan"
+        },
+        {
+          "value": "FIU",
+          "label": "FIU"
+        },
+        {
+          "value": "JXST",
+          "label": "Jax State"
+        },
+        {
+          "value": "KENN",
+          "label": "Kennesaw St"
+        },
+        {
+          "value": "KENT",
+          "label": "Kent State"
+        },
+        {
+          "value": "LIB",
+          "label": "Liberty"
+        },
+        {
+          "value": "M-OH",
+          "label": "Miami OH"
+        },
+        {
+          "value": "MOST",
+          "label": "Missouri St"
+        },
+        {
+          "value": "MTSU",
+          "label": "MTSU"
+        },
+        {
+          "value": "NMSU",
+          "label": "New Mexico St"
+        },
+        {
+          "value": "OHIO",
+          "label": "Ohio"
+        },
+        {
+          "value": "SAC",
+          "label": "Sacramento St"
+        },
+        {
+          "value": "SHSU",
+          "label": "Sam Houston"
+        },
+        {
+          "value": "TOL",
+          "label": "Toledo"
+        },
+        {
+          "value": "MASS",
+          "label": "UMass"
+        },
+        {
+          "value": "WMU",
+          "label": "W Michigan"
+        },
+        {
+          "value": "WKU",
+          "label": "Western KY"
+        }
+      ],
+      "description": "My team, when My conference is MAC \u00b7 CUSA."
+    },
+    "team_sky": {
+      "label": "Team: Big Sky \u00b7 CAA",
+      "type": "enum",
+      "default": "BRY",
+      "options": [
+        {
+          "value": "BRY",
+          "label": "Bryant"
+        },
+        {
+          "value": "CP",
+          "label": "Cal Poly"
+        },
+        {
+          "value": "CAM",
+          "label": "Campbell"
+        },
+        {
+          "value": "EWU",
+          "label": "E Washington"
+        },
+        {
+          "value": "ELON",
+          "label": "Elon"
+        },
+        {
+          "value": "HAMP",
+          "label": "Hampton"
+        },
+        {
+          "value": "IDHO",
+          "label": "Idaho"
+        },
+        {
+          "value": "IDST",
+          "label": "Idaho St"
+        },
+        {
+          "value": "ME",
+          "label": "Maine"
+        },
+        {
+          "value": "MONM",
+          "label": "Monmouth"
+        },
+        {
+          "value": "MONT",
+          "label": "Montana"
+        },
+        {
+          "value": "MTST",
+          "label": "Montana St"
+        },
+        {
+          "value": "NAU",
+          "label": "N Arizona"
+        },
+        {
+          "value": "UNCO",
+          "label": "N Colorado"
+        },
+        {
+          "value": "NCAT",
+          "label": "NC A&T"
+        },
+        {
+          "value": "UNH",
+          "label": "New Hampshire"
+        },
+        {
+          "value": "PRST",
+          "label": "Portland St"
+        },
+        {
+          "value": "URI",
+          "label": "Rhode Island"
+        },
+        {
+          "value": "SHU",
+          "label": "Sacred Heart"
+        },
+        {
+          "value": "SUU",
+          "label": "Southern Utah"
+        },
+        {
+          "value": "STBK",
+          "label": "Stony Brook"
+        },
+        {
+          "value": "TOW",
+          "label": "Towson"
+        },
+        {
+          "value": "UALB",
+          "label": "UAlbany"
+        },
+        {
+          "value": "UCD",
+          "label": "UC Davis"
+        },
+        {
+          "value": "UTU",
+          "label": "Utah Tech"
+        },
+        {
+          "value": "WEB",
+          "label": "Weber St"
+        }
+      ],
+      "description": "My team, when My conference is Big Sky \u00b7 CAA."
+    },
+    "team_ivy": {
+      "label": "Team: Ivy \u00b7 MEAC \u00b7 MVFC",
+      "type": "enum",
+      "default": "BRWN",
+      "options": [
+        {
+          "value": "BRWN",
+          "label": "Brown"
+        },
+        {
+          "value": "CHST",
+          "label": "Chicago St"
+        },
+        {
+          "value": "COLU",
+          "label": "Columbia"
+        },
+        {
+          "value": "COR",
+          "label": "Cornell"
+        },
+        {
+          "value": "DART",
+          "label": "Dartmouth"
+        },
+        {
+          "value": "DSU",
+          "label": "Delaware St"
+        },
+        {
+          "value": "HARV",
+          "label": "Harvard"
+        },
+        {
+          "value": "HOW",
+          "label": "Howard"
+        },
+        {
+          "value": "ILST",
+          "label": "Illinois St"
+        },
+        {
+          "value": "INST",
+          "label": "Indiana St"
+        },
+        {
+          "value": "MRMK",
+          "label": "Merrimack"
+        },
+        {
+          "value": "MORG",
+          "label": "Morgan St"
+        },
+        {
+          "value": "MUR",
+          "label": "Murray St"
+        },
+        {
+          "value": "NCCU",
+          "label": "NC Central"
+        },
+        {
+          "value": "NORF",
+          "label": "Norfolk St"
+        },
+        {
+          "value": "UND",
+          "label": "North Dakota"
+        },
+        {
+          "value": "UNI",
+          "label": "Northern Iowa"
+        },
+        {
+          "value": "PENN",
+          "label": "Penn"
+        },
+        {
+          "value": "PRIN",
+          "label": "Princeton"
+        },
+        {
+          "value": "SDST",
+          "label": "S Dakota St"
+        },
+        {
+          "value": "SIU",
+          "label": "S Illinois"
+        },
+        {
+          "value": "SCST",
+          "label": "SC State"
+        },
+        {
+          "value": "SDAK",
+          "label": "South Dakota"
+        },
+        {
+          "value": "YALE",
+          "label": "Yale"
+        },
+        {
+          "value": "YSU",
+          "label": "Youngstown St"
+        }
+      ],
+      "description": "My team, when My conference is Ivy \u00b7 MEAC \u00b7 MVFC."
+    },
+    "team_nec": {
+      "label": "Team: NEC \u00b7 OVC \u00b7 Patriot",
+      "type": "enum",
+      "default": "BUCK",
+      "options": [
+        {
+          "value": "BUCK",
+          "label": "Bucknell"
+        },
+        {
+          "value": "CCSU",
+          "label": "C Connecticut"
+        },
+        {
+          "value": "CHSO",
+          "label": "Charleston So"
+        },
+        {
+          "value": "COLG",
+          "label": "Colgate"
+        },
+        {
+          "value": "DUQ",
+          "label": "Duquesne"
+        },
+        {
+          "value": "EIU",
+          "label": "E Illinois"
+        },
+        {
+          "value": "FOR",
+          "label": "Fordham"
+        },
+        {
+          "value": "GWEB",
+          "label": "Gardner-Webb"
+        },
+        {
+          "value": "GTWN",
+          "label": "Georgetown"
+        },
+        {
+          "value": "HC",
+          "label": "Holy Cross"
+        },
+        {
+          "value": "LAF",
+          "label": "Lafayette"
+        },
+        {
+          "value": "LEH",
+          "label": "Lehigh"
+        },
+        {
+          "value": "LIN",
+          "label": "Lindenwood"
+        },
+        {
+          "value": "LIU",
+          "label": "Long Island"
+        },
+        {
+          "value": "MERC",
+          "label": "Mercyhurst"
+        },
+        {
+          "value": "NHVN",
+          "label": "New Haven"
+        },
+        {
+          "value": "RICH",
+          "label": "Richmond"
+        },
+        {
+          "value": "RMU",
+          "label": "Robert Morris"
+        },
+        {
+          "value": "SEMO",
+          "label": "SE Missouri"
+        },
+        {
+          "value": "STO",
+          "label": "Stonehill"
+        },
+        {
+          "value": "TNST",
+          "label": "Tennessee St"
+        },
+        {
+          "value": "UTM",
+          "label": "UT Martin"
+        },
+        {
+          "value": "VILL",
+          "label": "Villanova"
+        },
+        {
+          "value": "WIU",
+          "label": "W Illinois"
+        },
+        {
+          "value": "WAG",
+          "label": "Wagner"
+        },
+        {
+          "value": "W&M",
+          "label": "William & Mary"
+        }
+      ],
+      "description": "My team, when My conference is NEC \u00b7 OVC \u00b7 Patriot."
+    },
+    "team_pio": {
+      "label": "Team: Pioneer \u00b7 SoCon \u00b7 Southland",
+      "type": "enum",
+      "default": "BTLR",
+      "options": [
+        {
+          "value": "BTLR",
+          "label": "Butler"
+        },
+        {
+          "value": "UTC",
+          "label": "Chattanooga"
+        },
+        {
+          "value": "DAV",
+          "label": "Davidson"
+        },
+        {
+          "value": "DAY",
+          "label": "Dayton"
+        },
+        {
+          "value": "DRKE",
+          "label": "Drake"
+        },
+        {
+          "value": "ETAM",
+          "label": "East Texas A&M"
+        },
+        {
+          "value": "ETSU",
+          "label": "ETSU"
+        },
+        {
+          "value": "FUR",
+          "label": "Furman"
+        },
+        {
+          "value": "HCU",
+          "label": "Hou Christian"
+        },
+        {
+          "value": "UIW",
+          "label": "Incarnate Word"
+        },
+        {
+          "value": "LAM",
+          "label": "Lamar"
+        },
+        {
+          "value": "MRST",
+          "label": "Marist"
+        },
+        {
+          "value": "MCN",
+          "label": "McNeese"
+        },
+        {
+          "value": "MER",
+          "label": "Mercer"
+        },
+        {
+          "value": "MORE",
+          "label": "Morehead St"
+        },
+        {
+          "value": "NWST",
+          "label": "N'Western St"
+        },
+        {
+          "value": "NICH",
+          "label": "Nicholls"
+        },
+        {
+          "value": "PRES",
+          "label": "Presbyterian"
+        },
+        {
+          "value": "SAM",
+          "label": "Samford"
+        },
+        {
+          "value": "USD",
+          "label": "San Diego"
+        },
+        {
+          "value": "SELA",
+          "label": "SE Louisiana"
+        },
+        {
+          "value": "SFA",
+          "label": "SF Austin"
+        },
+        {
+          "value": "STMN",
+          "label": "St Thomas"
+        },
+        {
+          "value": "STET",
+          "label": "Stetson"
+        },
+        {
+          "value": "TNTC",
+          "label": "Tennessee Tech"
+        },
+        {
+          "value": "CIT",
+          "label": "The Citadel"
+        },
+        {
+          "value": "VAL",
+          "label": "Valparaiso"
+        },
+        {
+          "value": "VMI",
+          "label": "VMI"
+        },
+        {
+          "value": "WCU",
+          "label": "W Carolina"
+        },
+        {
+          "value": "WOF",
+          "label": "Wofford"
+        }
+      ],
+      "description": "My team, when My conference is Pioneer \u00b7 SoCon \u00b7 Southland."
+    },
+    "team_swac": {
+      "label": "Team: SWAC \u00b7 UAC",
+      "type": "enum",
+      "default": "ACU",
+      "options": [
+        {
+          "value": "ACU",
+          "label": "Abilene Chrstn"
+        },
+        {
+          "value": "AAMU",
+          "label": "Alabama A&M"
+        },
+        {
+          "value": "ALST",
+          "label": "Alabama St"
+        },
+        {
+          "value": "ALCN",
+          "label": "Alcorn St"
+        },
+        {
+          "value": "UAPB",
+          "label": "AR-Pine Bluff"
+        },
+        {
+          "value": "APSU",
+          "label": "Austin Peay"
+        },
+        {
+          "value": "BCU",
+          "label": "Bethune"
+        },
+        {
+          "value": "CARK",
+          "label": "C Arkansas"
+        },
+        {
+          "value": "EKU",
+          "label": "E Kentucky"
+        },
+        {
+          "value": "FAMU",
+          "label": "Florida A&M"
+        },
+        {
+          "value": "GRAM",
+          "label": "Grambling"
+        },
+        {
+          "value": "JKST",
+          "label": "Jackson St"
+        },
+        {
+          "value": "MVSU",
+          "label": "Miss Valley St"
+        },
+        {
+          "value": "UNA",
+          "label": "North Alabama"
+        },
+        {
+          "value": "PV",
+          "label": "Prairie View"
+        },
+        {
+          "value": "SOU",
+          "label": "Southern"
+        },
+        {
+          "value": "TAR",
+          "label": "Tarleton St"
+        },
+        {
+          "value": "TXSO",
+          "label": "Texas Southern"
+        },
+        {
+          "value": "UWF",
+          "label": "West Florida"
+        },
+        {
+          "value": "WGA",
+          "label": "West Georgia"
+        }
+      ],
+      "description": "My team, when My conference is SWAC \u00b7 UAC."
+    },
+    "games": {
+      "label": "Show",
+      "type": "enum",
+      "default": "top",
+      "options": [
+        {
+          "value": "top",
+          "label": "My team + Top 25"
+        },
+        {
+          "value": "mine",
+          "label": "My team only"
+        }
+      ],
+      "description": "My team + Top 25: the followed team's game and the games of the AP Top 25."
+    },
+    "teams": {
+      "label": "Show teams as",
+      "type": "enum",
+      "default": "logos",
+      "options": [
+        {
+          "value": "logos",
+          "label": "Helmets"
+        },
+        {
+          "value": "text",
+          "label": "Letters"
+        }
+      ],
+      "description": "Pressing the knob switches it while the app runs."
+    },
+    "effects": {
+      "label": "Big play effects",
+      "type": "boolean",
+      "default": true,
+      "description": "Signs for touchdowns, field goals, turnovers and sacks, with the player's number and name when the feed gives them."
+    },
+    "down": {
+      "label": "Down & distance",
+      "type": "enum",
+      "default": "turns",
+      "description": "Always: the down (2&7) stays on screen, and the clock and the quarter take turns above it.",
+      "options": [
+        {
+          "value": "turns",
+          "label": "Takes turns with the clock"
+        },
+        {
+          "value": "always",
+          "label": "Always on screen"
+        }
+      ]
+    }
+  }
+}
