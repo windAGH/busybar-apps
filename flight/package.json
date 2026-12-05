@@ -1,7 +1,7 @@
 {
   "name": "flight",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A focus timer as a flight on the BUSY Bar: choose an airport and a time, get a ticket, and watch the sky go by.",
   "author": "Dennis Zhang",
   "license": "MIT",

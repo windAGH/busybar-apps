@@ -28,7 +28,7 @@ A flight keeps running while the app is closed and is picked up when you open it
 ## Settings
 
 - **Distance**: kilometres or miles.
-- **Real weather**: the clouds under the wing follow the weather where the flight is. Off: always a few clouds.
+- **Real weather**: the clouds under the wing follow the weather where the flight is; in rain or a storm, a dark deck below with soft lightning, and rain on landing if it rains there. Off: always a few clouds.
 - **Surprises**: now and then something odd drifts past the window.
 - **True sun and moon**: off, they are in the window whenever they are above the horizon. On, only when they really stand on your side of the aircraft.
 - **Start over**: flip this switch, either way, to clear where you are, the logbook and a flight in the air. Each flip starts over once. The airports' files stay.
@@ -42,6 +42,6 @@ A flight keeps running while the app is closed and is picked up when you open it
 ## Data and privacy
 
 - Airport tables: built from [OurAirports](https://ourairports.com/data/) (public domain) and the [OpenFlights](https://openflights.org/data.php) databases (Open Database License). They are in this repository under `flight/airports`, under the same licence.
-- Weather: the cloud cover at the aircraft's position from [Open-Meteo](https://open-meteo.com/) (no key, no account). Only a position rounded to 0.01 degree is sent.
+- Weather: the cloud cover and rain or storm at the aircraft's position from [Open-Meteo](https://open-meteo.com/) (no key, no account). Only a position rounded to 0.01 degree is sent.
 - Nothing else leaves the bar. Sun, moon and flight times (816 km/h plus 12 minutes) are worked out on the bar.
 - This app is not affiliated with any airline, airport or data provider.
