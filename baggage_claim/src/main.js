@@ -487,7 +487,7 @@ const MID = 8;                      // the row things lie about
 const SLOTS = 7;                    // places for things on screen
 const K = D.kinds, SPEED = D.speeds, PITCH = D.pitch;
 const BUSY = [1, 0.6, 1.6, 1];      // how far apart things come on each belt (2 is the busy one, 3 the quiet one)
-const Z = { ground: 1, slats: 2, thing: 10, wall: 40, flap: 41, shade: 50, glow: 52, dim: 55, tag: 60, lift: 64, title: 66, cover: 70,
+const Z = { ground: 1, slats: 2, thing: 10, wall: 40, flap: 41, shade: 50, glow: 52, dim: 59, tag: 60, lift: 64, title: 66, cover: 70,
 shutter: 80, signs: 82, splash: 90 };
 const TITLE_MS = 4000;              // the main screen stands this long over the running belt, then fades by itself
 const SPLASH_MS = 1500;             // the author's mark at the start (animations/splash.anim) plays this long
@@ -827,7 +827,7 @@ const left = leftOf(t, st, now);
 if (left + t.w <= WALL - 2) list.push(["t" + t.slot, 0, kind.f + t.v, "f0", -90, t.y, Z.thing + i, 120]);   // (waiting, its film loaded)
 else list.push(["t" + t.slot, 0, kind.f + t.v, "f" + frame, left + dx, t.y, Z.thing + i, 20]);
 if (kind.gl && light === "night") {
-const out = left < WALL, half = left < WALL + 2;
+const out = left + dx < WALL + 3, half = left + dx < WALL + 5;
 lamps.push(["n" + t.slot, 0, "n_" + kind.f, (half && !out ? "h" : "f") + frame, out ? OFFX : left + dx - kind.gl, 0, Z.glow + i, out ? 120 : 20]);
 }
 }
@@ -877,8 +877,13 @@ async function nextBelt() {
 let now = Date.now();
 const to = (belt + 1) % 4, pace = halt ? 0 : speed;
 const slab = (y) => ["lf", 0, "lift", "n" + (to + 1), 0, y, Z.lift, 120];
-tag = null;                                            // (a tag that was out goes with the belt it belonged to)
 let list = picture(now, Math.floor(dist), 0, pace);
+if (tag) {                                             // (a tag that was out goes with the belt it belonged to: its strips
+const strips = [];                                   // stand where they are till the slab covers them; the slab stays last)
+tagEls(strips, now, Math.floor(dist));
+for (let i = 0; i < strips.length; i++) list.splice(list.length - 1, 0, strips[i]);
+}
+tag = null;
 putDim(list, dimLast);                                 // (its dim stays till the slab covers the picture)
 dimLast = DIM_OFF;
 dimGone = 0;

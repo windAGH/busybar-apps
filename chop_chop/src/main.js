@@ -549,6 +549,7 @@ let backs = 0;
 let game = null;                    // { round, total, lastFood, bag }
 let R = null;                       // the round in play
 let overLine = 0, newBest = false, prevBest = 0;
+let shone = -1;                     // the overLine whose NEW BEST the light has run over (once a showing: a key or a turn stops it, never restarts it)
 let overAt = 0;                     // when the page after a game came up: presses in its first moment were meant for the knife
 let seed = ((D.seed || Date.now()) % 2147483646) + 1;
 function rnd() {
@@ -1172,7 +1173,7 @@ const wn = textWidth("" + pct, "bold"), x0 = 36 - ((wn + 1 + 4 + 5 + smallWidth(
 return { n: x0 + wn + 1, p: x0 + wn + 1, l: x0 + wn + 10 };
 }
 function resultEls(pct, line, lay, word, at, run) {
-const els = [black(), still(text("n", "" + pct, "bold", lay.n, 6, WHITE, "top_right", 3)), small("p", "%", lay.p, 8, GREY),
+const els = [black(), still(text("n", "" + pct, "bold", lay.n, 6, WHITE, "top_right", 4)), small("p", "%", lay.p, 8, GREY),
 small("l", line, lay.l, 8, run ? AMBER : GREY)];
 const w = chopWidth(word), vx = 36 - ((w + 1) >> 1), edge = at === 2 || at === 4;
 els.push(bitmap("v", chopXpm(word, word), at < 0 ? OFF : vx, at === 8 ? 1 : 0, 3),
@@ -1260,6 +1261,7 @@ await show(overEls(Math.round(game.total * steps[i]), lines[0][0], lines[0][1]))
 await sleep(55);
 }
 overLine = 0;
+shone = -1;
 where = "over";
 overAt = Date.now();
 if (TEST) console.log(APP + " over " + game.total);
@@ -1348,7 +1350,10 @@ return;
 if (where === "over") {
 const lines = overLines(), line = lines[overLine % 2], t0 = Date.now();
 await draw("over", overEls(game.total, line[0], line[1]));
-if (newBest && line[0] === "NEW BEST") await shine(line);
+if (newBest && line[0] === "NEW BEST" && shone !== overLine) {
+shone = overLine;
+await shine(line);
+}
 await idle(2400 - (Date.now() - t0));
 const k = keys();
 if (resetDue) return;

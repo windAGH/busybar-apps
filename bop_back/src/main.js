@@ -550,7 +550,8 @@ await sleep(520);
 g.shown = g.hearts;
 live.clear();                                  // (the hearts were changed by hand: the next page takes all of it away)
 for (let i = 0; i < HEARTS; i++) loose.push("c_h" + i);
-loose.push("c_bg", "c_r", "c_s", "c_k");
+loose.push("c_bg", "c_r");
+if (g.streak >= STREAK_FROM) loose.push("c_s", "c_k");      // (only if shown: an id not there fails the whole delete)
 await nap(Math.max(250, CARD_MS - (Date.now() - cardAt)));
 if (backs) {
 keys();
@@ -719,7 +720,7 @@ const me = res[best];
 me.done = true;
 me.d = Math.round(bd);
 me.perfect = Math.abs(bd) <= perfectMs;
-parts.push(contact(true, late ? null : me.perfect ? "p" : "g"));       // (still showing: it keeps its picture)
+parts.push(contact(true, me.perfect ? "p" : "g"));                    // (still showing: it takes this grade's picture)
 const then = [contact(false), mark("p_m" + best, me.k, me.perfect ? "p" : "g")];
 if (gagged) then.push(pose("up"));
 if (late) then.push(late);

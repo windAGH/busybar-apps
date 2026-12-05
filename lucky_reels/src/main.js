@@ -493,14 +493,16 @@ await put(lights);
 if (big) {
 await sleep(450);
 await post([over("zz_jp", "jackpot")]);
-await sleep(D.jackpot + 60);
+const j0 = Date.now();
+await until(j0 + D.jackpot - 200);             // the sign's last gold is fading: the reels light up again under it
+await put([labEl(true), valEl(win, true, 0)].concat(lights));     // and the bet's place says WIN, so that the page
+await until(j0 + D.jackpot + 60);
 await wipe(["zz_jp"]);
 ctl.turn = 0;
 ctl.ok = ctl.start = false;
 if (stopped) return;
-await put(lights);                             // and the reels light up again under it
 }
-await put([labEl(true), valEl(win, true, 0), film("g_fly", "coins", 0, 0, 7)]);
+await put((big ? [] : [labEl(true), valEl(win, true, 0)]).concat([film("g_fly", "coins", 0, 0, 7)]));
 await nap(300);                                  // the first coins are on their way
 await count(big ? 34 : 18);
 const end = (big ? Date.now() : t0) + 1500;
@@ -570,6 +572,7 @@ return true;
 };
 const IDLE = 5000;                  // a page at rest looks at the settings again this often (nothing is drawn for that)
 const GLEAM_AT = 3000;              // the game page at rest: this long after it came to rest a gleam crosses its symbols
+let gleamTill = 0;                  // until then the gleam's films still play
 async function gleam() {
 const parts = [];
 for (let k = 0; k < 3; k++) {
@@ -581,6 +584,12 @@ const c = film("g_ct", "coin_turn", 5, 1, 3);
 c.timeout = 2;
 parts.push(wire(c));
 await post(parts);
+gleamTill = Date.now() + 1200;                   // (the coin's film is the longest: 1.05 s)
+}
+function endGleam() {
+if (Date.now() >= gleamTill) return;
+for (const id of ["g_gl0", "g_gl1", "g_gl2", "g_ct"]) live.set(id, { s: "", t: 0 });
+gleamTill = 0;
 }
 async function step() {
 if (mode === "title") {                          // the main screen: it waits for a key
@@ -605,8 +614,10 @@ await nap(IDLE - GLEAM_AT);
 const k = keys();
 if (k.start) return spin();
 if (k.turn) await setBet(k.turn);
-else if (k.ok) mode = "info";
-else if (dirty) save();
+else if (k.ok) {
+endGleam();
+mode = "info";
+} else if (dirty) save();
 if (k.ok) infoAt = 0;
 } else if (mode === "info") {
 await draw("info" + infoAt, infoEls(infoAt));
@@ -683,6 +694,7 @@ settingsDue = Date.now() + IDLE;
 await readSettings();
 if (startOverAsked()) {                    // "Start over", flipped while the app runs: the card, the guide,
 await startOver();                       // a new game
+endGleam();
 await draw("card", cardEls());
 await put(bookEls(-1));                  // (the guide's pages are made while the card is read)
 await sleep(1500);
