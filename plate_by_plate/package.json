@@ -1,7 +1,7 @@
 {
   "name": "plate_by_plate",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A conveyor-belt sushi bar on the BUSY Bar: watch the plates glide by, take one, eat it, and return the empty plates for keepsakes.",
   "author": "Dennis Zhang",
   "license": "MIT",
