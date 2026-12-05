@@ -1583,8 +1583,9 @@ async function loadSeason() {
 // College (12/05): no champions' banner, only the countdown - "SEASON IS OVER / OFFSEASON" and the days to the next
 // season's first Saturday, from the end of the bowls to the kick-off. The feed's season (1.3 KB a type) says when the
 // regular season starts (its Week 0 Saturday: 23 Aug 2025, 22 Aug 2026) and when the postseason ends. A season the
-// feed has not set up yet (it does so on 1 February) gets the fourth Saturday of August, which Week 0 has been every
-// year since 2022. In the season itself (a week without our games is not the end of it) there is nothing to show.
+// feed has not set up yet (it does so about 1 February) gets the fourth Saturday of August, which Week 0 has been
+// every year since 2022 - from 2027 the Thursday before it. In the season itself (a week without our games is not the
+// end of it) there is nothing to show.
 async function loadCollegeSeason() {
   const now = seasonNow(), y = new Date(now).getUTCFullYear();
   const base = "/v2/sports/football/leagues/college-football/seasons/";
@@ -1598,12 +1599,16 @@ async function loadCollegeSeason() {
   };
   let kick = await at(y, 2, "startDate");
   if (kick && now >= kick) return null;          // this year's season has started: on, or its bowls
-  if (!kick) {                                   // January: last year's bowls first
-    const over = await at(y - 1, 3, "endDate");
-    if (!over || now < over) return null;
+  // last year's bowls first (12/05: asked even when this year's start is already known - were the feed to set up the
+  // new season before the title game, the countdown would have come in the middle of the bowls)
+  const over = await at(y - 1, 3, "endDate");
+  if (!over || now < over) return null;
+  if (!kick) {
     let d = 1;
     while (new Date(Date.UTC(y, 7, d)).getUTCDay() !== 6) d++;
-    kick = Date.UTC(y, 7, d + 21, 7);            // the fourth Saturday of August, midnight on the west coast
+    // the fourth Saturday of August, midnight on the west coast; from 2027 the Thursday before it, the NCAA's new
+    // first day for everyone (12/05: Week 0 folded into Week 1)
+    kick = Date.UTC(y, 7, d + 21 - (y >= 2027 ? 2 : 0), 7);
   }
   return { win: "", names: ["", "", ""], year: y - 1, at: 0, kick: kick, game: null };
 }
@@ -1634,6 +1639,13 @@ function seasonItems() {
 }
 
 let champFirst = 0;                 // when the champions' banner was first shown
+
+/** Whole days from today on the bar's clock to the day a season starts. The feed writes that day at 07:00 UTC
+ *  (midnight on the west coast), so its UTC date is the day itself. 12/05: counted in hours and rounded up, the
+ *  east and the middle of the country saw one day more every night from midnight to 2 or 3 am. */
+function daysTo(at) {
+  return Math.floor(at / 86400000) - Math.floor((seasonNow() + zoneMs) / 86400000);
+}
 
 /** One of those pages. */
 function seasonEls(g, p) {
@@ -1667,7 +1679,7 @@ function seasonEls(g, p) {
       scoreEl(p + "sh", String(t.hs), centred(digitsWidth(String(t.hs)), room[1], false), 7, awayWon ? "l" : "g", 5));
     return els;
   }
-  if (g.kind === "kick") return countdownEls(p, Math.ceil((season.kick - seasonNow()) / 86400000), "KICKOFF");
+  if (g.kind === "kick") return countdownEls(p, daysTo(season.kick), "KICKOFF");
   return [image(p + "cd", "images/card_off.png", 0, 0, 0, 72)];
 }
 
@@ -2210,18 +2222,22 @@ function gameEls(g, p, phase, at) {
     // count from the moment we first saw "Halftime", using the usual 13 minutes - an estimate. When it has run
     // out and the teams are still not back, the number goes and only "Half" is left.
     const left = g.half_since ? HALFTIME_MS - (Date.now() - g.half_since) : 0;
-    els.push(bar(p + "za", 1, 15, 3, 1, teamColour(g.away), 1), bar(p + "zh", 68, 15, 3, 1, teamColour(g.home), 1),
-      bar(p + "hb0", 4, 15, 64, 1, "#FFFFFF1C", 1));
+    // (the words first: they go to the bar in the same request, the lines after them. 12/05: the line and its light
+    // went first and "Half" stood over the down - "2&7" - for a moment)
     if (left > 0) {
       const sec = Math.floor(left / 1000);
-      // (the same line as in the hour before a game: it shrinks from both ends to the middle, a light running along it)
-      els.push({ id: p + "hfg", type: "animation", path: "animations/flow_g.anim", x: 4, y: 15, align: "top_left", loop: true,
-        section: "n" + Math.max(1, Math.min(32, Math.ceil(32 * left / HALFTIME_MS))), timeout: STILL, z_index: 2, _w: 64 },
-        text(p + "m1", "Half", "small", 36, -1, LIVE, "top_mid"),
+      els.push(text(p + "m1", "Half", "small", 36, -1, LIVE, "top_mid"),
         text(p + "m2", Math.floor(sec / 60) + ":" + pad2(sec % 60), "small", 36, 6, SOFT, "top_mid"));
     } else {
       // (its countdown moved away in the same request, as for "Soon")
       els.push(text(p + "m2", "-", "small", OFF, 6, LIVE), text(p + "m1", "Half", "small", 36, 4, LIVE, "top_mid"));
+    }
+    els.push(bar(p + "za", 1, 15, 3, 1, teamColour(g.away), 1), bar(p + "zh", 68, 15, 3, 1, teamColour(g.home), 1),
+      bar(p + "hb0", 4, 15, 64, 1, "#FFFFFF1C", 1));
+    if (left > 0) {
+      // (the same line as in the hour before a game: it shrinks from both ends to the middle, a light running along it)
+      els.push({ id: p + "hfg", type: "animation", path: "animations/flow_g.anim", x: 4, y: 15, align: "top_left", loop: true,
+        section: "n" + Math.max(1, Math.min(32, Math.ceil(32 * left / HALFTIME_MS))), timeout: STILL, z_index: 2, _w: 64 });
     }
     return els;
   }

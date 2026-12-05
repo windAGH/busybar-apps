@@ -1201,12 +1201,12 @@ throw err;                                 // no answer: asked again later, noth
 };
 let kick = await at(y, 2, "startDate");
 if (kick && now >= kick) return null;          // this year's season has started: on, or its bowls
-if (!kick) {                                   // January: last year's bowls first
 const over = await at(y - 1, 3, "endDate");
 if (!over || now < over) return null;
+if (!kick) {
 let d = 1;
 while (new Date(Date.UTC(y, 7, d)).getUTCDay() !== 6) d++;
-kick = Date.UTC(y, 7, d + 21, 7);            // the fourth Saturday of August, midnight on the west coast
+kick = Date.UTC(y, 7, d + 21 - (y >= 2027 ? 2 : 0), 7);
 }
 return { win: "", names: ["", "", ""], year: y - 1, at: 0, kick: kick, game: null };
 }
@@ -1229,6 +1229,9 @@ if (now - season.at < CHAMP_MS) return [page("champ"), page("title")];
 return season.kick > now ? [page("off"), page("kick")] : [page("off")];
 }
 let champFirst = 0;                 // when the champions' banner was first shown
+function daysTo(at) {
+return Math.floor(at / 86400000) - Math.floor((seasonNow() + zoneMs) / 86400000);
+}
 function seasonEls(g, p) {
 if (g.kind === "champ") {
 const els = [], now = Date.now();
@@ -1253,7 +1256,7 @@ els.push(scoreEl(p + "sa", String(t.as), centred(digitsWidth(String(t.as)), room
 scoreEl(p + "sh", String(t.hs), centred(digitsWidth(String(t.hs)), room[1], false), 7, awayWon ? "l" : "g", 5));
 return els;
 }
-if (g.kind === "kick") return countdownEls(p, Math.ceil((season.kick - seasonNow()) / 86400000), "KICKOFF");
+if (g.kind === "kick") return countdownEls(p, daysTo(season.kick), "KICKOFF");
 return [image(p + "cd", "images/card_off.png", 0, 0, 0, 72)];
 }
 function countdownEls(p, days, what) {
@@ -1631,16 +1634,18 @@ return els;
 }
 if (isHalf(g)) {
 const left = g.half_since ? HALFTIME_MS - (Date.now() - g.half_since) : 0;
-els.push(bar(p + "za", 1, 15, 3, 1, teamColour(g.away), 1), bar(p + "zh", 68, 15, 3, 1, teamColour(g.home), 1),
-bar(p + "hb0", 4, 15, 64, 1, "#FFFFFF1C", 1));
 if (left > 0) {
 const sec = Math.floor(left / 1000);
-els.push({ id: p + "hfg", type: "animation", path: "animations/flow_g.anim", x: 4, y: 15, align: "top_left", loop: true,
-section: "n" + Math.max(1, Math.min(32, Math.ceil(32 * left / HALFTIME_MS))), timeout: STILL, z_index: 2, _w: 64 },
-text(p + "m1", "Half", "small", 36, -1, LIVE, "top_mid"),
+els.push(text(p + "m1", "Half", "small", 36, -1, LIVE, "top_mid"),
 text(p + "m2", Math.floor(sec / 60) + ":" + pad2(sec % 60), "small", 36, 6, SOFT, "top_mid"));
 } else {
 els.push(text(p + "m2", "-", "small", OFF, 6, LIVE), text(p + "m1", "Half", "small", 36, 4, LIVE, "top_mid"));
+}
+els.push(bar(p + "za", 1, 15, 3, 1, teamColour(g.away), 1), bar(p + "zh", 68, 15, 3, 1, teamColour(g.home), 1),
+bar(p + "hb0", 4, 15, 64, 1, "#FFFFFF1C", 1));
+if (left > 0) {
+els.push({ id: p + "hfg", type: "animation", path: "animations/flow_g.anim", x: 4, y: 15, align: "top_left", loop: true,
+section: "n" + Math.max(1, Math.min(32, Math.ceil(32 * left / HALFTIME_MS))), timeout: STILL, z_index: 2, _w: 64 });
 }
 return els;
 }

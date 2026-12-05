@@ -1965,6 +1965,13 @@ function countdownEls(p, days, what) {
   text(p + "m3", what, "small", x1, 6, WHITE, "top_left", 3)];
 }
 
+/** Whole days from today on the bar's clock to the day a season starts. The feed writes that day at 07:00 UTC
+ *  (midnight on the west coast), so its UTC date is the day itself. 12/05: counted in hours and rounded up, the
+ *  east and the middle of the country saw one day more every night from midnight to 2 or 3 am. */
+function daysTo(at) {
+  return Math.floor(at / 86400000) - Math.floor((seasonNow() + zoneMs) / 86400000);
+}
+
 /** One of the pages of the season's end (seasonItems). */
 function seasonEls(g, p) {
   if (g.kind === "champ") {
@@ -2000,7 +2007,7 @@ function seasonEls(g, p) {
     els.push(a, h, bar(p + "sd", 34, 10, 4, 1, lose + "FF", 5));
     return els;
   }
-  if (g.kind === "tip") return countdownEls(p, Math.ceil((season.tip - seasonNow()) / 86400000), "TIP-OFF");
+  if (g.kind === "tip") return countdownEls(p, daysTo(season.tip), "TIP-OFF");
   return [image(p + "cd", "images/card_off.png", 0, 0, 0, 72)];
 }
 
