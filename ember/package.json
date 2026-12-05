@@ -1,7 +1,7 @@
 {
   "name": "ember",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A slingshot game on the BUSY Bar: sling a glowing ember at towers of ice and stone and knock out every gem.",
   "author": "Dennis Zhang",
   "license": "MIT",
