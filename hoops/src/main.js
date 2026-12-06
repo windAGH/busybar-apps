@@ -25,6 +25,7 @@ const D = {
   "line": {"ATL":"#E0283C","BKN":"#565B66","BOS":"#1E9E4E","CHA":"#12A5B8","CHI":"#DC1E3C","CLE":"#A81E4A","DAL":"#2A6BE0","DEN":"#2A4AA8","DET":"#2A50D0","GSW":"#2A55C8","HOU":"#E0183C","IND":"#FDBB30","LAC":"#2A4AA8","LAL":"#FDB927","MEM":"#5D82D0","MIA":"#B8183C","MIL":"#2C7A4B","MIN":"#2A66B0","NOP":"#27408F","NYK":"#1F6FE0","OKC":"#1A8CE0","ORL":"#1F6AE0","PHI":"#2A5FE8","PHX":"#6A3FD0","POR":"#E03A3E","SAC":"#7A45D8","SAS":"#C4CED4","TOR":"#D81E44","UTA":"#6A45D0","WAS":"#27408F"},
   "nameW": 30,
   "normal": {" ":4,"'":1,"-":3,"0":5,"1":5,"2":5,"3":5,"4":5,"5":5,"6":5,"7":5,"8":5,"9":5,"A":5,"B":5,"C":5,"D":5,"E":5,"F":5,"G":5,"H":5,"I":3,"J":4,"K":5,"L":4,"M":7,"N":5,"O":5,"P":5,"Q":5,"R":5,"S":5,"T":5,"U":5,"V":5,"W":7,"X":5,"Y":5,"Z":5},
+  "pd": {"r":[[62,127,99,99,99,99,99,99,127,62],[6,14,14,6,6,6,6,6,15,15],[62,127,99,7,14,28,56,112,127,127],[62,127,99,3,14,15,3,99,127,62],[6,14,30,54,102,127,127,6,6,6],[127,127,96,96,126,127,3,3,127,126],[62,127,96,96,126,127,99,99,127,62],[127,127,3,6,14,12,24,24,24,24],[62,127,99,99,62,127,99,99,127,62],[62,127,99,99,127,63,3,3,127,62]],"t":["#FFFFFF","#FFFDFA","#FFFAF4","#FFF7ED","#FFF4E5","#FFF1DD","#FFEDD5","#FFEACC","#FFE6C3","#FFE2BA"],"w":[7,4,7,7,7,7,7,7,7,7]},
   "plate": {"ATL":"#E0283C","BKN":"#565B66","BOS":"#106B40","CHA":"#7A45D8","CHI":"#DC1E3C","CLE":"#A81E4A","DAL":"#2A6BE0","DEN":"#2A4AA8","DET":"#2A50D0","GSW":"#2A55C8","HOU":"#E0183C","IND":"#2A4AA8","LAC":"#2A4AA8","LAL":"#7A45D8","MEM":"#3B498D","MIA":"#B8183C","MIL":"#2C7A4B","MIN":"#2A66B0","NOP":"#27408F","NYK":"#1F6FE0","OKC":"#0C4797","ORL":"#1F6AE0","PHI":"#2A5FE8","PHX":"#6A3FD0","POR":"#E03A3E","SAC":"#7A45D8","SAS":"#3A3D44","TOR":"#D81E44","UTA":"#6A45D0","WAS":"#27408F"},
   "roll": 150,
   "sd": {"r":[[14,27,27,27,27,27,14],[3,7,3,3,3,3,7],[14,27,3,6,12,24,31],[30,3,3,14,3,3,30],[3,7,11,19,31,3,3],[31,24,30,3,3,27,14],[14,24,24,30,27,27,14],[31,3,3,6,6,12,12],[14,27,27,14,27,27,14],[14,27,27,15,3,3,14]],"t":{"d":["#6E6E70","#6D6C6C","#6C6A67","#6B6762","#6A645C","#696156","#685E50"],"g":["#FFECA0","#FDE492","#FADA7F","#F7CE6A","#F3C254","#F0B53C","#ECA824"],"l":["#96783A","#927437","#8C6E33","#85682E","#7F6229","#775B24","#70541E"],"w":["#FFFFFF","#FFFCF7","#FFF7ED","#FFF2E1","#FFEDD5","#FFE8C8","#FFE2BA"]},"w":[5,3,5,5,5,5,5,5,5,5]},
@@ -2140,50 +2141,127 @@ function sameGame(a, b) {
 // animation, with its own one-pixel shadow. The sign leaves behind the same blind that changes the games.
 // Who did it, like on TV: when the feed names the shooter of a three, the word gives way to his line on the same
 // plate - a second animation (sign_who: the plate's shading again, after a hit of white) covers the moment the word
-// is taken away, and the app's own elements, made off-screen with the plate, are moved in: the jersey number on a
-// dark patch at the left, the name beside it. It stands for a second and a half.
+// is taken away, and the app's own elements, made off-screen with the plate, are moved in: the jersey number with its
+// shadow and a soft rim at the left, the name beside it. It stands for a second and a half.
 const SIGN_Z = 2147480000;
 const WHO_AFTER = 700, WHO_STAY = 1500;         // ms the word stands before the name comes, ms the name stands
 
-/** The shooter's line as elements: the number in the largest digits on a patch of the team's darkest shade, the
- *  name beside it in the widest of the bar's fonts that fits (bold, normal, small). A name too long even for the
- *  small letters: one in two parts (GILGEOUS-ALEXANDER) goes on two lines beside the number; one long word
- *  (ANTETOKOUNMPO) gets the whole width of the bottom line, under a smaller number and the word; and if that is
- *  not enough either, letters go from its end. */
-function whoEls(who, shade, tag) {
+// A player's number on his card (12/05: it stood on a dark box, which read as a hard square at the LEDs' size): the
+// bar's extra_large digits (D.pd, ten rows, a plain 0; small = the scores' seven-row ones, D.sd) drawn as one picture,
+// white to a warm white, with the shadow the writing has (one column right, one row down, in the plate's shade) and a
+// soft dark rim that follows the figures, one pixel wide and fainter at the corners - no box. The rim is laid as the
+// plate looks there under the film's shading (darker towards the foot, in steps: a picture may have 31 colours at
+// most) and keeps off the plate's own rim (rows 0 and 15, columns 0-1 and 70-71). x, y: the figures' top left.
+const numbersMade = new Map();
+
+function numberWide(num, small) {
+  const F = small ? D.sd : D.pd;
+  let w = num.length - 1;
+  for (let i = 0; i < num.length; i++) w += F.w[num.charCodeAt(i) - 48] || 5;
+  return w;
+}
+
+function numberEl(id, num, x, y, plate, shade, z, small) {
+  const key = [num, x, y, plate, shade, small ? 1 : 0].join(",");
+  let made = numbersMade.get(key);
+  if (!made) {
+    const F = small ? D.sd : D.pd, tone = small ? F.t.w : F.t, tall = F.r[0].length, lit = {};
+    let cx = x;
+    for (let i = 0; i < num.length; i++) {
+      const d = num.charCodeAt(i) - 48, w = F.w[d];
+      for (let r = 0; r < tall; r++) {
+        for (let k = 0; k < w; k++) if (F.r[d][r] >> (w - 1 - k) & 1) lit[(y + r) * 100 + cx + k] = 1;
+      }
+      cx += w + 1;
+    }
+    const rgb = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+    const hex = (c) => "#" + c.map((v) => (256 + Math.round(v)).toString(16).slice(1)).join("").toUpperCase();
+    const toward = (a, b, k) => a.map((v, i) => v + (b[i] - v) * k);
+    const lum = (c) => c[0] * 0.3 + c[1] * 0.59 + c[2] * 0.11;
+    const p = rgb(plate), sh = rgb(shade), dark = lum(sh) < lum(p) ? sh : toward(p, [0, 0, 0], 0.6);   // (a black plate's shade is lighter than it)
+    const keys = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ", pal = {}, list = [];
+    const keyOf = (c) => {
+      if (!pal[c]) {
+        pal[c] = keys[list.length];
+        list.push(pal[c] + " c " + c);
+      }
+      return pal[c];
+    };
+    const x0 = Math.max(2, x - 1), x1 = Math.min(69, cx - 1), y0 = Math.max(1, y - 1), y1 = Math.min(14, y + tall);
+    const lines = [];
+    for (let yy = y0; yy <= y1; yy++) {
+      const under = toward(p, [0, 0, 24], Math.round(6 * Math.pow(yy / 15, 1.6)) / 20);     // (the film's shading)
+      let line = "";
+      for (let xx = x0; xx <= x1; xx++) {
+        if (lit[yy * 100 + xx]) {
+          line += keyOf(tone[yy - y]);
+          continue;
+        }
+        const on = (dx, dy) => lit[(yy + dy) * 100 + xx + dx];
+        line += on(-1, -1) ? keyOf(hex(sh))                                                 // the shadow
+          : on(-1, 0) || on(1, 0) || on(0, -1) || on(0, 1) ? keyOf(hex(toward(under, dark, 0.45)))   // the rim
+          : on(-1, 1) || on(1, -1) || on(1, 1) ? keyOf(hex(toward(under, dark, 0.2))) : ".";        // its corners
+      }
+      lines.push(line);
+    }
+    made = { x: x0, y: y0, data: "! XPM2\n" + (x1 - x0 + 1) + " " + lines.length + " " + (list.length + 1) + " 1\n. c none\n" +
+      list.join("\n") + "\n" + lines.join("\n") };
+    if (numbersMade.size > 16) numbersMade.clear();
+    numbersMade.set(key, made);
+  }
+  return { id: id, type: "xpmbitmap", x: made.x, y: made.y, align: "top_left", timeout: T, z_index: z, data: made.data };
+}
+
+// The plate (12/05): the team's colour with its corners cut, as the films over it cut them - two rectangles, so a
+// card looks the same in every frame.
+function plateEls(team, up) {
+  const z = SIGN_Z + up, colour = (D.plate[team] || "#4A5060") + "FF";
+  const box = (id, x, y, w, h, c, zi) => ({ id: id, type: "rectangle", x: x, y: y, width: w, height: h, fill: "solid",
+    fill_colors: [c], border_width: 0, timeout: T, z_index: zi });
+  return [box("zz_s0", 2, 0, 68, 16, colour, z), box("zz_sp", 1, 1, 70, 14, colour, z)];
+}
+
+/** The shooter's line as elements: the number in the big digits with a shadow and a soft rim (no box: numberEl),
+ *  the name beside it in the widest of the bar's fonts that fits (bold, normal, small). A name too long even for the small
+ *  letters: one in two parts (GILGEOUS-ALEXANDER) goes on two lines beside the number; one long word (ANTETOKOUNMPO)
+ *  gets the whole width of the bottom line, under a smaller number and the word; and if that is not enough either,
+ *  letters go from its end. Even margins (12/05): the writing within columns 4-67, the number's ten rows on rows
+ *  3-12 from column 4, like the football cards. */
+function whoEls(who, shade, tag, plate) {
   const els = [];
+  let END = 68;                                  // (the writing ends on column 67 at the latest)
   const line = (id, str, font, x, y, colour) => {
     els.push({ id: id + "s", type: "text", text: str, font: font, x: x + 1, y: y + 1, align: "top_left", color: shade,
       timeout: T, z_index: SIGN_Z + 5 }, { id: id, type: "text", text: str, font: font, x: x, y: y, align: "top_left",
       color: colour || WHITE, timeout: T, z_index: SIGN_Z + 6 });
   };
-  const patch = (font, tall, y) => {             // the number on its patch; returns the column the name starts at
-    if (!who.num) return 3;
-    const wn = textWidth(who.num, font);
-    els.push({ id: "zz_w0", type: "rectangle", x: 1, y: 1, width: wn + 6, height: tall, fill: "solid", fill_colors: [shade],
-      border_width: 0, timeout: T, z_index: SIGN_Z + 5 }, { id: "zz_w1", type: "text", text: who.num, font: font,
-      x: 4, y: y, align: "top_left", color: WHITE, timeout: T, z_index: SIGN_Z + 6 });
-    return wn + 10;
+  const number = (y, small) => {                 // the number at the left; returns the column the name starts at
+    if (!who.num) return 4;
+    els.push(numberEl("zz_w1", who.num, 4, y, plate || "#4A5060", shade, SIGN_Z + 5, small));
+    return 4 + numberWide(who.num, small) + 4;   // (three clear columns after the number's shadow)
   };
   let name = who.name;
-  const xl = who.num ? textWidth(who.num, "extra_large") + 10 : 3;
+  const xl = who.num ? numberWide(who.num) + 8 : 4;
+  // (without a number, a name that needs them gets the room it had before: from column 3, 67 columns)
+  const wide = !who.num && name && smallWidth(name) > END - 4 - (tag ? textWidth(tag, "bold") + 2 : 0);
+  if (wide) END = 71;
   // a tag ("+2") at the right end takes its room from the name's: in a smaller font if need be - but only while the
   // name still goes on one line that way; else the name keeps all the room and the tag is left out
-  if (tag && name && smallWidth(name) > 70 - xl - textWidth(tag, "bold") - 2) tag = "";
+  if (tag && name && smallWidth(name) > END - xl - textWidth(tag, "bold") - 2) tag = "";
   // (12/04: bold whenever it goes with two dark columns before the tag - BROWN +2 fell back to the thin letters)
-  const room = 70 - xl - (tag ? textWidth(tag, "bold") + 2 : 0);
+  const room = END - xl - (tag ? textWidth(tag, "bold") + 2 : 0);
   const font = textWidth(name, "bold") <= room ? "bold" : textWidth(name, "normal") <= room ? "normal" : "small";
   if (!name || smallWidth(name) <= room) {       // one line beside the number
-    let x = patch("extra_large", 14, 1);
+    let x = number(3);
     if (!who.num && name) {                      // no number: the name (and the tag) in the middle of the card
       const all = textWidth(name, font) + (tag ? 4 + textWidth(tag, "bold") : 0);
-      x = Math.max(3, 36 - (all >> 1));
+      x = Math.max(wide ? 3 : 4, 36 - (all >> 1));
       line("zz_w2", name, font, x, font === "small" ? 3 : 2);
       if (tag) line("zz_w4", tag, "bold", x + textWidth(name, font) + 4, 2, WARN);
       return els;
     }
     if (name) line("zz_w2", name, font, x, font === "small" ? 3 : 2);
-    if (tag && (name ? x + textWidth(name, font) : x) + 2 + textWidth(tag, "bold") <= 70) line("zz_w4", tag, "bold", 70 - textWidth(tag, "bold"), 2, WARN);
+    if (tag && (name ? x + textWidth(name, font) : x) + 2 + textWidth(tag, "bold") <= END) line("zz_w4", tag, "bold", END - textWidth(tag, "bold"), 2, WARN);
     return els;
   }
   let cut = -1;                                  // two lines: at the last hyphen or space that leaves both parts short enough
@@ -2191,15 +2269,16 @@ function whoEls(who, shade, tag) {
     if ((name[i] === "-" || name[i] === " ") && smallWidth(name.slice(0, i + 1)) <= room && smallWidth(name.slice(i + 1)) <= room) cut = i;
   }
   if (cut > 0) {
-    const x = patch("extra_large", 14, 1);
+    const x = number(3);
     line("zz_w2", name.slice(0, name[cut] === " " ? cut : cut + 1), "small", x, 0);
     line("zz_w3", name.slice(cut + 1), "small", x, 7);
     return els;
   }
-  const x = patch("bold", 8, -1);                // one long word: the bottom line to itself
+  const x = number(1, true);                     // one long word: the bottom line to itself (the number on rows 1-7)
   if (who.num) line("zz_w3", "3 POINTER", "small", x, 0, "#E4F1FFFF");
-  while (name && smallWidth(name) > 66) name = name.slice(0, -1);
-  line("zz_w2", name, "small", 3, 8);
+  const most = smallWidth(name) > 64 ? 66 : 64;  // (as before, 3-68, when it needs the two columns)
+  while (name && smallWidth(name) > most) name = name.slice(0, -1);
+  line("zz_w2", name, "small", Math.max(3, 36 - (smallWidth(name) >> 1)), 8);
   return els;
 }
 
@@ -2210,11 +2289,10 @@ const TWO_STAY = 1800, TWO_GAP = 6000;
 async function playCard(s, g) {
   const team = s.side === "home" ? g.home : g.away;
   const shade = (D.shade[team] || "#101018") + "FF";
-  const plate = [{ id: "zz_s0", type: "rectangle", x: 0, y: 0, width: 72, height: 16, fill: "solid",
-    fill_colors: [(D.plate[team] || "#4A5060") + "FF"], border_width: 0, timeout: T, z_index: SIGN_Z }];
+  const plate = plateEls(team, 0);
   let who;
   try {
-    who = whoEls(s.who, shade, s.text);
+    who = whoEls(s.who, shade, s.text, D.plate[team]);
   } catch (err) {
     return;                                      // no card rather than a wrong one
   }
@@ -2245,8 +2323,7 @@ async function playSign(s, g) {
   const plate = [], words = [];
   let who = [];
   if (team !== null) {
-    plate.push({ id: "zz_s0", type: "rectangle", x: 0, y: 0, width: 72, height: 16, fill: "solid",
-      fill_colors: [(D.plate[team] || "#4A5060") + "FF"], border_width: 0, timeout: T, z_index: SIGN_Z });
+    plate.push.apply(plate, plateEls(team, 0));
     const shade = (D.shade[team] || "#101018") + "FF";
     const put = (id, str, font, x, y) => {
       words.push({ id: id + "s", type: "text", text: str, font: font, x: x + 1, y: y + 1, align: "top_right", color: shade,
@@ -2256,7 +2333,7 @@ async function playSign(s, g) {
     if (s.kind === "run") put("zz_s1", s.text, "extra_large", 33, 1);
     if (s.kind === "lead") put("zz_s1", team.slice(0, 3), "bold", 25, 2);
     try {
-      if (s.kind === "three" && s.who && D.sign.who) who = whoEls(s.who, shade);
+      if (s.kind === "three" && s.who && D.sign.who) who = whoEls(s.who, shade, "", D.plate[team]);
     } catch (err) {
       who = [];                                  // the sign plays without the name
     }

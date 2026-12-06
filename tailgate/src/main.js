@@ -26,6 +26,7 @@ const D = {
   "logo": {"AAMU":[15,14,0,-1],"ACU":[14,14,0,0],"AF":[14,9,0,0],"AKR":[14,14,0,0],"ALA":[14,14,0,0],"ALCN":[14,14,0,0],"ALST":[14,14,0,0],"APP":[14,14,0,0],"APSU":[15,14,0,-1],"ARIZ":[14,13,0,0],"ARK":[14,14,0,0],"ARMY":[15,14,0,-1],"ARST":[14,14,0,0],"ASU":[14,14,0,0],"AUB":[14,14,0,0],"BALL":[14,14,0,0],"BAY":[14,13,0,0],"BC":[14,9,0,0],"BCU":[14,14,0,0],"BGSU":[15,14,0,-1],"BOIS":[14,13,0,0],"BRWN":[15,14,0,-1],"BRY":[14,13,0,0],"BTLR":[14,14,0,0],"BUCK":[15,14,0,-1],"BUF":[14,14,0,0],"BYU":[14,13,0,0],"CAL":[14,14,0,0],"CAM":[14,14,0,0],"CARK":[15,14,0,-1],"CCSU":[15,14,0,-1],"CCU":[14,14,0,0],"CHSO":[15,14,0,-1],"CHST":[14,14,0,0],"CIN":[14,13,0,0],"CIT":[14,12,0,0],"CLEM":[14,14,0,0],"CLT":[14,13,0,0],"CMU":[14,14,0,0],"COLG":[14,14,0,0],"COLO":[14,14,0,0],"COLU":[14,14,0,0],"CONN":[15,14,0,-1],"COR":[14,14,0,0],"CP":[14,9,0,0],"CSU":[14,14,0,0],"DART":[14,14,0,0],"DAV":[14,14,0,0],"DAY":[14,13,0,0],"DEL":[14,14,0,0],"DRKE":[15,14,0,-1],"DSU":[14,14,0,0],"DUKE":[15,14,0,-1],"DUQ":[14,14,0,0],"ECU":[14,14,0,0],"EIU":[14,13,0,0],"EKU":[14,14,0,0],"ELON":[14,14,0,0],"EMU":[14,14,0,0],"ETAM":[14,14,0,0],"ETSU":[14,14,0,0],"EWU":[14,14,0,0],"FAMU":[14,14,0,0],"FAU":[14,14,0,0],"FIU":[14,13,0,0],"FLA":[14,14,0,0],"FOR":[14,14,0,0],"FRES":[14,14,0,0],"FSU":[14,14,0,0],"FUR":[14,14,0,0],"GASO":[15,14,0,-1],"GAST":[14,14,0,0],"GRAM":[15,14,0,-1],"GT":[14,8,0,0],"GTWN":[14,14,0,0],"GWEB":[15,14,0,-1],"HAMP":[15,14,0,-1],"HARV":[15,14,0,-1],"HAW":[14,14,0,0],"HC":[14,9,0,0],"HCU":[14,14,0,0],"HOU":[14,14,0,0],"HOW":[14,14,0,0],"IDHO":[14,13,0,0],"IDST":[14,14,0,0],"ILL":[14,13,0,0],"ILST":[14,14,0,0],"INST":[14,14,0,0],"IOWA":[14,13,0,0],"ISU":[14,13,0,0],"IU":[14,8,0,0],"JKST":[14,14,0,0],"JMU":[14,14,0,0],"JXST":[14,14,0,0],"KENN":[15,14,0,-1],"KENT":[14,14,0,0],"KSU":[14,14,0,0],"KU":[14,9,0,0],"LAF":[14,14,0,0],"LAM":[14,14,0,0],"LEH":[14,14,0,0],"LIB":[14,13,0,0],"LIN":[14,13,0,0],"LIU":[14,13,0,0],"LOU":[14,14,0,0],"LSU":[14,14,0,0],"LT":[14,8,0,0],"M-OH":[14,14,0,0],"MASS":[15,14,0,-1],"MCN":[14,14,0,0],"MD":[14,10,0,0],"ME":[14,10,0,0],"MEM":[14,14,0,0],"MER":[14,14,0,0],"MERC":[15,14,0,-1],"MIA":[14,14,0,0],"MICH":[14,13,0,0],"MINN":[14,13,0,0],"MISS":[14,13,0,0],"MIZ":[14,14,0,0],"MONM":[15,14,0,-1],"MONT":[14,14,0,0],"MORE":[15,14,0,-1],"MORG":[15,14,0,-1],"MOST":[14,14,0,0],"MRMK":[15,14,0,-1],"MRSH":[15,14,0,-1],"MRST":[14,14,0,0],"MSST":[14,14,0,0],"MSU":[14,14,0,0],"MTST":[14,14,0,0],"MTSU":[14,14,0,0],"MUR":[14,14,0,0],"MVSU":[15,14,0,-1],"NAU":[14,14,0,0],"NAVY":[15,14,0,-1],"NCAT":[14,14,0,0],"NCCU":[15,14,0,-1],"NCSU":[15,14,0,-1],"ND":[14,9,0,0],"NDSU":[15,14,0,-1],"NEB":[14,14,0,0],"NEV":[14,14,0,0],"NHVN":[15,14,0,-1],"NICH":[14,13,0,0],"NIU":[14,13,0,0],"NMSU":[15,14,0,-1],"NORF":[15,14,0,-1],"NU":[14,9,0,0],"NWST":[14,14,0,0],"ODU":[14,14,0,0],"OHIO":[14,13,0,0],"OKST":[14,14,0,0],"ORE":[14,14,0,0],"ORST":[14,14,0,0],"OSU":[14,14,0,0],"OU":[14,9,0,0],"PENN":[15,14,0,-1],"PITT":[14,14,0,0],"PRES":[15,14,0,-1],"PRIN":[14,13,0,0],"PRST":[14,14,0,0],"PSU":[14,14,0,0],"PUR":[14,14,0,0],"PV":[14,10,0,0],"RICE":[14,13,0,0],"RICH":[14,13,0,0],"RMU":[14,14,0,0],"RUTG":[14,14,0,0],"SAC":[14,14,0,0],"SAM":[14,14,0,0],"SC":[14,9,0,0],"SCST":[14,14,0,0],"SDAK":[15,14,0,-1],"SDST":[14,14,0,0],"SDSU":[15,14,0,-1],"SELA":[14,14,0,0],"SEMO":[15,14,0,-1],"SFA":[14,14,0,0],"SHSU":[15,14,0,-1],"SHU":[14,14,0,0],"SIU":[14,13,0,0],"SJSU":[15,14,0,-1],"SMU":[14,14,0,0],"SOU":[14,14,0,0],"STAN":[14,14,0,0],"STBK":[14,14,0,0],"STET":[14,14,0,0],"STMN":[14,14,0,0],"STO":[14,13,0,0],"SUU":[14,14,0,0],"SYR":[14,13,0,0],"TA&M":[14,14,0,0],"TAR":[14,13,0,0],"TCU":[14,13,0,0],"TEM":[14,14,0,0],"TENN":[14,14,0,0],"TEX":[14,13,0,0],"TLSA":[14,14,0,0],"TNST":[14,14,0,0],"TNTC":[14,14,0,0],"TOL":[14,13,0,0],"TOW":[14,14,0,0],"TROY":[14,14,0,0],"TTU":[14,12,0,0],"TULN":[14,14,0,0],"TXSO":[14,14,0,0],"TXST":[14,14,0,0],"UAB":[14,14,0,0],"UALB":[14,14,0,0],"UAPB":[15,14,0,-1],"UCD":[14,14,0,0],"UCF":[14,14,0,0],"UCLA":[14,14,0,0],"UGA":[14,14,0,0],"UIW":[14,14,0,0],"UK":[14,9,0,0],"UL":[14,9,0,0],"ULM":[14,14,0,0],"UNA":[14,14,0,0],"UNC":[14,14,0,0],"UNCO":[15,14,0,-1],"UND":[14,14,0,0],"UNH":[14,14,0,0],"UNI":[14,13,0,0],"UNLV":[14,14,0,0],"UNM":[14,14,0,0],"UNT":[14,13,0,0],"URI":[14,13,0,0],"USA":[14,14,0,0],"USC":[14,14,0,0],"USD":[14,14,0,0],"USF":[14,14,0,0],"USM":[14,14,0,0],"USU":[14,14,0,0],"UTAH":[14,14,0,0],"UTC":[14,13,0,0],"UTEP":[14,14,0,0],"UTM":[14,14,0,0],"UTSA":[14,14,0,0],"UTU":[14,13,0,0],"UVA":[14,14,0,0],"UWF":[14,14,0,0],"VAL":[14,14,0,0],"VAN":[14,14,0,0],"VILL":[14,13,0,0],"VMI":[14,14,0,0],"VT":[14,9,0,0],"W&M":[14,11,0,0],"WAG":[14,14,0,0],"WAKE":[15,14,0,-1],"WASH":[15,14,0,-1],"WCU":[14,14,0,0],"WEB":[14,14,0,0],"WGA":[14,14,0,0],"WIS":[14,14,0,0],"WIU":[14,14,0,0],"WKU":[14,14,0,0],"WMU":[14,14,0,0],"WOF":[14,14,0,0],"WSU":[14,14,0,0],"WVU":[14,14,0,0],"WYO":[14,14,0,0],"XXX":[14,13],"YALE":[14,14,0,0],"YSU":[14,13,0,0]},
   "nameW": 46,
   "normal": {"0":5,"1":5,"2":5,"3":5,"4":5,"5":5,"6":5,"7":5,"8":5,"9":5},
+  "pd": {"r":[[62,127,99,99,99,99,99,99,127,62],[6,14,14,6,6,6,6,6,15,15],[62,127,99,7,14,28,56,112,127,127],[62,127,99,3,14,15,3,99,127,62],[6,14,30,54,102,127,127,6,6,6],[127,127,96,96,126,127,3,3,127,126],[62,127,96,96,126,127,99,99,127,62],[127,127,3,6,14,12,24,24,24,24],[62,127,99,99,62,127,99,99,127,62],[62,127,99,99,127,63,3,3,127,62]],"t":["#FFFFFF","#FFFDFA","#FFFAF4","#FFF7ED","#FFF4E5","#FFF1DD","#FFEDD5","#FFEACC","#FFE6C3","#FFE2BA"],"w":[7,4,7,7,7,7,7,7,7,7]},
   "plate": {"AAMU":"#790000","ACU":"#592D82","AF":"#003594","AKR":"#062C60","ALA":"#9E1B32","ALCN":"#570066","ALST":"#15110A","APP":"#3D3D3D","APSU":"#C8102E","ARIZ":"#CC0033","ARK":"#9D2235","ARMY":"#3D3D3D","ARST":"#CC092F","ASU":"#8C1D40","AUB":"#003066","BALL":"#BA0C2F","BAY":"#174F3A","BC":"#8C2232","BCU":"#7B1831","BGSU":"#B11F00","BOIS":"#0033A0","BRWN":"#5A290C","BRY":"#3D3D3D","BTLR":"#0D1361","BUCK":"#00316E","BUF":"#005BBB","BYU":"#0047BA","CAL":"#062C60","CAM":"#3D3D3D","CARK":"#616264","CCSU":"#1B49A2","CCU":"#006F71","CHSO":"#2E3192","CHST":"#60626A","CIN":"#3D3D3D","CIT":"#537094","CLEM":"#AB2F00","CLT":"#006644","CMU":"#660034","COLG":"#821019","COLO":"#15110A","COLU":"#536799","CONN":"#102F56","COR":"#B31B1B","CP":"#1E4D2B","CSU":"#00662F","DART":"#006638","DAV":"#3D3D3D","DAY":"#CE1141","DEL":"#00539F","DRKE":"#005596","DSU":"#486A9F","DUKE":"#00539B","DUQ":"#002F66","ECU":"#592A8A","EIU":"#3D3D3D","EKU":"#861F41","ELON":"#15110A","EMU":"#006938","ETAM":"#3D3D3D","ETSU":"#002F66","EWU":"#A10022","FAMU":"#AA3C10","FAU":"#003366","FIU":"#0D2C59","FLA":"#0021A5","FOR":"#830032","FRES":"#DB0032","FSU":"#782F40","FUR":"#582C83","GASO":"#062C60","GAST":"#0039A6","GRAM":"#A64600","GT":"#15110A","GTWN":"#161254","GWEB":"#C12535","HAMP":"#0067AC","HARV":"#A51C30","HAW":"#006640","HC":"#582C83","HCU":"#00539C","HOU":"#C8102E","HOW":"#003C66","IDHO":"#3D3D3D","IDST":"#A74B00","ILL":"#B22700","ILST":"#CE1126","INST":"#00669A","IOWA":"#41393B","ISU":"#C8102E","IU":"#970310","JKST":"#123297","JMU":"#450084","JXST":"#CC0000","KENN":"#B06C1B","KENT":"#002766","KSU":"#360B5B","KU":"#0051BA","LAF":"#790000","LAM":"#3D3D3D","LEH":"#6C2B2A","LIB":"#0C2B5A","LIN":"#3D3D3D","LIU":"#60626A","LOU":"#C9001F","LSU":"#461D76","LT":"#003087","M-OH":"#C41230","MASS":"#881C1C","MCN":"#00529C","MD":"#E03A3E","ME":"#084485","MEM":"#004991","MER":"#B23F16","MERC":"#3D3D3D","MIA":"#AA3812","MICH":"#003466","MINN":"#5E0A2F","MISS":"#486A9F","MIZ":"#A86B1A","MONM":"#07225F","MONT":"#751D4A","MORE":"#094FA3","MORG":"#014786","MOST":"#66000A","MRMK":"#3D3D3D","MRSH":"#007B3E","MRST":"#E53730","MSST":"#5D1725","MSU":"#1B4B3F","MTST":"#002366","MTSU":"#036EB7","MUR":"#002F66","MVSU":"#006631","NAU":"#003976","NAVY":"#002666","NCAT":"#004684","NCCU":"#880023","NCSU":"#CC0000","ND":"#8C5600","NDSU":"#026442","NEB":"#E31937","NEV":"#062C60","NHVN":"#062C60","NICH":"#C41230","NIU":"#C8102E","NMSU":"#7E141B","NORF":"#007A53","NU":"#4E2A84","NWST":"#492F91","ODU":"#003768","OHIO":"#174F3A","OKST":"#B12800","ORE":"#006743","ORST":"#DC4405","OSU":"#BA0C2F","OU":"#990000","PENN":"#082A74","PITT":"#003594","PRES":"#194896","PRIN":"#3D3D3D","PRST":"#00663E","PSU":"#091D5D","PUR":"#15110A","PV":"#582C83","RICE":"#002466","RICH":"#9E0712","RMU":"#002C66","RUTG":"#CC0033","SAC":"#006646","SAM":"#005485","SC":"#73000A","SCST":"#7D1315","SDAK":"#CD1241","SDST":"#0033A0","SDSU":"#A6192E","SELA":"#215732","SEMO":"#C8102E","SFA":"#3F2A85","SHSU":"#AB2C12","SHU":"#A40012","SIU":"#85283D","SJSU":"#0055A2","SMU":"#A80000","SOU":"#004B97","STAN":"#8C1515","STBK":"#990000","STET":"#0B5B44","STMN":"#3D3D3D","STO":"#2F2A7A","SUU":"#C72026","SYR":"#AC3100","TA&M":"#660000","TAR":"#4F2D7F","TCU":"#4D1979","TEM":"#A41E35","TENN":"#B24200","TEX":"#7A3223","TLSA":"#003595","TNST":"#003DA5","TNTC":"#4F2D7F","TOL":"#15397F","TOW":"#B27016","TROY":"#8A2432","TTU":"#DA291C","TULN":"#006747","TXSO":"#860038","TXST":"#531315","UAB":"#1A5632","UALB":"#3D2777","UAPB":"#9C6004","UCD":"#003066","UCF":"#15110A","UCLA":"#174279","UGA":"#BA0C2F","UIW":"#3D3D3D","UK":"#0033A0","UL":"#CE181E","ULM":"#840029","UNA":"#3D3D3D","UNC":"#537094","UNCO":"#13558D","UND":"#006B3E","UNH":"#004990","UNI":"#473282","UNLV":"#CF0A2C","UNM":"#BA0C2F","UNT":"#00642F","URI":"#0D2C59","USA":"#002466","USC":"#9D2235","USD":"#1C5894","USF":"#006747","USM":"#B27419","USU":"#153351","UTAH":"#BE0000","UTC":"#00386B","UTEP":"#B24200","UTM":"#B22F00","UTSA":"#102F56","UTU":"#BA1C21","UVA":"#232D4B","UWF":"#60626A","VAL":"#794500","VAN":"#15110A","VILL":"#002466","VMI":"#AE122A","VT":"#6A2C3E","W&M":"#115740","WAG":"#006652","WAKE":"#15110A","WASH":"#33006F","WCU":"#592C88","WEB":"#4B2683","WGA":"#0033A1","WIS":"#A00000","WIU":"#4E1E8A","WKU":"#C8102E","WMU":"#532E1F","WOF":"#15110A","WSU":"#A60F2D","WVU":"#A36000","WYO":"#492F24","YALE":"#004A81","YSU":"#E51936"},
   "roll": 150,
   "sd": {"r":[[14,27,27,27,27,27,14],[3,7,3,3,3,3,7],[14,27,3,6,12,24,31],[30,3,3,14,3,3,30],[3,7,11,19,31,3,3],[31,24,30,3,3,27,14],[14,24,24,30,27,27,14],[31,3,3,6,6,12,12],[14,27,27,14,27,27,14],[14,27,27,15,3,3,14]],"t":{"d":["#6E6E70","#6D6C6C","#6C6A67","#6B6762","#6A645C","#696156","#685E50"],"g":["#FFECA0","#FDE492","#FADA7F","#F7CE6A","#F3C254","#F0B53C","#ECA824"],"l":["#96783A","#927437","#8C6E33","#85682E","#7F6229","#775B24","#70541E"],"w":["#FFFFFF","#FFFCF7","#FFF7ED","#FFF2E1","#FFEDD5","#FFE8C8","#FFE2BA"]},"w":[5,3,5,5,5,5,5,5,5,5]},
@@ -2323,8 +2324,8 @@ function sameGame(a, b) {
 // A sign is staged like a broadcast hit. The animation is a new element: the bar shows it above everything at
 // once, and it opens with frames that hide the screen; meanwhile the plate - one rectangle in the team's colour,
 // made off-screen first - is moved in under it. Then, when the feed named the player: a second animation (the
-// plate alone, after a hit of white) and on it his number on a dark patch, his name, and what he did. The sign
-// leaves behind the same blind that changes the games.
+// plate alone, after a hit of white) and on it his number with a shadow and a soft rim, his name, and what he did.
+// The sign leaves behind the same blind that changes the games.
 const SIGN_Z = 2147480000;
 const run1 = (id, name) => '{"id":"' + id + '","type":"animation","path":"animations/' + name + '.anim","x":0,"y":0,' +
   '"align":"top_left","loop":false,"section":"default","timeout":20,"z_index":' + (SIGN_Z + 3) + "}";
@@ -2332,7 +2333,86 @@ const SIGN_WORD = { td: "TOUCHDOWN", fg: "FIELD GOAL", safety: "SAFETY", two: "2
 
 const FILM_HOME = { td: 1, fg: 1, two: 1, safety: 1, who: 1 };      // films with a second cut for the team on the right
 
-/** The writing of a player's card: his number on a dark patch, his name, what he did (see playSign). */
+// A player's number on his card (12/05: it stood on a dark box, which read as a hard square at the LEDs' size): the
+// bar's extra_large digits (D.pd, ten rows, a plain 0; small = the scores' seven-row ones, D.sd) drawn as one picture,
+// white to a warm white, with the shadow the writing has (one column right, one row down, in the plate's shade) and a
+// soft dark rim that follows the figures, one pixel wide and fainter at the corners - no box. The rim is laid as the
+// plate looks there under the film's shading (darker towards the foot, in steps: a picture may have 31 colours at
+// most) and keeps off the plate's own rim (rows 0 and 15, columns 0-1 and 70-71). x, y: the figures' top left.
+const numbersMade = new Map();
+
+function numberWide(num, small) {
+  const F = small ? D.sd : D.pd;
+  let w = num.length - 1;
+  for (let i = 0; i < num.length; i++) w += F.w[num.charCodeAt(i) - 48] || 5;
+  return w;
+}
+
+function numberEl(id, num, x, y, plate, shade, z, small) {
+  const key = [num, x, y, plate, shade, small ? 1 : 0].join(",");
+  let made = numbersMade.get(key);
+  if (!made) {
+    const F = small ? D.sd : D.pd, tone = small ? F.t.w : F.t, tall = F.r[0].length, lit = {};
+    let cx = x;
+    for (let i = 0; i < num.length; i++) {
+      const d = num.charCodeAt(i) - 48, w = F.w[d];
+      for (let r = 0; r < tall; r++) {
+        for (let k = 0; k < w; k++) if (F.r[d][r] >> (w - 1 - k) & 1) lit[(y + r) * 100 + cx + k] = 1;
+      }
+      cx += w + 1;
+    }
+    const rgb = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+    const hex = (c) => "#" + c.map((v) => (256 + Math.round(v)).toString(16).slice(1)).join("").toUpperCase();
+    const toward = (a, b, k) => a.map((v, i) => v + (b[i] - v) * k);
+    const lum = (c) => c[0] * 0.3 + c[1] * 0.59 + c[2] * 0.11;
+    const p = rgb(plate), sh = rgb(shade), dark = lum(sh) < lum(p) ? sh : toward(p, [0, 0, 0], 0.6);   // (a black plate's shade is lighter than it)
+    const keys = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ", pal = {}, list = [];
+    const keyOf = (c) => {
+      if (!pal[c]) {
+        pal[c] = keys[list.length];
+        list.push(pal[c] + " c " + c);
+      }
+      return pal[c];
+    };
+    const x0 = Math.max(2, x - 1), x1 = Math.min(69, cx - 1), y0 = Math.max(1, y - 1), y1 = Math.min(14, y + tall);
+    const lines = [];
+    for (let yy = y0; yy <= y1; yy++) {
+      const under = toward(p, [0, 0, 24], Math.round(6 * Math.pow(yy / 15, 1.6)) / 20);     // (the film's shading)
+      let line = "";
+      for (let xx = x0; xx <= x1; xx++) {
+        if (lit[yy * 100 + xx]) {
+          line += keyOf(tone[yy - y]);
+          continue;
+        }
+        const on = (dx, dy) => lit[(yy + dy) * 100 + xx + dx];
+        line += on(-1, -1) ? keyOf(hex(sh))                                                 // the shadow
+          : on(-1, 0) || on(1, 0) || on(0, -1) || on(0, 1) ? keyOf(hex(toward(under, dark, 0.45)))   // the rim
+          : on(-1, 1) || on(1, -1) || on(1, 1) ? keyOf(hex(toward(under, dark, 0.2))) : ".";        // its corners
+      }
+      lines.push(line);
+    }
+    made = { x: x0, y: y0, data: "! XPM2\n" + (x1 - x0 + 1) + " " + lines.length + " " + (list.length + 1) + " 1\n. c none\n" +
+      list.join("\n") + "\n" + lines.join("\n") };
+    if (numbersMade.size > 16) numbersMade.clear();
+    numbersMade.set(key, made);
+  }
+  return { id: id, type: "xpmbitmap", x: made.x, y: made.y, align: "top_left", timeout: T, z_index: z, data: made.data };
+}
+
+// The plate (12/05): the team's colour with its corners cut, as the films over it cut them - two rectangles, so a
+// card looks the same in every frame. The black-and-gold teams' (college, D.gilt): black, a gold line along the top
+// edge and a darker one along the bottom, over the plate and under the films and the writing.
+function plateEls(team, up) {
+  const z = SIGN_Z + up, colour = (D.plate[team] || "#4A5060") + "FF";
+  const box = (id, x, y, w, h, c, zi) => ({ id: id, type: "rectangle", x: x, y: y, width: w, height: h, fill: "solid",
+    fill_colors: [c], border_width: 0, timeout: T, z_index: zi });
+  const els = [box("zz_s0", 2, 0, 68, 16, colour, z), box("zz_sp", 1, 1, 70, 14, colour, z)];
+  const g = (D.gilt || {})[team];
+  if (g) els.push(box("zz_e0", 2, 0, 68, 1, g[1] + "FF", z + 1), box("zz_e1", 2, 15, 68, 1, g[2] + "FF", z + 1));
+  return els;
+}
+
+/** The writing of a player's card: his number (no box), his name, what he did (see playSign). */
 function whoWords(who, kind, right, shade, up, team) {
   const ink = ((D.gilt || {})[team] || [])[0];   // (a gilded plate: the name in gold)
   const nameInk = ink ? ink + "FF" : WHITE;
@@ -2341,60 +2421,61 @@ function whoWords(who, kind, right, shade, up, team) {
       timeout: T, z_index: SIGN_Z + up + 6 }, { id: id, type: "text", text: str, font: font, x: x, y: y, align: align || "top_left",
       color: colour, timeout: T, z_index: SIGN_Z + up + 7 });
   };
-  // The away side's card reads from the left: the number on a dark, rounded patch at the left, the writing
-  // after it. The home side's is its mirror image: the patch at the right, the writing ending before it.
-  let room = 66, edge = right ? 67 : 4;    // columns for the writing; where it starts (or, on the right, ends)
-  if (who.num) {
-    // (his number in our own digits, the scores' (12/05: the bar's bold ones, a slashed 0): rows 4-10 in a patch of
-    // rows 2-12)
-    const w = digitsWide(who.num), x0 = right ? 64 - w : 2;
-    words.push({ id: "zz_s1", type: "rectangle", x: x0, y: 2, width: w + 6, height: 11, radius: 3, fill: "solid",
-      fill_colors: [shade], border_width: 0, timeout: T, z_index: SIGN_Z + up + 5 });
-    words.push(digitsEl("zz_s2", who.num, x0 + 3, 4, "w", SIGN_Z + up + 7));
-    edge = right ? x0 - 5 : w + 12;
-    // (one dark column at the screen's edge on either side: the away side's writing runs to column 69, its shadow
-    // to 70; the home side's from column 1. 12/05: the home side had two columns less, "UNDERWOO")
-    room = right ? edge : 70 - edge;
-  }
   // his name: "J. GOFF" in bold when it fits (12/04), else in the small letters: without the gap, then without the
-  // initial, when the room is short; cut as a last resort. What he did under it, in ice white (it was a dim white).
-  // Without a number the two lines stand in the middle of the card.
-  const full = who.first ? who.first + ". " + who.name : who.name, mid = !who.num;
-  if (mid) {
-    edge = 36;
-    room = 66;
+  // initial, when the room is short; cut as a last resort. What he did under it, in ice white (it was a dim white),
+  // fitted to the room like the name (12/05: it ran off the screen, "99 YD RETURN" by a number of two digits):
+  // RETURN short, then words off the end. -> [font, name, what]
+  const full = who.first ? who.first + ". " + who.name : who.name;
+  const tight = who.first ? who.first + "." + who.name : who.name;   // (in bold without the space: "D.  MOORE")
+  const fit = (room) => {
+    let what = who.what || SIGN_WORD[kind];
+    if (smallWidth(what) > room) what = what.replace(/ RETURN$/, " RET");
+    while (what.indexOf(" ") > 0 && smallWidth(what) > room) what = what.slice(0, what.lastIndexOf(" "));
+    while (what.length > 1 && smallWidth(what) > room) what = what.slice(0, -1);
+    if (textWidth(tight, "bold") <= room && smallWidth(what) <= room) return ["bold", tight, what];
+    let name = full;
+    if (smallWidth(name) > room && who.first) name = who.first + "." + who.name;
+    if (smallWidth(name) > room) name = who.name;
+    while (name.length > 1 && smallWidth(name) > room) name = name.slice(0, -1);
+    if (name.length > 1 && name !== who.name) name = name.replace(/[- .]+$/, "");   // (not "WASHINGTON-")
+    return ["small", name, what];
+  };
+  const letters = (a) => (a[1] + a[2]).replace(/ /g, "").length;
+  // The away side's card reads from the left: the number at the left, the writing after it. The home side's is its
+  // mirror image: the number at the right, the writing ending before it. Even margins (12/05: the patch had two
+  // rows above it and three below, and the writing ran to the plate's rim on the other side): the writing on rows
+  // 1-14 and columns 4-67, the number's ten rows on rows 3-12 and from column 4 (or to 67). Between the number's
+  // rim or shadow and the writing (its shadow too) three clear columns. When the big digits would show fewer letters
+  // of the name or the line under it than the card did before (the scores' seven-row digits on a patch, the writing
+  // in 58 - their width columns, 59 on the right), those smaller digits take their place (rows 4-10); without a
+  // number, a name that needs them gets the two columns more it had before (3-68).
+  let edge = 36, lay = fit(64);
+  if (!who.num) {
+    if (letters(fit(66)) > letters(lay)) lay = fit(66);
+  } else {
+    const at = (small) => {
+      const w = numberWide(who.num, small), x0 = right ? 68 - w : 4;
+      return { small: small, x0: x0, edge: right ? x0 - 6 : x0 + w + 4, room: right ? x0 - 9 : 64 - w - 4 };
+    };
+    let n = at(false);
+    lay = fit(n.room);
+    const less = at(true), before = fit((right ? 59 : 58) - numberWide(who.num, true));
+    if (letters(lay) < letters(before)) {
+      n = less;
+      lay = fit(less.room);
+    }
+    words.push(numberEl("zz_s1", who.num, n.x0, n.small ? 4 : 3, D.plate[team] || "#4A5060", shade, SIGN_Z + up + 5, n.small));
+    edge = n.edge;
   }
-  const align = mid ? "top_mid" : right ? "top_right" : "top_left";
-  // what he did, fitted to the room like the name (12/05: it ran off the screen, "99 YD RETURN" by a number of two
-  // digits): RETURN short, then words off the end
-  let what = who.what || SIGN_WORD[kind];
-  if (smallWidth(what) > room) what = what.replace(/ RETURN$/, " RET");
-  while (what.indexOf(" ") > 0 && smallWidth(what) > room) what = what.slice(0, what.lastIndexOf(" "));
-  while (what.length > 1 && smallWidth(what) > room) what = what.slice(0, -1);
-  // (in bold without the space: the bold "." already leaves six dark columns after it, "D.  MOORE")
-  const tight = who.first ? who.first + "." + who.name : who.name;
-  if (textWidth(tight, "bold") <= room && smallWidth(what) <= room) {
-    put("zz_s3", tight, "bold", edge, -1, nameInk, align);            // rows 1-7, and under it rows 9-13
-    put("zz_s4", what, "small", edge, 8, "#E4F1FFFF", align);
-    return words;
+  const align = !who.num ? "top_mid" : right ? "top_right" : "top_left";
+  if (lay[0] === "bold") {
+    put("zz_s3", lay[1], "bold", edge, -1, nameInk, align);           // rows 1-7, and under it rows 10-14
+    put("zz_s4", lay[2], "small", edge, 8, "#E4F1FFFF", align);
+  } else {
+    put("zz_s3", lay[1], "small", edge, 0, nameInk, align);           // rows 2-6, and under it rows 9-13
+    put("zz_s4", lay[2], "small", edge, 7, "#E4F1FFFF", align);
   }
-  let name = full;
-  if (smallWidth(name) > room && who.first) name = who.first + "." + who.name;
-  if (smallWidth(name) > room) name = who.name;
-  while (name.length > 1 && smallWidth(name) > room) name = name.slice(0, -1);
-  put("zz_s3", name, "small", edge, 0, nameInk, align);               // rows 1-5, and under it rows 8-12
-  put("zz_s4", what, "small", edge, 7, "#E4F1FFFF", align);
   return words;
-}
-
-// The black-and-gold teams' plates (college, D.gilt): black, a gold line along the top edge and a darker one along
-// the bottom, over the plate and under the films and the writing. Nobody else's has edges.
-function giltEdges(team, up) {
-  const g = (D.gilt || {})[team];
-  if (!g) return [];
-  const line = (id, y, colour) => ({ id: id, type: "rectangle", x: 0, y: y, width: 72, height: 1, fill: "solid",
-    fill_colors: [colour + "FF"], border_width: 0, timeout: T, z_index: SIGN_Z + up + 1 });
-  return [line("zz_e0", 0, g[1]), line("zz_e1", 15, g[2])];
 }
 
 // A gain of 20 yards or more: a smaller card than a sign - no word comes down first, only the plate after a hit of
@@ -2408,22 +2489,20 @@ async function playCard(s) {
   const who = s.who && s.who.name ? s.who : null;
   if (!who) return;
   const shade = (D.shade[team] || "#101018") + "FF";
-  const plate = { id: "zz_s0", type: "rectangle", x: 0, y: 0, width: 72, height: 16, fill: "solid",
-    fill_colors: [(D.plate[team] || "#4A5060") + "FF"], border_width: 0, timeout: T, z_index: SIGN_Z };
+  const plate = plateEls(team, 0);
   let words;
   try {
     words = whoWords(who, s.kind, right, shade, 0, team);
   } catch (err) {
     return;                                      // no card rather than a wrong one
   }
-  const edges = giltEdges(team, 0);
-  const all = [plate].concat(edges, words);
+  const all = plate.concat(words);
   busy = true;
   try {
     await post(all.map((el) => wire(el, OFF, 0)));
     await post(['{"id":"zz_s8","type":"animation","path":"animations/sign_who' + (right ? "_h" : "") + '.anim","x":0,"y":0,' +
       '"align":"top_left","loop":false,"section":"default","timeout":20,"z_index":' + (SIGN_Z + 3) + "}"]);
-    await post([wire(plate)].concat(edges.map((el) => wire(el))));
+    await post(plate.map((el) => wire(el)));
     await post(words.map((el) => wire(el)));
     await sleep(BIG_STAY);
     await post([cardAnim("zz_c1", "roll_up_in", 0)]);
@@ -2493,15 +2572,12 @@ async function playSign(s) {
     if (team) {
       const right = team === gm.home;            // the team on the right: everything the other way round
       const flip = (name) => name + (right && FILM_HOME[name] ? "_h" : "");
-      const plate = { id: "zz_s0", type: "rectangle", x: 0, y: 0, width: 72, height: 16, fill: "solid",
-        fill_colors: [(D.plate[team] || "#4A5060") + "FF"], border_width: 0, timeout: T, z_index: SIGN_Z + (s.team ? 0 : 8) };
       const shade = (D.shade[team] || "#101018") + "FF";
       const up = s.team ? 0 : 8;                 // (after a kick-off the card lies above the field)
+      const plate = plateEls(team, up);
       let names = [], card = "";                 // the writing of the last "who it was", and its film
-      const edges = giltEdges(team, up);
-      await post([wire(plate, OFF, 0)].concat(edges.map((el) => wire(el, OFF, 0))));
-      ids.push("zz_s0");
-      for (let i = 0; i < edges.length; i++) ids.push(edges[i].id);
+      await post(plate.map((el) => wire(el, OFF, 0)));
+      for (let i = 0; i < plate.length; i++) ids.push(plate[i].id);
       for (let r = 0; r < rounds; r++) {
         let word = "";
         if (s.team) {                            // the word comes down
@@ -2510,7 +2586,7 @@ async function playSign(s) {
           await del(names);                      // (the writing lies above the films)
           await post([film(word, flip(s.kind))]);
           ids.push(word);
-          if (r === 0) await post([wire(plate)].concat(edges.map((el) => wire(el))));
+          if (r === 0) await post(plate.map((el) => wire(el)));
           if (card) await del([card]);
           await sleep(D.sign[s.kind] + 600 - (Date.now() - t0));        // the word has landed and holds
           for (let i = 0; i < 25 && !s.asked; i++) await sleep(100);     // ... a little longer while he is looked up
@@ -2527,7 +2603,7 @@ async function playSign(s) {
           await post([film(card, flip("who"))]); // its first frames are white: the change underneath is not seen
         } else {                                 // after the kick-off: above the field
           await post(['{"id":"' + card + '","type":"animation","path":"animations/sign_' + flip("who") + '.anim","x":0,"y":0,' +
-            '"align":"top_left","loop":false,"section":"default","timeout":20,"z_index":' + (SIGN_Z + up + 3) + "}", wire(plate)].concat(edges.map((el) => wire(el))));
+            '"align":"top_left","loop":false,"section":"default","timeout":20,"z_index":' + (SIGN_Z + up + 3) + "}"].concat(plate.map((el) => wire(el))));
         }
         ids.push(card);
         if (word) await del([word]);

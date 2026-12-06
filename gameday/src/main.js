@@ -8,7 +8,7 @@
 // (the week's games read one small request at a time, one game as a strip, the carousel, the controls, the
 // big-play signs, the season's end), then the settings and the start.
 
-const D = {"app":"io.github.windagh.gameday","team":{"ARI":"#D0103A","ATL":"#E0183C","BAL":"#7A4BD6","BUF":"#2460E8","CAR":"#10A0EA","CHI":"#FA5A12","CIN":"#FB4F14","CLE":"#FF5014","DAL":"#C4D0DE","DEN":"#FB4F14","DET":"#1E90E0","GB":"#FFB612","HOU":"#E21030","IND":"#2A66E8","JAX":"#1AA8A4","KC":"#E8162F","LAC":"#1C9BF0","LAR":"#3565F0","LV":"#C8CDD2","MIA":"#08B8BA","MIN":"#7A45D8","NE":"#D81432","NO":"#D3BC8D","NYG":"#3358DC","NYJ":"#20B06C","PHI":"#14907A","PIT":"#FFB612","SEA":"#69C828","SF":"#DC1C24","TB":"#DA1616","TEN":"#4B92DB","WSH":"#B82642","AFC":"#D81E2E","NFC":"#2452C4"},"tall":{"w":{"A":[2046,33,33,2046],"B":[2047,1057,1057,990],"C":[1022,1025,1025,1025],"D":[2047,1025,1025,1022],"E":[2047,1057,1057,1025],"F":[2047,33,33,1],"G":[1022,1025,1057,2017],"H":[2047,32,32,2047],"I":[1025,2047,1025],"J":[768,1024,1025,1023],"K":[2047,32,216,1799],"L":[2047,1024,1024,1024],"M":[2047,6,56,6,2047],"N":[2047,30,224,2047],"O":[1022,1025,1025,1022],"P":[2047,33,33,30],"Q":[1022,1025,769,1278],"R":[2047,33,225,1822],"S":[1054,1057,1057,961],"T":[1,2047,1],"U":[1023,1024,1024,1023],"V":[31,992,1024,992,31],"W":[2047,768,224,768,2047],"X":[1799,248,248,1799],"Y":[31,2016,31],"Z":[1793,1249,1049,1031]},"n":{"A":[2046,33,2046],"B":[2047,1057,990],"C":[1022,1025,1025],"D":[2047,1025,1022],"E":[2047,1057,1025],"F":[2047,33,1],"G":[1022,1025,2017],"H":[2047,32,2047],"I":[2047],"J":[768,1024,1023],"K":[2047,32,2015],"L":[2047,1024,1024],"M":[2047,30,2047],"N":[2047,1,2046],"O":[1022,1025,1022],"P":[2047,33,30],"Q":[1022,1793,2046],"R":[2047,33,2014],"S":[1054,1057,961],"T":[1,2047,1],"U":[2047,1024,2047],"V":[255,1792,255],"W":[2047,960,2047],"X":[1799,248,1799],"Y":[31,2016,31],"Z":[1793,1249,1055]}},"logo":{"ARI":[14,13,0,0],"ATL":[14,13,0,0],"BAL":[14,14,0,0],"BUF":[14,14,0,0],"CAR":[14,14,0,0],"CHI":[14,13,0,0],"CIN":[14,13,0,0],"CLE":[14,14,0,0],"DAL":[12,14,1,1],"DEN":[14,14,0,0],"DET":[14,13,0,0],"GB":[14,9,0,0],"HOU":[13,14,1,1],"IND":[12,13,1,1],"JAX":[14,14,0,0],"KC":[14,9,0,0],"LAC":[14,14,0,0],"LAR":[14,14,0,0],"LV":[12,10,1,1],"MIA":[14,14,0,0],"MIN":[14,14,0,0],"NE":[14,9,0,0],"NO":[13,9,0,1],"NYG":[14,13,0,0],"NYJ":[14,13,0,0],"PHI":[14,13,0,0],"PIT":[12,12,1,1],"SEA":[14,14,0,0],"SF":[14,9,0,0],"TB":[14,8,0,0],"TEN":[12,13,1,1],"WSH":[14,14,0,0],"AFC":[14,14,0,0],"NFC":[14,14,0,0],"XXX":[14,0]},"name":"Gameday","card":300,"roll":150,"nameW":44,"swap":733,"sign":{"td":1300,"fg":1300,"safety":1300,"two":1300,"int":1300,"fumble":1300,"sack":1300,"who":2200,"kick":1400,"final":1300,"ot":1300},"plate":{"ARI":"#D0103A","ATL":"#E0183C","BAL":"#7A4BD6","BUF":"#2460E8","CAR":"#0557A3","CHI":"#AE2306","CIN":"#AF1B07","CLE":"#B21B07","DAL":"#888E9B","DEN":"#AF1B07","DET":"#0F4F9C","GB":"#B26506","HOU":"#E21030","IND":"#2A66E8","JAX":"#0E6A75","KC":"#E8162F","LAC":"#0D54A7","LAR":"#3565F0","LV":"#30333A","MIA":"#006E82","MIN":"#7A45D8","NE":"#D81432","NO":"#937B60","NYG":"#3358DC","NYJ":"#127B58","PHI":"#0A6461","PIT":"#B26506","SEA":"#368C17","SF":"#DC1C24","TB":"#DA1616","TEN":"#305599","WSH":"#B82642","AFC":"#D81E2E","NFC":"#2452C4"},"shade":{"ARI":"#58002B","ATL":"#5F032C","BAL":"#281B5B","BUF":"#090C62","CAR":"#001245","CHI":"#4A0007","CIN":"#4A000B","CLE":"#4B000B","DAL":"#393942","DEN":"#4A000B","DET":"#020E42","GB":"#4B1600","HOU":"#600028","IND":"#0B1062","JAX":"#022032","KC":"#620227","LAC":"#000E47","LAR":"#111066","LV":"#141419","MIA":"#002037","MIN":"#26185C","NE":"#5C0227","NO":"#3E2D27","NYG":"#13105D","NYJ":"#043431","PHI":"#01212A","PIT":"#4B1600","SEA":"#063B06","SF":"#5D0520","TB":"#5C031A","TEN":"#111541","WSH":"#4E0B2A","AFC":"#5C0624","NFC":"#0A0C53"},"ink":{"ARI":"#EE2551","ATL":"#E82B4D","BAL":"#7A4BD6","BUF":"#2B65E9","CAR":"#23ABF0","CHI":"#FA5F19","CIN":"#FB5218","CLE":"#FF5014","DAL":"#C4D0DE","DEN":"#FB5218","DET":"#3099E3","GB":"#FFB714","HOU":"#EF2443","IND":"#2B67E8","JAX":"#34E0DB","KC":"#EB2940","LAC":"#239EF0","LAR":"#3565F0","LV":"#C8CDD2","MIA":"#1EF3F5","MIN":"#7A45D8","NE":"#EB2846","NO":"#D3BC8D","NYG":"#375BDD","NYJ":"#38DB8E","PHI":"#31E2C3","PIT":"#FFB714","SEA":"#7BD83C","SF":"#E52F36","TB":"#E92A2A","TEN":"#4B92DB","WSH":"#D73D5A","AFC":"#E23140","NFC":"#3967DB"},"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4,"#":5},"smallGap":1,"xl":{"0":7,"1":4,"2":7,"3":7,"4":7,"5":7,"6":7,"7":7,"8":7,"9":7},"bold":{"A":6,"B":6,"C":6,"D":6,"E":5,"F":5,"G":6,"H":6,"I":4,"J":5,"K":6,"L":5,"M":9,"N":7,"O":6,"P":6,"Q":6,"R":6,"S":6,"T":6,"U":6,"V":7,"W":10,"X":6,"Y":6,"Z":6,"0":6,"1":6,"2":6,"3":6,"4":6,"5":6,"6":6,"7":6,"8":6,"9":6,"+":6,"-":3," ":4,"'":1,".":2},"normal":{"0":5,"1":5,"2":5,"3":5,"4":5,"5":5,"6":5,"7":5,"8":5,"9":5},"sd":{"w":[5,3,5,5,5,5,5,5,5,5],"r":[[14,27,27,27,27,27,14],[3,7,3,3,3,3,7],[14,27,3,6,12,24,31],[30,3,3,14,3,3,30],[3,7,11,19,31,3,3],[31,24,30,3,3,27,14],[14,24,24,30,27,27,14],[31,3,3,6,6,12,12],[14,27,27,14,27,27,14],[14,27,27,15,3,3,14]],"t":{"w":["#FFFFFF","#FFFCF7","#FFF7ED","#FFF2E1","#FFEDD5","#FFE8C8","#FFE2BA"],"d":["#6E6E70","#6D6C6C","#6C6A67","#6B6762","#6A645C","#696156","#685E50"],"g":["#FFECA0","#FDE492","#FADA7F","#F7CE6A","#F3C254","#F0B53C","#ECA824"],"l":["#96783A","#927437","#8C6E33","#85682E","#7F6229","#775B24","#70541E"]}},"cd":{"w":[7,5,7,7,7,7,7,7,7,7],"r":[[62,127,99,99,99,99,99,99,99,127,62],[6,14,30,6,6,6,6,6,6,31,31],[62,127,99,3,7,30,56,112,96,127,127],[62,127,99,3,30,30,3,3,99,127,62],[6,14,30,54,102,102,127,127,6,6,6],[127,127,96,96,126,127,3,3,99,127,62],[62,127,99,96,126,127,99,99,99,127,62],[127,127,3,6,6,12,12,24,24,24,24],[62,127,99,99,62,127,99,99,99,127,62],[62,127,99,99,99,127,63,3,99,127,62]],"t":["#FFF4DE","#FEF1D6","#FEECCB","#FDE6BF","#FCDFB0","#FBD8A1","#F9D191","#F8C980","#F7C16E","#F5B95B","#F4B048"]}};
+const D = {"app":"io.github.windagh.gameday","team":{"ARI":"#D0103A","ATL":"#E0183C","BAL":"#7A4BD6","BUF":"#2460E8","CAR":"#10A0EA","CHI":"#FA5A12","CIN":"#FB4F14","CLE":"#FF5014","DAL":"#C4D0DE","DEN":"#FB4F14","DET":"#1E90E0","GB":"#FFB612","HOU":"#E21030","IND":"#2A66E8","JAX":"#1AA8A4","KC":"#E8162F","LAC":"#1C9BF0","LAR":"#3565F0","LV":"#C8CDD2","MIA":"#08B8BA","MIN":"#7A45D8","NE":"#D81432","NO":"#D3BC8D","NYG":"#3358DC","NYJ":"#20B06C","PHI":"#14907A","PIT":"#FFB612","SEA":"#69C828","SF":"#DC1C24","TB":"#DA1616","TEN":"#4B92DB","WSH":"#B82642","AFC":"#D81E2E","NFC":"#2452C4"},"tall":{"w":{"A":[2046,33,33,2046],"B":[2047,1057,1057,990],"C":[1022,1025,1025,1025],"D":[2047,1025,1025,1022],"E":[2047,1057,1057,1025],"F":[2047,33,33,1],"G":[1022,1025,1057,2017],"H":[2047,32,32,2047],"I":[1025,2047,1025],"J":[768,1024,1025,1023],"K":[2047,32,216,1799],"L":[2047,1024,1024,1024],"M":[2047,6,56,6,2047],"N":[2047,30,224,2047],"O":[1022,1025,1025,1022],"P":[2047,33,33,30],"Q":[1022,1025,769,1278],"R":[2047,33,225,1822],"S":[1054,1057,1057,961],"T":[1,2047,1],"U":[1023,1024,1024,1023],"V":[31,992,1024,992,31],"W":[2047,768,224,768,2047],"X":[1799,248,248,1799],"Y":[31,2016,31],"Z":[1793,1249,1049,1031]},"n":{"A":[2046,33,2046],"B":[2047,1057,990],"C":[1022,1025,1025],"D":[2047,1025,1022],"E":[2047,1057,1025],"F":[2047,33,1],"G":[1022,1025,2017],"H":[2047,32,2047],"I":[2047],"J":[768,1024,1023],"K":[2047,32,2015],"L":[2047,1024,1024],"M":[2047,30,2047],"N":[2047,1,2046],"O":[1022,1025,1022],"P":[2047,33,30],"Q":[1022,1793,2046],"R":[2047,33,2014],"S":[1054,1057,961],"T":[1,2047,1],"U":[2047,1024,2047],"V":[255,1792,255],"W":[2047,960,2047],"X":[1799,248,1799],"Y":[31,2016,31],"Z":[1793,1249,1055]}},"logo":{"ARI":[14,13,0,0],"ATL":[14,13,0,0],"BAL":[14,14,0,0],"BUF":[14,14,0,0],"CAR":[14,14,0,0],"CHI":[14,13,0,0],"CIN":[14,13,0,0],"CLE":[14,14,0,0],"DAL":[12,14,1,1],"DEN":[14,14,0,0],"DET":[14,13,0,0],"GB":[14,9,0,0],"HOU":[13,14,1,1],"IND":[12,13,1,1],"JAX":[14,14,0,0],"KC":[14,9,0,0],"LAC":[14,14,0,0],"LAR":[14,14,0,0],"LV":[12,10,1,1],"MIA":[14,14,0,0],"MIN":[14,14,0,0],"NE":[14,9,0,0],"NO":[13,9,0,1],"NYG":[14,13,0,0],"NYJ":[14,13,0,0],"PHI":[14,13,0,0],"PIT":[12,12,1,1],"SEA":[14,14,0,0],"SF":[14,9,0,0],"TB":[14,8,0,0],"TEN":[12,13,1,1],"WSH":[14,14,0,0],"AFC":[14,14,0,0],"NFC":[14,14,0,0],"XXX":[14,0]},"name":"Gameday","card":300,"roll":150,"nameW":44,"swap":733,"sign":{"td":1300,"fg":1300,"safety":1300,"two":1300,"int":1300,"fumble":1300,"sack":1300,"who":2200,"kick":1400,"final":1300,"ot":1300},"plate":{"ARI":"#D0103A","ATL":"#E0183C","BAL":"#7A4BD6","BUF":"#2460E8","CAR":"#0557A3","CHI":"#AE2306","CIN":"#AF1B07","CLE":"#B21B07","DAL":"#888E9B","DEN":"#AF1B07","DET":"#0F4F9C","GB":"#B26506","HOU":"#E21030","IND":"#2A66E8","JAX":"#0E6A75","KC":"#E8162F","LAC":"#0D54A7","LAR":"#3565F0","LV":"#30333A","MIA":"#006E82","MIN":"#7A45D8","NE":"#D81432","NO":"#937B60","NYG":"#3358DC","NYJ":"#127B58","PHI":"#0A6461","PIT":"#B26506","SEA":"#368C17","SF":"#DC1C24","TB":"#DA1616","TEN":"#305599","WSH":"#B82642","AFC":"#D81E2E","NFC":"#2452C4"},"shade":{"ARI":"#58002B","ATL":"#5F032C","BAL":"#281B5B","BUF":"#090C62","CAR":"#001245","CHI":"#4A0007","CIN":"#4A000B","CLE":"#4B000B","DAL":"#393942","DEN":"#4A000B","DET":"#020E42","GB":"#4B1600","HOU":"#600028","IND":"#0B1062","JAX":"#022032","KC":"#620227","LAC":"#000E47","LAR":"#111066","LV":"#141419","MIA":"#002037","MIN":"#26185C","NE":"#5C0227","NO":"#3E2D27","NYG":"#13105D","NYJ":"#043431","PHI":"#01212A","PIT":"#4B1600","SEA":"#063B06","SF":"#5D0520","TB":"#5C031A","TEN":"#111541","WSH":"#4E0B2A","AFC":"#5C0624","NFC":"#0A0C53"},"ink":{"ARI":"#EE2551","ATL":"#E82B4D","BAL":"#7A4BD6","BUF":"#2B65E9","CAR":"#23ABF0","CHI":"#FA5F19","CIN":"#FB5218","CLE":"#FF5014","DAL":"#C4D0DE","DEN":"#FB5218","DET":"#3099E3","GB":"#FFB714","HOU":"#EF2443","IND":"#2B67E8","JAX":"#34E0DB","KC":"#EB2940","LAC":"#239EF0","LAR":"#3565F0","LV":"#C8CDD2","MIA":"#1EF3F5","MIN":"#7A45D8","NE":"#EB2846","NO":"#D3BC8D","NYG":"#375BDD","NYJ":"#38DB8E","PHI":"#31E2C3","PIT":"#FFB714","SEA":"#7BD83C","SF":"#E52F36","TB":"#E92A2A","TEN":"#4B92DB","WSH":"#D73D5A","AFC":"#E23140","NFC":"#3967DB"},"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4,"#":5},"smallGap":1,"xl":{"0":7,"1":4,"2":7,"3":7,"4":7,"5":7,"6":7,"7":7,"8":7,"9":7},"bold":{"A":6,"B":6,"C":6,"D":6,"E":5,"F":5,"G":6,"H":6,"I":4,"J":5,"K":6,"L":5,"M":9,"N":7,"O":6,"P":6,"Q":6,"R":6,"S":6,"T":6,"U":6,"V":7,"W":10,"X":6,"Y":6,"Z":6,"0":6,"1":6,"2":6,"3":6,"4":6,"5":6,"6":6,"7":6,"8":6,"9":6,"+":6,"-":3," ":4,"'":1,".":2},"normal":{"0":5,"1":5,"2":5,"3":5,"4":5,"5":5,"6":5,"7":5,"8":5,"9":5},"sd":{"w":[5,3,5,5,5,5,5,5,5,5],"r":[[14,27,27,27,27,27,14],[3,7,3,3,3,3,7],[14,27,3,6,12,24,31],[30,3,3,14,3,3,30],[3,7,11,19,31,3,3],[31,24,30,3,3,27,14],[14,24,24,30,27,27,14],[31,3,3,6,6,12,12],[14,27,27,14,27,27,14],[14,27,27,15,3,3,14]],"t":{"w":["#FFFFFF","#FFFCF7","#FFF7ED","#FFF2E1","#FFEDD5","#FFE8C8","#FFE2BA"],"d":["#6E6E70","#6D6C6C","#6C6A67","#6B6762","#6A645C","#696156","#685E50"],"g":["#FFECA0","#FDE492","#FADA7F","#F7CE6A","#F3C254","#F0B53C","#ECA824"],"l":["#96783A","#927437","#8C6E33","#85682E","#7F6229","#775B24","#70541E"]}},"cd":{"w":[7,5,7,7,7,7,7,7,7,7],"r":[[62,127,99,99,99,99,99,99,99,127,62],[6,14,30,6,6,6,6,6,6,31,31],[62,127,99,3,7,30,56,112,96,127,127],[62,127,99,3,30,30,3,3,99,127,62],[6,14,30,54,102,102,127,127,6,6,6],[127,127,96,96,126,127,3,3,99,127,62],[62,127,99,96,126,127,99,99,99,127,62],[127,127,3,6,6,12,12,24,24,24,24],[62,127,99,99,62,127,99,99,99,127,62],[62,127,99,99,99,127,63,3,99,127,62]],"t":["#FFF4DE","#FEF1D6","#FEECCB","#FDE6BF","#FCDFB0","#FBD8A1","#F9D191","#F8C980","#F7C16E","#F5B95B","#F4B048"]},"pd":{"w":[7,4,7,7,7,7,7,7,7,7],"r":[[62,127,99,99,99,99,99,99,127,62],[6,14,14,6,6,6,6,6,15,15],[62,127,99,7,14,28,56,112,127,127],[62,127,99,3,14,15,3,99,127,62],[6,14,30,54,102,127,127,6,6,6],[127,127,96,96,126,127,3,3,127,126],[62,127,96,96,126,127,99,99,127,62],[127,127,3,6,14,12,24,24,24,24],[62,127,99,99,62,127,99,99,127,62],[62,127,99,99,127,63,3,3,127,62]],"t":["#FFFFFF","#FFFDFA","#FFFAF4","#FFF7ED","#FFF4E5","#FFF1DD","#FFEDD5","#FFEACC","#FFE6C3","#FFE2BA"]}};
 // ===== core.js =====
 const APP = D.app;
 const API = "http://localhost/api/";
@@ -1711,6 +1711,72 @@ const run1 = (id, name) => '{"id":"' + id + '","type":"animation","path":"animat
 '"align":"top_left","loop":false,"section":"default","timeout":20,"z_index":' + (SIGN_Z + 3) + "}";
 const SIGN_WORD = { td: "TOUCHDOWN", fg: "FIELD GOAL", safety: "SAFETY", two: "2 POINTS", int: "PICKED OFF", fumble: "FUMBLE", sack: "SACK" };
 const FILM_HOME = { td: 1, fg: 1, two: 1, safety: 1, who: 1 };      // films with a second cut for the team on the right
+const numbersMade = new Map();
+function numberWide(num, small) {
+const F = small ? D.sd : D.pd;
+let w = num.length - 1;
+for (let i = 0; i < num.length; i++) w += F.w[num.charCodeAt(i) - 48] || 5;
+return w;
+}
+function numberEl(id, num, x, y, plate, shade, z, small) {
+const key = [num, x, y, plate, shade, small ? 1 : 0].join(",");
+let made = numbersMade.get(key);
+if (!made) {
+const F = small ? D.sd : D.pd, tone = small ? F.t.w : F.t, tall = F.r[0].length, lit = {};
+let cx = x;
+for (let i = 0; i < num.length; i++) {
+const d = num.charCodeAt(i) - 48, w = F.w[d];
+for (let r = 0; r < tall; r++) {
+for (let k = 0; k < w; k++) if (F.r[d][r] >> (w - 1 - k) & 1) lit[(y + r) * 100 + cx + k] = 1;
+}
+cx += w + 1;
+}
+const rgb = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+const hex = (c) => "#" + c.map((v) => (256 + Math.round(v)).toString(16).slice(1)).join("").toUpperCase();
+const toward = (a, b, k) => a.map((v, i) => v + (b[i] - v) * k);
+const lum = (c) => c[0] * 0.3 + c[1] * 0.59 + c[2] * 0.11;
+const p = rgb(plate), sh = rgb(shade), dark = lum(sh) < lum(p) ? sh : toward(p, [0, 0, 0], 0.6);   // (a black plate's shade is lighter than it)
+const keys = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ", pal = {}, list = [];
+const keyOf = (c) => {
+if (!pal[c]) {
+pal[c] = keys[list.length];
+list.push(pal[c] + " c " + c);
+}
+return pal[c];
+};
+const x0 = Math.max(2, x - 1), x1 = Math.min(69, cx - 1), y0 = Math.max(1, y - 1), y1 = Math.min(14, y + tall);
+const lines = [];
+for (let yy = y0; yy <= y1; yy++) {
+const under = toward(p, [0, 0, 24], Math.round(6 * Math.pow(yy / 15, 1.6)) / 20);     // (the film's shading)
+let line = "";
+for (let xx = x0; xx <= x1; xx++) {
+if (lit[yy * 100 + xx]) {
+line += keyOf(tone[yy - y]);
+continue;
+}
+const on = (dx, dy) => lit[(yy + dy) * 100 + xx + dx];
+line += on(-1, -1) ? keyOf(hex(sh))                                                 // the shadow
+: on(-1, 0) || on(1, 0) || on(0, -1) || on(0, 1) ? keyOf(hex(toward(under, dark, 0.45)))   // the rim
+: on(-1, 1) || on(1, -1) || on(1, 1) ? keyOf(hex(toward(under, dark, 0.2))) : ".";        // its corners
+}
+lines.push(line);
+}
+made = { x: x0, y: y0, data: "! XPM2\n" + (x1 - x0 + 1) + " " + lines.length + " " + (list.length + 1) + " 1\n. c none\n" +
+list.join("\n") + "\n" + lines.join("\n") };
+if (numbersMade.size > 16) numbersMade.clear();
+numbersMade.set(key, made);
+}
+return { id: id, type: "xpmbitmap", x: made.x, y: made.y, align: "top_left", timeout: T, z_index: z, data: made.data };
+}
+function plateEls(team, up) {
+const z = SIGN_Z + up, colour = (D.plate[team] || "#4A5060") + "FF";
+const box = (id, x, y, w, h, c, zi) => ({ id: id, type: "rectangle", x: x, y: y, width: w, height: h, fill: "solid",
+fill_colors: [c], border_width: 0, timeout: T, z_index: zi });
+const els = [box("zz_s0", 2, 0, 68, 16, colour, z), box("zz_sp", 1, 1, 70, 14, colour, z)];
+const g = (D.gilt || {})[team];
+if (g) els.push(box("zz_e0", 2, 0, 68, 1, g[1] + "FF", z + 1), box("zz_e1", 2, 15, 68, 1, g[2] + "FF", z + 1));
+return els;
+}
 function whoWords(who, kind, right, shade, up, team) {
 const ink = ((D.gilt || {})[team] || [])[0];   // (a gilded plate: the name in gold)
 const nameInk = ink ? ink + "FF" : WHITE;
@@ -1719,45 +1785,49 @@ words.push({ id: id + "s", type: "text", text: str, font: font, x: x + 1, y: y +
 timeout: T, z_index: SIGN_Z + up + 6 }, { id: id, type: "text", text: str, font: font, x: x, y: y, align: align || "top_left",
 color: colour, timeout: T, z_index: SIGN_Z + up + 7 });
 };
-let room = 66, edge = right ? 67 : 4;    // columns for the writing; where it starts (or, on the right, ends)
-if (who.num) {
-const w = digitsWide(who.num), x0 = right ? 64 - w : 2;
-words.push({ id: "zz_s1", type: "rectangle", x: x0, y: 2, width: w + 6, height: 11, radius: 3, fill: "solid",
-fill_colors: [shade], border_width: 0, timeout: T, z_index: SIGN_Z + up + 5 });
-words.push(digitsEl("zz_s2", who.num, x0 + 3, 4, "w", SIGN_Z + up + 7));
-edge = right ? x0 - 5 : w + 12;
-room = right ? edge : 70 - edge;
-}
-const full = who.first ? who.first + ". " + who.name : who.name, mid = !who.num;
-if (mid) {
-edge = 36;
-room = 66;
-}
-const align = mid ? "top_mid" : right ? "top_right" : "top_left";
+const full = who.first ? who.first + ". " + who.name : who.name;
+const tight = who.first ? who.first + "." + who.name : who.name;   // (in bold without the space: "D.  MOORE")
+const fit = (room) => {
 let what = who.what || SIGN_WORD[kind];
 if (smallWidth(what) > room) what = what.replace(/ RETURN$/, " RET");
 while (what.indexOf(" ") > 0 && smallWidth(what) > room) what = what.slice(0, what.lastIndexOf(" "));
 while (what.length > 1 && smallWidth(what) > room) what = what.slice(0, -1);
-const tight = who.first ? who.first + "." + who.name : who.name;
-if (textWidth(tight, "bold") <= room && smallWidth(what) <= room) {
-put("zz_s3", tight, "bold", edge, -1, nameInk, align);            // rows 1-7, and under it rows 9-13
-put("zz_s4", what, "small", edge, 8, "#E4F1FFFF", align);
-return words;
-}
+if (textWidth(tight, "bold") <= room && smallWidth(what) <= room) return ["bold", tight, what];
 let name = full;
 if (smallWidth(name) > room && who.first) name = who.first + "." + who.name;
 if (smallWidth(name) > room) name = who.name;
 while (name.length > 1 && smallWidth(name) > room) name = name.slice(0, -1);
-put("zz_s3", name, "small", edge, 0, nameInk, align);               // rows 1-5, and under it rows 8-12
-put("zz_s4", what, "small", edge, 7, "#E4F1FFFF", align);
-return words;
+if (name.length > 1 && name !== who.name) name = name.replace(/[- .]+$/, "");   // (not "WASHINGTON-")
+return ["small", name, what];
+};
+const letters = (a) => (a[1] + a[2]).replace(/ /g, "").length;
+let edge = 36, lay = fit(64);
+if (!who.num) {
+if (letters(fit(66)) > letters(lay)) lay = fit(66);
+} else {
+const at = (small) => {
+const w = numberWide(who.num, small), x0 = right ? 68 - w : 4;
+return { small: small, x0: x0, edge: right ? x0 - 6 : x0 + w + 4, room: right ? x0 - 9 : 64 - w - 4 };
+};
+let n = at(false);
+lay = fit(n.room);
+const less = at(true), before = fit((right ? 59 : 58) - numberWide(who.num, true));
+if (letters(lay) < letters(before)) {
+n = less;
+lay = fit(less.room);
 }
-function giltEdges(team, up) {
-const g = (D.gilt || {})[team];
-if (!g) return [];
-const line = (id, y, colour) => ({ id: id, type: "rectangle", x: 0, y: y, width: 72, height: 1, fill: "solid",
-fill_colors: [colour + "FF"], border_width: 0, timeout: T, z_index: SIGN_Z + up + 1 });
-return [line("zz_e0", 0, g[1]), line("zz_e1", 15, g[2])];
+words.push(numberEl("zz_s1", who.num, n.x0, n.small ? 4 : 3, D.plate[team] || "#4A5060", shade, SIGN_Z + up + 5, n.small));
+edge = n.edge;
+}
+const align = !who.num ? "top_mid" : right ? "top_right" : "top_left";
+if (lay[0] === "bold") {
+put("zz_s3", lay[1], "bold", edge, -1, nameInk, align);           // rows 1-7, and under it rows 10-14
+put("zz_s4", lay[2], "small", edge, 8, "#E4F1FFFF", align);
+} else {
+put("zz_s3", lay[1], "small", edge, 0, nameInk, align);           // rows 2-6, and under it rows 9-13
+put("zz_s4", lay[2], "small", edge, 7, "#E4F1FFFF", align);
+}
+return words;
 }
 const BIG_STAY = 2000;
 async function playCard(s) {
@@ -1767,22 +1837,20 @@ for (let i = 0; i < 25 && !s.asked; i++) await sleep(100);        // (his number
 const who = s.who && s.who.name ? s.who : null;
 if (!who) return;
 const shade = (D.shade[team] || "#101018") + "FF";
-const plate = { id: "zz_s0", type: "rectangle", x: 0, y: 0, width: 72, height: 16, fill: "solid",
-fill_colors: [(D.plate[team] || "#4A5060") + "FF"], border_width: 0, timeout: T, z_index: SIGN_Z };
+const plate = plateEls(team, 0);
 let words;
 try {
 words = whoWords(who, s.kind, right, shade, 0, team);
 } catch (err) {
 return;                                      // no card rather than a wrong one
 }
-const edges = giltEdges(team, 0);
-const all = [plate].concat(edges, words);
+const all = plate.concat(words);
 busy = true;
 try {
 await post(all.map((el) => wire(el, OFF, 0)));
 await post(['{"id":"zz_s8","type":"animation","path":"animations/sign_who' + (right ? "_h" : "") + '.anim","x":0,"y":0,' +
 '"align":"top_left","loop":false,"section":"default","timeout":20,"z_index":' + (SIGN_Z + 3) + "}"]);
-await post([wire(plate)].concat(edges.map((el) => wire(el))));
+await post(plate.map((el) => wire(el)));
 await post(words.map((el) => wire(el)));
 await sleep(BIG_STAY);
 await post([cardAnim("zz_c1", "roll_up_in", 0)]);
@@ -1849,15 +1917,12 @@ await sleep(200);
 if (team) {
 const right = team === gm.home;            // the team on the right: everything the other way round
 const flip = (name) => name + (right && FILM_HOME[name] ? "_h" : "");
-const plate = { id: "zz_s0", type: "rectangle", x: 0, y: 0, width: 72, height: 16, fill: "solid",
-fill_colors: [(D.plate[team] || "#4A5060") + "FF"], border_width: 0, timeout: T, z_index: SIGN_Z + (s.team ? 0 : 8) };
 const shade = (D.shade[team] || "#101018") + "FF";
 const up = s.team ? 0 : 8;                 // (after a kick-off the card lies above the field)
+const plate = plateEls(team, up);
 let names = [], card = "";                 // the writing of the last "who it was", and its film
-const edges = giltEdges(team, up);
-await post([wire(plate, OFF, 0)].concat(edges.map((el) => wire(el, OFF, 0))));
-ids.push("zz_s0");
-for (let i = 0; i < edges.length; i++) ids.push(edges[i].id);
+await post(plate.map((el) => wire(el, OFF, 0)));
+for (let i = 0; i < plate.length; i++) ids.push(plate[i].id);
 for (let r = 0; r < rounds; r++) {
 let word = "";
 if (s.team) {                            // the word comes down
@@ -1866,7 +1931,7 @@ word = "zz_s7" + r;
 await del(names);                      // (the writing lies above the films)
 await post([film(word, flip(s.kind))]);
 ids.push(word);
-if (r === 0) await post([wire(plate)].concat(edges.map((el) => wire(el))));
+if (r === 0) await post(plate.map((el) => wire(el)));
 if (card) await del([card]);
 await sleep(D.sign[s.kind] + 600 - (Date.now() - t0));        // the word has landed and holds
 for (let i = 0; i < 25 && !s.asked; i++) await sleep(100);     // ... a little longer while he is looked up
@@ -1883,7 +1948,7 @@ if (s.team) {
 await post([film(card, flip("who"))]); // its first frames are white: the change underneath is not seen
 } else {                                 // after the kick-off: above the field
 await post(['{"id":"' + card + '","type":"animation","path":"animations/sign_' + flip("who") + '.anim","x":0,"y":0,' +
-'"align":"top_left","loop":false,"section":"default","timeout":20,"z_index":' + (SIGN_Z + up + 3) + "}", wire(plate)].concat(edges.map((el) => wire(el))));
+'"align":"top_left","loop":false,"section":"default","timeout":20,"z_index":' + (SIGN_Z + up + 3) + "}"].concat(plate.map((el) => wire(el))));
 }
 ids.push(card);
 if (word) await del([word]);
