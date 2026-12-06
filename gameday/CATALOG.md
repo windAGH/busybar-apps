@@ -5,10 +5,10 @@ NFL game day on your BUSY Bar. One game at a time as a score strip: both teams, 
 ## What you see
 
 - **During a game**: the two scores, the quarter over the game clock (now and then the down and distance, such as 2&7), three marks above each score for the timeouts left, and the field along the bottom: an orange dot above the grass for the ball, two yellow poles for the chains (where the set of downs began and the line to gain), and lights rolling out to the ball from a white dot where the drive began.
-- **Big plays**: a sign in the team's colour for a touchdown, a field goal, a safety, a two-point play, an interception, a lost fumble and a sack, then the player's number and name and what he did (1 YD RUSH), twice over. A gain of 20 yards or more gets a short card: the player and 34 YD RUSH. The home side's are mirrored. Only for the game the app stays on.
-- **Every play**: for three seconds a word over the clock in the team's colour: Pass +12, Run -2, Pass Inc, Sack -8, Punt 42, Flag -15; the yards turn green for a first down.
+- **Big plays**: a sign in the team's colour for a touchdown, a field goal, a safety, a two-point play, an interception, a lost fumble, a sack, a stop on fourth down, a missed or blocked kick, then the player's number and name and what he did (1 YD RUSH). A gain of 20 yards or more gets a short card: the player and 34 YD RUSH. The home side's are mirrored. Only for the game the app stays on.
+- **Every play**: for three seconds a word over the clock in the team's colour: Pass +12, Run -2, Pass Inc, Sack -8, Flag -15; the yards turn green for a first down.
 - **Red zone**: the last 20 yards of the field turn red when the ball comes near.
-- **Kick-off**: the ball's flight over the whole field, the return, and who has the ball where. **Timeout**: a team's own is a yellow T/O and its mark blinks; the officials' is a grey TV. **Halftime**: Half over an estimated countdown.
+- **Kick-off and punt**: the ball's flight over the whole field, the return, and who has the ball where. **Timeout**: a team's own is a yellow T/O and its mark blinks; the officials' is a grey TV. **Breaks**: END OF Q1, HALFTIME, END OF Q3 and the 2:00 WARNING, then Half over an estimated countdown at halftime.
 - **The hour before kick-off**: 0 - 0 and a countdown; the line along the bottom shrinks to the middle, orange for the last five minutes, red for the last one.
 - **Earlier**: both records, the day and the kick-off time. **Afterwards**: Final and the score, the loser dimmed. Postponed, cancelled and Delay are shown.
 - **After the season**: a gold champions' banner for 30 days, then OFFSEASON with the days to the next kick-off.
@@ -35,12 +35,12 @@ Changes apply within 10 seconds.
 
 ## Data and privacy
 
-- Scores come from ESPN's public scoreboard endpoints (site.api.espn.com, site.web.api.espn.com and sports.core.api.espn.com), read by the bar itself over Wi-Fi. They are unofficial, need no key or account, and can change without notice. Live numbers run 10 to 30 seconds behind the stadium.
-- The app sends no personal data, only plain requests for the games. On the bar it keeps two small files: the week's list of games and a count of failed requests.
+- Scores come from ESPN's public endpoints (site.api.espn.com, site.web.api.espn.com and sports.core.api.espn.com), read by the bar over Wi-Fi. They are unofficial, need no key or account, and can change without notice. Live numbers run 10 to 30 seconds late.
+- The app sends no personal data. On the bar it keeps two small files: the week's list of games and a count of failed requests.
 - This app is not affiliated with or endorsed by the NFL, its teams or ESPN. Team names, letters and marks are used only to say who is playing and belong to their owners.
 
 ## Without a connection
 
-- The last numbers stay on screen and the app keeps asking, up to every 2 minutes. A live game whose numbers are over two and a half minutes old shows a grey quarter and --:-- for the clock.
+- The last numbers stay on screen and the app keeps asking, up to every 2 minutes. Numbers over two and a half minutes old show a grey quarter and --:-- for the clock.
 - If nothing could be loaded at all, a card says why: NO WI-FI, or NO DATA / RETRYING.
 - In a week without games during the season the card reads NO GAMES / THIS WEEK.

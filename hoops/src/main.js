@@ -30,7 +30,7 @@ const D = {
   "roll": 150,
   "sd": {"r":[[14,27,27,27,27,27,14],[3,7,3,3,3,3,7],[14,27,3,6,12,24,31],[30,3,3,14,3,3,30],[3,7,11,19,31,3,3],[31,24,30,3,3,27,14],[14,24,24,30,27,27,14],[31,3,3,6,6,12,12],[14,27,27,14,27,27,14],[14,27,27,15,3,3,14]],"t":{"d":["#6E6E70","#6D6C6C","#6C6A67","#6B6762","#6A645C","#696156","#685E50"],"g":["#FFECA0","#FDE492","#FADA7F","#F7CE6A","#F3C254","#F0B53C","#ECA824"],"l":["#96783A","#927437","#8C6E33","#85682E","#7F6229","#775B24","#70541E"],"w":["#FFFFFF","#FFFCF7","#FFF7ED","#FFF2E1","#FFEDD5","#FFE8C8","#FFE2BA"]},"w":[5,3,5,5,5,5,5,5,5,5]},
   "shade": {"ATL":"#620B2B","BKN":"#25262D","BOS":"#042F26","CHA":"#28195F","CHI":"#60072C","CLE":"#4A082E","DAL":"#0C1562","DEN":"#0E0E4A","DET":"#0F0D5B","GSW":"#0D0E58","HOU":"#62042D","IND":"#0E0E4A","LAC":"#0E0E4A","LAL":"#28195F","MEM":"#1A173E","MIA":"#51052A","MIL":"#113529","MIN":"#0E1A4D","NOP":"#0E0E3F","NYK":"#071562","OKC":"#010B42","ORL":"#071362","PHI":"#0C0E66","PHX":"#24175B","POR":"#62142A","SAC":"#28195F","SAS":"#19191E","TOR":"#5F072F","UTA":"#26195B","WAS":"#0E0E3F"},
-  "sign": {"final":1300,"lead":1200,"ot":1300,"run_a":1200,"run_h":1200,"three":1200,"who":1900},
+  "sign": {"final":1300,"half":1300,"lead":1200,"ot":1300,"q1":1300,"q3":1300,"run_a":1200,"run_h":1200,"three":1200,"who":1900},
   "small": {" ":1,"#":5,"%":4,"&":4,"+":3,",":1,"-":2,".":1,"/":2,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,":":1,"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3},
   "smallGap": 1,
   "team": {"ATL":"#E0283C","BKN":"#565B66","BOS":"#1E9E4E","CHA":"#12A5B8","CHI":"#DC1E3C","CLE":"#A81E4A","DAL":"#2A6BE0","DEN":"#2A4AA8","DET":"#2A50D0","GSW":"#2A55C8","HOU":"#E0183C","IND":"#FDBB30","LAC":"#2A4AA8","LAL":"#FDB927","MEM":"#5D82D0","MIA":"#B8183C","MIL":"#2C7A4B","MIN":"#2A66B0","NOP":"#27408F","NYK":"#1F6FE0","OKC":"#1A8CE0","ORL":"#1F6AE0","PHI":"#2A5FE8","PHX":"#6A3FD0","POR":"#E03A3E","SAC":"#7A45D8","SAS":"#C4CED4","TOR":"#D81E44","UTA":"#6A45D0","WAS":"#27408F"},
@@ -1023,7 +1023,21 @@ function codeOf(c) {
 
 const lead = (g) => (g.hs > g.as ? "home" : g.as > g.hs ? "away" : null);
 let pendingSign = null;             // { kind, side, text, rank }: waits for the page loop
-const RANK = { two: 0, three: 1, lead: 2, run: 3, ot: 4, final: 5 };
+const RANK = { two: 0, three: 1, lead: 2, run: 3, ot: 4, q1: 4, q3: 4, half: 4, final: 5 };
+// 12/05 (there was no prompt at the end of a quarter or at halftime): END OF Q1 / Q3 and HALFTIME, whole pictures in
+// the FINAL / OVERTIME family. A break has its own slot and plays after the sign that waits, if there is one.
+let pendingBreak = null;
+
+/** The break a game is in, as its status says: "End of 1st" -> q1, "End of 3rd" -> q3, "End of 2nd" / "Halftime"
+ *  -> half; else null. */
+function breakOf(g) {
+  if (!g || g.state !== "in") return null;
+  const d = String(g.detail || ""), last = String(g.last || "");
+  if (/^end of (the )?1st/i.test(d) || (/^end period/i.test(last) && g.period === 1)) return "q1";
+  if (/^end of (the )?3rd/i.test(d) || (/^end period/i.test(last) && g.period === 3)) return "q3";
+  if (/half/i.test(d) || /^end of (the )?2nd/i.test(d) || /^end of half/i.test(last)) return "half";
+  return null;
+}
 
 function wantSign(g, kind, side, text, who) {
   if (!signsOn || g.id !== mainId) return;
@@ -1139,6 +1153,10 @@ async function loadGame(id) {
       if (now && g.leader && now !== g.leader && (g.period >= 2 || g.as + g.hs >= 30)) wantSign(g, "lead", now);
     }
     if (before.state === "in" && g.state === "in" && before.period >= 4 && g.period > before.period) wantSign(g, "ot", null);
+    const brk = breakOf(g);
+    if (before.state === "in" && brk && brk !== breakOf(before) && signsOn && g.id === mainId) {
+      pendingBreak = { kind: brk, side: null, text: "", rank: RANK[brk], id: g.id, at: Date.now(), who: null };
+    }
     if (before.state === "in" && g.state === "post" && /FINAL/.test(g.status)) wantSign(g, "final", null);
   }
   if (!lastKnown[id] || lastKnown[id][0] !== g.state) {  // (kept for the next start, when it changes)
@@ -2480,7 +2498,7 @@ async function hoopsPage(p, enter) {
           // The knob stands on LOADING: nothing moves the screen but a game that arrives - it comes in at once -
           // the last game of the day (the page is gone: back to the game the app stays on), or a turn (on round
           // the games that are in).
-          pendingSign = null;
+          pendingSign = pendingBreak = null;
           ctl.ok = ctl.start = false;
           const on = allGames().filter(isOn).sort(byStart);
           let come = null;
@@ -2544,6 +2562,19 @@ async function hoopsPage(p, enter) {
           if (due && game && s.id === game.id && !tour && t0 - s.at < (two ? 6000 : 30000) && (!two || (s.who && D.sign.who))) {
             signAt = t0;
             await show(lift(gameEls(game, pp), pp, z));      // the new score is there when the sign has gone
+            drawn = game;
+            await playSign(s, game);
+            ctl.turn = 0;
+            ctl.ok = ctl.start = false;
+            continue;
+          }
+        }
+        if (pendingBreak) {                      // a break: whenever nothing else waits, while the game is in it
+          const s = pendingBreak;
+          pendingBreak = null;
+          if (game && s.id === game.id && !tour && (inBreak(game) || t0 - s.at < 30000)) {
+            signAt = t0;
+            await show(lift(gameEls(game, pp), pp, z));
             drawn = game;
             await playSign(s, game);
             ctl.turn = 0;

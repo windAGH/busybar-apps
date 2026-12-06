@@ -31,7 +31,7 @@ const D = {
   "roll": 150,
   "sd": {"r":[[14,27,27,27,27,27,14],[3,7,3,3,3,3,7],[14,27,3,6,12,24,31],[30,3,3,14,3,3,30],[3,7,11,19,31,3,3],[31,24,30,3,3,27,14],[14,24,24,30,27,27,14],[31,3,3,6,6,12,12],[14,27,27,14,27,27,14],[14,27,27,15,3,3,14]],"t":{"d":["#6E6E70","#6D6C6C","#6C6A67","#6B6762","#6A645C","#696156","#685E50"],"g":["#FFECA0","#FDE492","#FADA7F","#F7CE6A","#F3C254","#F0B53C","#ECA824"],"l":["#96783A","#927437","#8C6E33","#85682E","#7F6229","#775B24","#70541E"],"w":["#FFFFFF","#FFFCF7","#FFF7ED","#FFF2E1","#FFEDD5","#FFE8C8","#FFE2BA"]},"w":[5,3,5,5,5,5,5,5,5,5]},
   "shade": {"AAMU":"#33000E","ACU":"#1A1037","AF":"#00063F","AKR":"#000629","ALA":"#430721","ALCN":"#19002B","ALST":"#3A2C0E","APP":"#0C0C0C","APSU":"#550125","ARIZ":"#56002C","ARK":"#430A22","ARMY":"#0C0C0C","ARST":"#560028","ASU":"#3B0926","AUB":"#00092B","BALL":"#4F0025","BAY":"#08211F","BC":"#3B0B1F","BCU":"#34071E","BGSU":"#4B0007","BOIS":"#000444","BRWN":"#260602","BRY":"#0C0C0C","BTLR":"#070329","BUCK":"#00082F","BUF":"#00124F","BYU":"#00094F","CAL":"#000629","CAM":"#0C0C0C","CARK":"#131414","CCSU":"#070C45","CCU":"#002230","CHSO":"#16103E","CHST":"#29282D","CIN":"#0C0C0C","CIT":"#21263F","CLEM":"#490100","CLT":"#002B28","CMU":"#2B0021","COLG":"#370315","COLO":"#3A2C0E","COLU":"#212241","CONN":"#040A24","COR":"#4C0619","CP":"#0B2117","CSU":"#002B1F","DART":"#002B23","DAV":"#0C0C0C","DAY":"#57012E","DEL":"#001143","DRKE":"#001340","DSU":"#1C2143","DUKE":"#001242","DUQ":"#00092B","ECU":"#190F3B","EIU":"#0C0C0C","EKU":"#390A26","ELON":"#3A2C0E","EMU":"#002D23","ETAM":"#0C0C0C","ETSU":"#00092B","EWU":"#440020","FAMU":"#480302","FAU":"#000A2B","FIU":"#030826","FLA":"#040046","FOR":"#380024","FRES":"#5D002E","FSU":"#331122","FUR":"#191038","GASO":"#000629","GAST":"#000646","GRAM":"#460B00","GT":"#3A2C0E","GTWN":"#0A0524","GWEB":"#520A25","HAMP":"#001849","HARV":"#460721","HAW":"#002B27","HC":"#191038","HCU":"#001242","HOU":"#550125","HOW":"#000E2B","IDHO":"#0C0C0C","IDST":"#470D00","ILL":"#4B0003","ILST":"#570121","INST":"#001A41","IOWA":"#1C181A","ISU":"#550125","IU":"#400017","JKST":"#050340","JMU":"#0E0038","JXST":"#560017","KENN":"#4B1906","KENT":"#00052B","KSU":"#0C0227","KU":"#000E4F","LAF":"#33000E","LAM":"#0C0C0C","LEH":"#2E1017","LIB":"#020726","LIN":"#0C0C0C","LIU":"#29282D","LOU":"#550024","LSU":"#120932","LT":"#000539","M-OH":"#530225","MASS":"#3A0815","MCN":"#001142","MD":"#5F1329","ME":"#000C38","MEM":"#000F3D","MER":"#4B0404","MERC":"#0C0C0C","MIA":"#480203","MICH":"#000B2B","MINN":"#28011C","MISS":"#1C2143","MIZ":"#471A06","MONM":"#000228","MONT":"#320929","MORE":"#000D45","MORG":"#000F39","MOST":"#2B0010","MRMK":"#0C0C0C","MRSH":"#003428","MRST":"#610E21","MSST":"#270716","MSU":"#0A1F20","MTST":"#00032B","MTSU":"#001A4E","MUR":"#00092B","MVSU":"#002B20","NAU":"#000B32","NAVY":"#00052B","NCAT":"#000F38","NCCU":"#3A001E","NCSU":"#560017","ND":"#3B1500","NDSU":"#002A27","NEB":"#60042A","NEV":"#000629","NHVN":"#000629","NICH":"#530225","NIU":"#550125","NMSU":"#350515","NORF":"#003431","NU":"#180F38","NWST":"#19113D","ODU":"#000C2C","OHIO":"#08211F","OKST":"#4B0003","ORE":"#002C28","ORST":"#5D0300","OSU":"#4F0025","OU":"#410011","PENN":"#000231","PITT":"#00063F","PRES":"#060D40","PRIN":"#0C0C0C","PRST":"#002B26","PSU":"#020127","PUR":"#3A2C0E","PV":"#191038","RICE":"#00042B","RICH":"#430017","RMU":"#00072B","RUTG":"#56002C","SAC":"#002B29","SAM":"#001538","SC":"#310011","SCST":"#350412","SDAK":"#57012D","SDST":"#000444","SDSU":"#460620","SELA":"#0C251A","SEMO":"#550125","SFA":"#160F38","SHSU":"#490209","SHU":"#46001A","SIU":"#380E23","SJSU":"#001245","SMU":"#470013","SOU":"#000F40","STAN":"#3B0513","STBK":"#410011","STET":"#022726","STMN":"#0C0C0C","STO":"#140F34","SUU":"#54081F","SYR":"#490200","TA&M":"#2B000B","TAR":"#181036","TCU":"#140733","TEM":"#460823","TENN":"#4B0800","TEX":"#340C10","TLSA":"#00063F","TNST":"#000746","TNTC":"#181036","TOL":"#050936","TOW":"#4B1A04","TROY":"#3B0C1F","TTU":"#5C0516","TULN":"#002C2A","TXSO":"#390027","TXST":"#23060F","UAB":"#09241B","UALB":"#150E32","UAPB":"#421700","UCD":"#00092B","UCF":"#3A2C0E","UCLA":"#060E33","UGA":"#4F0025","UIW":"#0C0C0C","UK":"#000444","UL":"#57041D","ULM":"#380020","UNA":"#0C0C0C","UNC":"#21263F","UNCO":"#04133C","UND":"#002D26","UNH":"#000F3D","UNI":"#191237","UNLV":"#580026","UNM":"#4F0025","UNT":"#002A1F","URI":"#030826","USA":"#00042B","USC":"#430A22","USD":"#08153F","USF":"#002C2A","USM":"#4B1D05","USU":"#070D22","UTAH":"#510015","UTC":"#000C2D","UTEP":"#4B0800","UTM":"#4B0000","UTSA":"#040A24","UTU":"#4F071C","UVA":"#0E0D20","UWF":"#29282D","VAL":"#331000","VAN":"#3A2C0E","VILL":"#00042B","VMI":"#4A0220","VT":"#2D1120","W&M":"#052523","WAG":"#00282B","WAKE":"#3A2C0E","WASH":"#0B002F","WCU":"#19103A","WEB":"#160D38","WGA":"#000444","WIS":"#440012","WIU":"#14093B","WKU":"#550125","WMU":"#230C0B","WOF":"#3A2C0E","WSU":"#460121","WVU":"#451600","WYO":"#1F0F0E","YALE":"#001137","YSU":"#61042A"},
-  "sign": {"fg":1300,"final":1300,"fumble":1300,"int":1300,"kick":1400,"ot":1300,"sack":1300,"safety":1300,"td":1300,"two":1300,"who":2200},
+  "sign": {"block":1300,"downs":1300,"fg":1300,"final":1300,"fumble":1300,"half":1300,"int":1300,"kick":1400,"nogood":1300,"ot":1300,"punt":1400,"q1":1300,"q3":1300,"sack":1300,"safety":1300,"td":1300,"two":1300,"twomin":1300,"who":2200},
   "small": {" ":1,"#":5,"%":4,"&":4,"+":3,",":1,"-":2,".":1,"/":2,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,":":1,"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3},
   "smallGap": 1,
   "swap": 733,
@@ -1063,21 +1063,54 @@ function record(c) {
 // 2: SAFETY or 2 POINTS), or a new play is an interception (PICKED OFF), a fumble that changed hands (FUMBLE) or a
 // sack (SACK), or a gain of 20 yards or more by pass or run (a smaller card: the player and "34 YD RUN"); the game went into OVERTIME; it is over (FINAL). The sign names the team by its colour and, when the feed lists the players of the play, the player:
 // his number and name (whoOf). A look every 2 seconds can still miss a play; a sign is never made up.
+// 12/05 (there was no prompt for a punt, the end of a quarter or halftime): PUNT (the film, the ball's
+// flight over the field, who has it now), ON DOWNS, NO GOOD and BLOCKED when the ball changes hands without a score,
+// the two-minute warning, and the breaks: END OF Q1 / Q3 and HALFTIME. A break has a slot of its own (hits.brk) and
+// plays after the sign that waits, if there is one - a field goal at 0:00 and then HALFTIME both play.
 const hits = { on: true,            // setting "Big play effects"
-  wait: null };                     // { kind, team, who, rank, id, at }: a sign that waits for the page loop
-const RANK = { kick: 0, big: 1, sack: 1, fumble: 2, int: 2, two: 3, safety: 3, fg: 3, td: 4, ot: 5, final: 6 };
+  wait: null,                       // { kind, team, who, rank, id, at }: a sign that waits for the page loop
+  brk: null };                      // a break's sign (END OF Q1 / Q3, HALFTIME): after the one in `wait`
+const RANK = { kick: 0, punt: 0, twomin: 1, big: 1, sack: 1, downs: 2, nogood: 2, block: 2, fumble: 2, int: 2, two: 3,
+  safety: 3, fg: 3, td: 4, q1: 5, q3: 5, half: 5, ot: 5, final: 6 };
+const NOBODY = { kick: 1, punt: 1, twomin: 1, q1: 1, q3: 1, half: 1, ot: 1, final: 1 };   // whole pictures: no team
+const BREAKS = { q1: 1, q3: 1, half: 1 };
+const NO_WHO = { downs: 1, nogood: 1, block: 1 };   // a team's sign without a player to look up
 const SIGN_GAP = 20000;             // ms between two signs that are not points
 
 function wantSign(g, kind, team, who) {
-  if (!hits.on || g.id !== mainId || (!team && RANK[kind] < RANK.ot && kind !== "kick")) return;
-  if (!hits.wait || RANK[kind] >= hits.wait.rank) {
-    const s = { kind: kind, team: team, who: who, rank: RANK[kind], id: g.id, at: Date.now(), asked: true };
-    hits.wait = s;
-    if (team && kind !== "kick" && !(who && who.num)) {      // who it was: from the play-by-play
-      s.asked = false;
-      lookWho(s);
-    }
+  if (!hits.on || g.id !== mainId || (!team && !NOBODY[kind])) return false;
+  const s = { kind: kind, team: team, who: who, rank: RANK[kind], id: g.id, at: Date.now(), asked: true };
+  if (BREAKS[kind]) {
+    hits.brk = s;
+    return true;
   }
+  if (hits.wait && RANK[kind] < hits.wait.rank) return false;
+  hits.wait = s;
+  if (team && !NOBODY[kind] && !NO_WHO[kind] && !(who && who.num)) {      // who it was: from the play-by-play
+    s.asked = false;
+    lookWho(s);
+  }
+  return true;
+}
+
+/** The break a game is in, as its status says: "End of 1st" -> q1, "End of 3rd" -> q3, "End of 2nd" / "Halftime"
+ *  -> half (the feed writes the one and then the other); else null. */
+function breakOf(g) {
+  if (!g || g.state !== "in") return null;
+  const d = String(g.detail || ""), last = String(g.last || "");
+  if (/^end of (the )?1st/i.test(d) || (/^end period/i.test(last) && g.period === 1)) return "q1";
+  if (/^end of (the )?3rd/i.test(d) || (/^end period/i.test(last) && g.period === 3)) return "q3";
+  if (/half/i.test(d) || /^end of (the )?2nd/i.test(d) || /^end of half/i.test(last)) return "half";
+  return null;
+}
+
+/** Where a kick (kick-off or punt) went, on the field's scale (0 = the away side's goal line, 100 = the home side's):
+ *  { from, land, spot } for the film over the field, or null. by = the side that kicked; los = where it was kicked
+ *  from (a punt: the line of scrimmage, the punter 12 yards behind it); yards = how far it went from there. */
+function kickPath(by, los, yards, spot) {
+  if ((by !== "away" && by !== "home") || typeof los !== "number" || !(yards >= 0) || typeof spot !== "number") return null;
+  const dir = by === "away" ? 1 : -1, cut = (v) => Math.max(-4, Math.min(104, v));
+  return { from: cut(los), land: cut(los + dir * yards), spot: spot };
 }
 
 /** Who made the play a sign is for, and what it was ("1 YD RUSH", "40 YD FG"), from the game's play-by-play: the
@@ -1210,7 +1243,7 @@ function playWord(g, before, lp) {
   const first = (n) => n !== null && before.distance > 0 && n >= before.distance && /^1st/.test(g.down_text) && g.poss === off;
   if (/penalty/.test(type)) {
     const m = /PENALTY on ([A-Z]{2,3})-[^,]*, [^,]*, (\d+) yards?/.exec(text);
-    const by = m && m[1] === g.away ? "away" : m && m[1] === g.home ? "home" : off;
+    const by = m ? sideOf(m[1], g) || off : off;
     return by ? { a: "Flag", b: m ? "-" + m[2] : "", by: by } : null;
   }
   if (/sack/.test(type)) return def ? { a: "Sack", b: y !== null ? ys(y) : "", by: def } : null;
@@ -1223,7 +1256,7 @@ function playWord(g, before, lp) {
   }
   if (/punt/.test(type)) {
     if (/blocked/i.test(type + text)) return { a: "Punt", b: "Block", by: off };
-    const m = /punts (\d+) yards?/.exec(text);
+    const m = /punts? (\d+) yards?/.exec(text);
     return { a: "Punt", b: m ? m[1] : "", by: off };
   }
   if (/field goal missed|missed field goal/.test(type)) return { a: "FG", b: "Miss", by: off };
@@ -1238,6 +1271,8 @@ function spot(before, g, lp) {
   if (!before || before.state !== "in") return;
   if (g.state === "post" && !off(g)) return wantSign(g, "final", null, null);        // the final whistle
   if (g.state !== "in") return;
+  const brk = breakOf(g);
+  if (brk && brk !== breakOf(before)) wantSign(g, brk, null, null);                // END OF Q1 / Q3, HALFTIME
   if (before.period === 4 && g.period > 4) return wantSign(g, "ot", null, null);      // into overtime
   const play = (g.last + " " + String((lp && lp.text) || "")).toLowerCase();
   const sides = [["away", "as"], ["home", "hs"]];
@@ -1252,13 +1287,63 @@ function spot(before, g, lp) {
     const who = has && g.ball ? { name: has + " BALL", what: "AT " + g.ball, team: has } : null;
     // "C.Santos kicks 65 yards from CHI 35 to DET 0. J.Williams to DET 28 for 28 yards": on the field's scale
     // (0 = the away side's goal line, 100 = the home side's) from where, to where, and where the ball is now
-    const m = /kicks (\d+) yards from ([A-Z]+) (\d+)/.exec(String((lp && lp.text) || ""));
+    const kt = String((lp && lp.text) || "");
+    const m = /kicks (\d+) yards from ([A-Z]+) (\d+)/.exec(kt);
     if (who && m && typeof g.spot === "number") {
-      const right = m[2] !== g.home;             // kicked by the away side: towards the right
+      const right = sideOf(m[2], g) !== "home";  // kicked by the away side: towards the right
       const from = right ? Number(m[3]) : 100 - Number(m[3]);
       who.kick = { from: from, land: Math.max(-4, Math.min(104, from + (right ? 1 : -1) * Number(m[1]))), spot: g.spot };
+    } else if (who) {
+      // college: "#46 B.Doane kickoff 65 yards to the UNT00, Touchback" - no "from": the side that kicked is the one
+      // without the ball now, from its own 35
+      const c = /kick(?:s|off|ed)?\s+(\d+)\s+yards?/i.exec(kt), by = g.poss === "away" ? "home" : g.poss === "home" ? "away" : null;
+      if (c && by) who.kick = kickPath(by, by === "away" ? 35 : 65, Number(c[1]), g.spot);
     }
     return wantSign(g, "kick", null, who);
+  }
+  const lpText = String((lp && lp.text) || ""), kindNow = String(g.last || "").toLowerCase();
+  const sideAcross = (side) => (side === "away" ? "home" : side === "home" ? "away" : null);
+  if (/two.?minute/.test(kindNow)) return wantSign(g, "twomin", null, null);        // the two-minute warning
+  // 12/05 (live, UCLA-IU: a punt return with a penalty on it was never announced): the feed may tag a punt with a
+  // flag as the penalty, or move on to the next timeout before the punt is ever its last play. So: a punt is also a
+  // play whose text says "punt(s) N yards", and the ball changing hands after a fourth down with nothing seen that
+  // says why is taken as a punt too (the PUNT film and who has the ball now, without the flight).
+  const puntText = /\bpunts?\s+\d+\s+yards?/i.test(lpText) && !/touchdown/i.test(lpText);
+  const unexplained = before.poss && g.poss && before.poss !== g.poss && before.period === g.period &&
+    /^4th/i.test(String(before.down_text || "")) && !/punt|kick|intercept|fumble|field goal|touchdown|safety|downs|rush|sack|pass/.test(play);
+  if ((/punt/.test(kindNow) && !/touchdown/.test(kindNow)) || puntText || unexplained) {
+    // A punt: BLOCKED (the colour of the side that blocked it), else the PUNT film, the ball's flight from the line
+    // of scrimmage to where it came down and back to where the next play starts, and who has it now
+    if (/block/.test(kindNow + " " + lpText.toLowerCase())) {
+      const by = sideAcross(before.poss);
+      if (by && wantSign(g, "block", g[by], null)) g.word = null;
+      return;
+    }
+    const has = g.poss ? g[g.poss] : null;
+    const who = has && g.ball ? { name: has + " BALL", what: "AT " + g.ball, team: has } : null;
+    const y = /punts?\s+(\d+)\s+yards?/i.exec(lpText);
+    if (who && y) who.kick = kickPath(before.poss, before.spot, Number(y[1]), g.spot);
+    else if (who && /punts?\s+\d*\s*yards?\s+to\s+(the\s+)?end zone|touchback/i.test(lpText)) {
+      const by = before.poss;                    // into the end zone: from the line of scrimmage to the goal line
+      if (typeof before.spot === "number" && by) who.kick = kickPath(by, before.spot, Math.abs((by === "away" ? 100 : 0) - before.spot), g.spot);
+    }
+    if (wantSign(g, "punt", null, who)) g.word = null;
+    return;
+  }
+  if (/field goal/.test(kindNow) && /block/.test(kindNow + " " + lpText.toLowerCase())) {
+    const by = sideAcross(before.poss);
+    if (by && wantSign(g, "block", g[by], null)) g.word = null;
+    return;
+  }
+  if (/field goal missed|missed field goal/.test(kindNow)) {
+    const by = g.poss && g.poss !== before.poss ? g.poss : sideAcross(before.poss);      // the side that gets the ball
+    if (by && wantSign(g, "nogood", g[by], null)) g.word = null;
+    return;
+  }
+  if (/^4th/i.test(String(before.down_text || "")) && before.poss && g.poss && g.poss !== before.poss &&
+      (/^(rush|sack|pass|pass reception|pass incompletion|turnover on downs)$/.test(kindNow) || /downs/.test(kindNow)) &&
+      !/intercept|fumble|punt|field goal|kick|touchdown/.test(play)) {
+    return wantSign(g, "downs", g[g.poss], null);  // a stop on fourth down: the ball goes over
   }
   const has = g.poss ? g[g.poss] : null, other = g.poss === "away" ? g.home : g.poss === "home" ? g.away : null;
   const yards = playYards(lp), kindOf = String(g.last || "").toLowerCase();
@@ -1296,8 +1381,8 @@ function abbrOf(c) {
 function spotOf(str, g) {
   const where = str.split(/\s+/).filter((part) => part);
   if (where.length === 2 && /^\d+$/.test(where[1])) {
-    if (where[0] === g.away) return Number(where[1]);
-    if (where[0] === g.home) return 100 - Number(where[1]);
+    if (sideOf(where[0], g) === "away") return Number(where[1]);
+    if (sideOf(where[0], g) === "home") return 100 - Number(where[1]);
   } else if (where.length === 1 && /^\d+$/.test(where[0])) {
     return Number(where[0]);
   }
@@ -1327,17 +1412,14 @@ async function loadGame(id) {
     ball: String(sit.possessionText || ""),                  // where the ball is, as the feed writes it: "DET 25"
     play: String((sit.lastPlay && sit.lastPlay.id) || ""), timeout_by: null, timeout_since: 0, at: Date.now(),
   };
-  if (/timeout/i.test(g.last)) {                 // "Timeout #2 by GB at 03:12.": who called it (else: officials / TV)
-    const by = /by\s+([A-Z]{2,3})/.exec((sit.lastPlay && sit.lastPlay.text) || "");
-    g.timeout_by = by && by[1] === g.away ? "away" : by && by[1] === g.home ? "home" : "tv";
-  }
+  if (/timeout/i.test(g.last)) g.timeout_by = timeoutBy((sit.lastPlay && sit.lastPlay.text) || "", g.last, t);
   const has = String(sit.possession || "");     // who has the ball, and where it is (scores.situation)
   if (has && has === String(t.away.id || (t.away.team || {}).id)) g.poss = "away";
   if (has && has === String(t.home.id || (t.home.team || {}).id)) g.poss = "home";
   const where = (sit.possessionText || "").split(/\s+/).filter((part) => part);   // "DET 35": 35 yards from DET's goal line
   if (where.length === 2 && /^\d+$/.test(where[1])) {
-    if (where[0] === g.away) g.spot = Number(where[1]);
-    else if (where[0] === g.home) g.spot = 100 - Number(where[1]);
+    if (sideOf(where[0], g) === "away") g.spot = Number(where[1]);
+    else if (sideOf(where[0], g) === "home") g.spot = 100 - Number(where[1]);
   } else if (where.length === 1 && /^\d+$/.test(where[0])) {                    // midfield is written as just "50"
     g.spot = Number(where[0]);
   }
@@ -2062,15 +2144,30 @@ function flowHead(width, team) {
 const chains = new Map();
 
 function chainTarget(g, step) {
-  const words = g.down_text || "", first = /^1st/.test(words) || /& ?Goal/i.test(words);
+  // The line to gain is where the feed's own numbers put it: the ball's spot and the yards to go. It used to be
+  // kept from the start of a set and only moved on a new first down - so when a play did not count (a flag, NO PLAY,
+  // a replay overturned) and the feed went back to "2nd & 6" from the old spot, the yellow line stayed where the
+  // cancelled first down had put it (12/05, live). Now it follows the feed - but only when two looks in a row agree,
+  // so that a look where the spot and the distance do not yet belong together cannot make it jump (it never creeps).
+  const want = g.spot + g.distance * step;
   const c = chains.get(g.id);
-  if (!c || c.poss !== g.poss || (first && (c.words !== words || (g.spot - c.target) * step >= 0))) {
+  if (!c || c.poss !== g.poss) {
     if (chains.size > 80) chains.clear();      // (games long gone)
-    const target = g.spot + g.distance * step;
-    chains.set(g.id, { poss: g.poss, words: words, target: target });
-    return target;
+    chains.set(g.id, { poss: g.poss, target: want, pend: null, at: g.at });
+    return want;
   }
-  c.words = words;
+  if (c.at === g.at) return c.target;          // (drawn many times a second: one look counts once)
+  c.at = g.at;
+  if (Math.abs(want - c.target) >= 1) {
+    if (c.pend !== null && Math.abs(want - c.pend) < 1) {
+      c.target = want;
+      c.pend = null;
+    } else {
+      c.pend = want;
+    }
+  } else {
+    c.pend = null;
+  }
   return c.target;
 }
 
@@ -2103,7 +2200,10 @@ function field(els, p, g, phase, at) {
     const px = (yd) => Math.min(Math.max(4 + Math.round(yd * 63 / 100), 4), 67);
     if (target > 0 && target < 100) {
       els.push(bar(p + "fd", px(target), 14, 1, 2, "#FFD21AFF", 5));
-      if (from >= 0 && from <= 100) els.push(bar(p + "fc", px(from), 14, 1, 2, "#FFD21AFF", 5));
+      // the back pole only where it is not in front of the ball: after a sack or a flag the ball can stand yards
+      // behind it (2nd & 18), and then both poles ahead of the ball read as wrong (12/05, live) - the ball
+      // itself marks the scrimmage line then, the one pole left the line to gain
+      if (from >= 0 && from <= 100 && (from - g.spot) * step <= 0) els.push(bar(p + "fc", px(from), 14, 1, 2, "#FFD21AFF", 5));
     }
   }
   els.push(bar(p + "b", Math.min(Math.max(bx, 4), 67), 14, 1, 1, "#FF7A1AFF", 6));    // the ball: one orange dot, just above the grass
@@ -2280,6 +2380,39 @@ function gameEls(g, p, phase, at) {
   timeouts(els, p, g);
   field(els, p, g, phase, at);
   return els;
+}
+
+/** Who called the timeout of the feed's last play: "away", "home", or "tv" (the officials', the broadcast's).
+ *  The feed writes it three ways (12/05: only the first was understood, so every college timeout and the Rams'
+ *  showed as a grey "TV"): NFL "Timeout #2 by GB at 03:12." - but in the play's own letters, which are not always
+ *  the scoreboard's (the Rams are "LA" there, "LAR" here); college "Timeout Indiana, clock 05:06." / "Timeout North
+ *  Texas, clock 00:22" - the school's name; "Official Timeout at 13:05." - nobody's. */
+const PLAY_ABBR = { LA: "LAR", LAR: "LA", WAS: "WSH", WSH: "WAS", JAC: "JAX", JAX: "JAC", ARZ: "ARI", BLT: "BAL", CLV: "CLE", HST: "HOU" };
+/** Which side a team's letters in the feed's own words mean: the play texts do not always use the scoreboard's
+ *  letters (NFL: the Rams are "LA" there, "LAR" here; college: "UCL" for UCLA). null when neither. (12/05: a Rams
+ *  home kick-off flew the wrong way, a flag on "LA" went to the side with the ball.) */
+function sideOf(abbr, g) {
+  const a = String(abbr || "").toUpperCase();
+  if (!a) return null;
+  if (a === g.away || PLAY_ABBR[a] === g.away) return "away";
+  if (a === g.home || PLAY_ABBR[a] === g.home) return "home";
+  const inA = String(g.away || "").indexOf(a) === 0, inH = String(g.home || "").indexOf(a) === 0;
+  return a.length >= 2 && inA !== inH ? (inA ? "away" : "home") : null;
+}
+
+function timeoutBy(text, type, t) {
+  if (/official|tv|media|injury/i.test(type + " " + text) && !/ by [A-Z]/.test(text)) return "tv";
+  const m = /timeout(?:\s*#\d+)?\s+(?:by\s+)?(.+?)(?:,|\s+at\s+\d|\.\s|\.$|$)/i.exec(String(text).trim());
+  if (!m) return "tv";
+  const said = m[1].trim().toUpperCase();
+  const sides = [["away", t.away], ["home", t.home]];
+  for (let i = 0; i < 2; i++) {
+    const team = (sides[i][1] && sides[i][1].team) || {};
+    const names = [team.abbreviation, team.location, team.shortDisplayName, team.displayName, team.name, team.nickname]
+      .filter((n) => n).map((n) => String(n).toUpperCase());
+    if (names.indexOf(said) !== -1 || names.indexOf(PLAY_ABBR[said]) !== -1) return sides[i][0];
+  }
+  return "tv";
 }
 
 function timeoutLeft(g) {
@@ -2530,11 +2663,12 @@ async function playSign(s) {
   busy = true;
   try {
     let team = s.team, rounds = 2;               // a team's sign runs twice: the word, who it was, and both again
-    if (!team) {                                 // FINAL, OVERTIME, KICKOFF: nobody's - a whole picture, no plate
+    const kicked = s.kind === "kick" || s.kind === "punt";
+    if (!team) {                                 // FINAL, OVERTIME, KICKOFF, PUNT, the breaks: nobody's - a whole picture
       await post([run1("zz_s9", "sign_" + s.kind)]);
       ids.push("zz_s9");
-      await sleep(D.sign[s.kind] + (s.kind === "kick" ? 300 : 1300));
-      team = s.kind === "kick" && s.who ? s.who.team : null;      // after a kick-off: who has the ball, and where
+      await sleep(D.sign[s.kind] + (kicked ? 300 : 1300));
+      team = kicked && s.who ? s.who.team : null;      // after a kick-off or a punt: who has the ball, and where
       rounds = 1;
       if (team && s.who.kick) {
         // The kick over the whole field: the ball flies from where it was kicked to where it comes down, is carried
@@ -2746,7 +2880,7 @@ async function scoresPage(ms, p, enter, solo) {
           // The knob stands on LOADING: nothing moves the screen but a game that arrives - it comes in at once -
           // the last game of the week (the page is gone: back to the game the app stays on), or a turn (on round
           // the games that are in).
-          hits.wait = null;
+          hits.wait = hits.brk = null;
           ctl.ok = ctl.start = false;
           const on = allGames().filter(isOn).sort(byStart);
           let come = null;
@@ -2823,6 +2957,19 @@ async function scoresPage(ms, p, enter, solo) {
             if (due && game && s.id === game.id && (!tour || s.rank >= RANK.ot) && t0 - s.at < 30000) {
               signAt = t0;
               await show(lift(gameEls(game, pp), pp, z));    // the new score is there when the sign has gone
+              drawn = game;
+              await playSign(s);
+              ctl.turn = 0;
+              ctl.ok = ctl.start = false;
+              continue;
+            }
+          }
+          if (hits.brk) {                        // a break: whenever nothing else waits, while the game is in it
+            const s = hits.brk;
+            hits.brk = null;
+            if (game && s.id === game.id && (inBreak(game) || t0 - s.at < 30000)) {
+              signAt = t0;
+              await show(lift(gameEls(game, pp), pp, z));
               drawn = game;
               await playSign(s);
               ctl.turn = 0;
