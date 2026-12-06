@@ -94,8 +94,9 @@ export function cardEls(q, pp, nod, now) {
     // as it comes: the line must not flash up in between)
     const a = Math.max(LX + v, x - X0), b = Math.min(LX + COLS, x - X0 + halves[n].w);
     if (a < b) {
-      els.push({ id: pp + "m" + n, type: "xpmbitmap", x: X0 + a, y: 8, align: "top_left", timeout: STILL,
-        data: coverOf(kind, n, a - (x - X0), b - (x - X0)), z_index: z + 2, _on: "R", _box: true });
+      const data = coverOf(kind, n, a - (x - X0), b - (x - X0));
+      els.push({ id: coverId(pp, n, X0 + a, data), type: "xpmbitmap", x: X0 + a, y: 8, align: "top_left", timeout: STILL,
+        data: data, z_index: z + 2, _on: "R", _box: true });
     }
     x += halves[n].w;
   }
@@ -360,11 +361,11 @@ function tickStep(now) {
   return k;
 }
 
-function hexMix(a, b, f) {             // "#RRGGBB.." toward "#RRGGBB.." by f (0 ... 1) -> "#RRGGBB"
+function hexMix(a, b, f) {             // "#RRGGBB.." toward "#RRGGBB.." by f (0 ... 1) -> "#RRGGBB" (upper case: the bar refuses a picture with a-f)
   let out = "#";
   for (let i = 1; i < 7; i += 2) {
     const v = Math.round(parseInt(a.slice(i, i + 2), 16) * (1 - f) + parseInt(b.slice(i, i + 2), 16) * f);
-    out += (v < 16 ? "0" : "") + v.toString(16);
+    out += (v < 16 ? "0" : "") + v.toString(16).toUpperCase();
   }
   return out;
 }
@@ -488,6 +489,16 @@ function halfId(pp, n, sk, x, at, data) {
   const on = live.get(want);
   if (on && (sk < 0 ? on.el.x !== x : on.el.x !== at || on.el.data !== data)) want = want === g ? G : g;
   return want;
+}
+
+/** The id for half n's cover of the line not drawn in yet (m / M). The bar blanks a picture on screen for a moment
+ *  when it is changed in place: a cover that shrinks goes up under the other id, over the one before, which refresh()
+ *  deletes after the request; one that is as it was keeps its id. */
+function coverId(pp, n, x, data) {
+  const m = pp + "m" + n, M = pp + "M" + n, on = live.get(m), On = live.get(M);
+  if (On && On.el.x === x && On.el.data === data) return M;
+  if (on && !(on.el.x === x && on.el.data === data)) return M;
+  return m;
 }
 
 /** Columns a ... of an XPM2 picture (one letter a pixel). */
