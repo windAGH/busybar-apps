@@ -8,7 +8,7 @@
 // (its API, clock, controls, drawing), then the app (what is kept, the rules, the tank and its fish, the pages of
 // writing, the shop), then the start. Everything that moves smoothly is an animation file in animations/.
 
-const D = {"app":"io.github.windagh.fish_tank","name":"Fish Tank","fish":[{"n":"GUPPY","r":0,"w":7,"h":5,"bw":17,"bh":12,"sp":3.4,"d":[0.05,0.5],"nw":17,"nh":15,"ny":1},{"n":"GOLDFISH","r":0,"w":9,"h":6,"bw":21,"bh":14,"sp":2.4,"d":[0.35,0.95],"nw":18,"nh":15,"ny":1},{"n":"TETRA","r":0,"w":7,"h":4,"bw":17,"bh":10,"sp":4.0,"d":[0.15,0.7],"nw":17,"nh":14,"ny":2},{"n":"MOLLY","r":0,"w":8,"h":6,"bw":19,"bh":14,"sp":2.8,"d":[0.25,0.85],"nw":16,"nh":15,"ny":1},{"n":"DANIO","r":0,"w":8,"h":4,"bw":20,"bh":10,"sp":4.2,"d":[0.0,0.45],"nw":20,"nh":14,"ny":2},{"n":"PLATY","r":0,"w":7,"h":5,"bw":17,"bh":12,"sp":3.0,"d":[0.4,0.95],"nw":17,"nh":15,"ny":1},{"n":"ANGELFISH","r":1,"w":8,"h":9,"bw":13,"bh":14,"sp":2.0,"d":[0.1,0.75],"nw":11,"nh":15,"ny":1},{"n":"BETTA","r":1,"w":11,"h":7,"bw":22,"bh":14,"sp":1.9,"d":[0.05,0.6],"nw":19,"nh":15,"ny":1},{"n":"PUFFER","r":1,"w":7,"h":6,"bw":17,"bh":14,"sp":1.7,"d":[0.5,1.0],"nw":14,"nh":15,"ny":1},{"n":"BLUE TANG","r":1,"w":9,"h":6,"bw":21,"bh":14,"sp":3.3,"d":[0.2,0.9],"nw":18,"nh":15,"ny":1},{"n":"SEAHORSE","r":2,"w":6,"h":9,"bw":10,"bh":14,"sp":1.0,"d":[0.45,1.0],"nw":0,"nh":0,"ny":0},{"n":"GOLDEN KOI","r":2,"w":12,"h":5,"bw":23,"bh":10,"sp":2.5,"d":[0.3,0.95],"nw":21,"nh":14,"ny":2}],"shade":{"a":[189,138,89,43,0],"b":[117,79,48,23,0],"ink":"#000614"},"ms":{"turn":833,"die":1000,"gone":1000,"stroke":83.33333333333333,"strokes":12,"tank":12000,"nearStroke":125,"bubble":2350,"wash":350,"sold":4300,"open":[4250,4750,6050]},"plant":[57,3],"fishAt":[12.0,8.0],"page":["#072846FF","#010712FF"],"left":"! XPM2\n3 6 3 1\n. c none\na c #98EAF3\nb c #439BA5\n..a\n.aa\naaa\nbbb\n.bb\n..b","more":"! XPM2\n3 5 2 1\n. c none\na c #8C9098\na..\naa.\naaa\naa.\na..","pressk":["! XPM2\n5 5 3 1\n. c none\na c #3C4450\nb c #242930\naaaaa\n.aaa.\n..a..\n.....\nbbbbb","! XPM2\n5 5 3 1\n. c none\na c #767D88\nb c #474B52\naaaaa\n.aaa.\n..a..\n.....\nbbbbb","! XPM2\n5 5 3 1\n. c none\na c #B0B6C0\nb c #6A6D73\naaaaa\n.aaa.\n..a..\n.....\nbbbbb"],"turn":["! XPM2\n9 5 3 1\n. c none\na c #183E47\nb c #63868F\n..a...b..\n.aa...bb.\naaa...bbb\n.aa...bb.\n..a...b..","! XPM2\n9 5 3 1\n. c none\na c #30727C\nb c #7AB7C0\n..a...b..\n.aa...bb.\naaa...bbb\n.aa...bb.\n..a...b..","! XPM2\n9 5 3 1\n. c none\na c #48A6B1\nb c #90E8F2\n..a...b..\n.aa...bb.\naaa...bbb\n.aa...bb.\n..a...b.."],"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4,"#":5},"smallGap":1,"xl":{"0":7,"1":4,"2":7,"3":7,"4":7,"5":7,"6":7,"7":7,"8":7,"9":7},"bold":{"A":6,"B":6,"C":6,"D":6,"E":5,"F":5,"G":6,"H":6,"I":4,"J":5,"K":6,"L":5,"M":9,"N":7,"O":6,"P":6,"Q":6,"R":6,"S":6,"T":6,"U":6,"V":7,"W":10,"X":6,"Y":6,"Z":6,"0":6,"1":6,"2":6,"3":6,"4":6,"5":6,"6":6,"7":6,"8":6,"9":6,"+":6,"-":3," ":4,"'":1,".":2,"!":2},"normal":{"0":5,"1":5,"2":5,"3":5,"4":5,"5":5,"6":5,"7":5,"8":5,"9":5},"sd":{"w":[5,3,5,5,5,5,5,5,5,5],"r":[[14,27,27,27,27,27,14],[3,7,3,3,3,3,7],[14,27,3,6,12,24,31],[30,3,3,14,3,3,30],[3,7,11,19,31,3,3],[31,24,30,3,3,27,14],[14,24,24,30,27,27,14],[31,3,3,6,6,12,12],[14,27,27,14,27,27,14],[14,27,27,15,3,3,14]],"t":{"w":["#FFFFFF","#FFFCF7","#FFF7ED","#FFF2E1","#FFEDD5","#FFE8C8","#FFE2BA"],"d":["#6E6E70","#6D6C6C","#6C6A67","#6B6762","#6A645C","#696156","#685E50"],"g":["#FFECA0","#FDE492","#FADA7F","#F7CE6A","#F3C254","#F0B53C","#ECA824"],"l":["#96783A","#927437","#8C6E33","#85682E","#7F6229","#775B24","#70541E"]}},"cd":{"w":[7,5,7,7,7,7,7,7,7,7],"r":[[62,127,99,99,99,99,99,99,99,127,62],[6,14,30,6,6,6,6,6,6,31,31],[62,127,99,3,7,30,56,112,96,127,127],[62,127,99,3,30,30,3,3,99,127,62],[6,14,30,54,102,102,127,127,6,6,6],[127,127,96,96,126,127,3,3,99,127,62],[62,127,99,96,126,127,99,99,99,127,62],[127,127,3,6,6,12,12,24,24,24,24],[62,127,99,99,62,127,99,99,99,127,62],[62,127,99,99,99,127,63,3,99,127,62]],"t":["#FFF4DE","#FEF1D6","#FEECCB","#FDE6BF","#FCDFB0","#FBD8A1","#F9D191","#F8C980","#F7C16E","#F5B95B","#F4B048"]}};
+const D = {"app":"io.github.windagh.fish_tank","name":"Fish Tank","fish":[{"n":"GUPPY","r":0,"w":7,"h":5,"bw":17,"bh":12,"sp":3.4,"d":[0.05,0.5],"nw":17,"nh":15,"ny":1},{"n":"GOLDFISH","r":0,"w":9,"h":6,"bw":21,"bh":14,"sp":2.4,"d":[0.35,0.95],"nw":18,"nh":15,"ny":1},{"n":"TETRA","r":0,"w":7,"h":4,"bw":17,"bh":10,"sp":4.0,"d":[0.15,0.7],"nw":17,"nh":14,"ny":2},{"n":"MOLLY","r":0,"w":8,"h":6,"bw":19,"bh":14,"sp":2.8,"d":[0.25,0.85],"nw":16,"nh":15,"ny":1},{"n":"DANIO","r":0,"w":8,"h":4,"bw":20,"bh":10,"sp":4.2,"d":[0.0,0.45],"nw":20,"nh":14,"ny":2},{"n":"PLATY","r":0,"w":7,"h":5,"bw":17,"bh":12,"sp":3.0,"d":[0.4,0.95],"nw":17,"nh":15,"ny":1},{"n":"ANGELFISH","r":1,"w":8,"h":9,"bw":13,"bh":14,"sp":2.0,"d":[0.1,0.75],"nw":11,"nh":15,"ny":1},{"n":"BETTA","r":1,"w":11,"h":7,"bw":22,"bh":14,"sp":1.9,"d":[0.05,0.6],"nw":19,"nh":15,"ny":1},{"n":"PUFFER","r":1,"w":7,"h":6,"bw":17,"bh":14,"sp":1.7,"d":[0.5,1.0],"nw":14,"nh":15,"ny":1},{"n":"BLUE TANG","r":1,"w":9,"h":6,"bw":21,"bh":14,"sp":3.3,"d":[0.2,0.9],"nw":18,"nh":15,"ny":1},{"n":"SEAHORSE","r":2,"w":6,"h":9,"bw":10,"bh":14,"sp":1.0,"d":[0.45,1.0],"nw":0,"nh":0,"ny":0},{"n":"GOLDEN KOI","r":2,"w":12,"h":5,"bw":23,"bh":10,"sp":2.5,"d":[0.3,0.95],"nw":21,"nh":14,"ny":2}],"shade":{"a":[189,138,89,43,0],"b":[117,79,48,23,0],"ink":"#000614"},"ms":{"turn":833,"die":1000,"gone":1000,"stroke":83.33333333333333,"strokes":12,"tank":12000,"nearStroke":125,"bubble":2350,"wash":350,"sold":4300,"open":[4250,4750,6050],"swimOff":1917},"plant":[57,3],"fishAt":[12.0,8.0],"page":["#072846FF","#010712FF"],"left":"! XPM2\n3 6 3 1\n. c none\na c #98EAF3\nb c #439BA5\n..a\n.aa\naaa\nbbb\n.bb\n..b","more":"! XPM2\n3 5 2 1\n. c none\na c #8C9098\na..\naa.\naaa\naa.\na..","pressk":["! XPM2\n5 5 3 1\n. c none\na c #3C4450\nb c #242930\naaaaa\n.aaa.\n..a..\n.....\nbbbbb","! XPM2\n5 5 3 1\n. c none\na c #767D88\nb c #474B52\naaaaa\n.aaa.\n..a..\n.....\nbbbbb","! XPM2\n5 5 3 1\n. c none\na c #B0B6C0\nb c #6A6D73\naaaaa\n.aaa.\n..a..\n.....\nbbbbb"],"turn":["! XPM2\n9 5 3 1\n. c none\na c #183E47\nb c #63868F\n..a...b..\n.aa...bb.\naaa...bbb\n.aa...bb.\n..a...b..","! XPM2\n9 5 3 1\n. c none\na c #30727C\nb c #7AB7C0\n..a...b..\n.aa...bb.\naaa...bbb\n.aa...bb.\n..a...b..","! XPM2\n9 5 3 1\n. c none\na c #48A6B1\nb c #90E8F2\n..a...b..\n.aa...bb.\naaa...bbb\n.aa...bb.\n..a...b.."],"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4,"#":5},"smallGap":1,"xl":{"0":7,"1":4,"2":7,"3":7,"4":7,"5":7,"6":7,"7":7,"8":7,"9":7},"bold":{"A":6,"B":6,"C":6,"D":6,"E":5,"F":5,"G":6,"H":6,"I":4,"J":5,"K":6,"L":5,"M":9,"N":7,"O":6,"P":6,"Q":6,"R":6,"S":6,"T":6,"U":6,"V":7,"W":10,"X":6,"Y":6,"Z":6,"0":6,"1":6,"2":6,"3":6,"4":6,"5":6,"6":6,"7":6,"8":6,"9":6,"+":6,"-":3," ":4,"'":1,".":2,"!":2},"normal":{"0":5,"1":5,"2":5,"3":5,"4":5,"5":5,"6":5,"7":5,"8":5,"9":5},"sd":{"w":[5,3,5,5,5,5,5,5,5,5],"r":[[14,27,27,27,27,27,14],[3,7,3,3,3,3,7],[14,27,3,6,12,24,31],[30,3,3,14,3,3,30],[3,7,11,19,31,3,3],[31,24,30,3,3,27,14],[14,24,24,30,27,27,14],[31,3,3,6,6,12,12],[14,27,27,14,27,27,14],[14,27,27,15,3,3,14]],"t":{"w":["#FFFFFF","#FFFCF7","#FFF7ED","#FFF2E1","#FFEDD5","#FFE8C8","#FFE2BA"],"d":["#6E6E70","#6D6C6C","#6C6A67","#6B6762","#6A645C","#696156","#685E50"],"g":["#FFECA0","#FDE492","#FADA7F","#F7CE6A","#F3C254","#F0B53C","#ECA824"],"l":["#96783A","#927437","#8C6E33","#85682E","#7F6229","#775B24","#70541E"]}},"cd":{"w":[7,5,7,7,7,7,7,7,7,7],"r":[[62,127,99,99,99,99,99,99,99,127,62],[6,14,30,6,6,6,6,6,6,31,31],[62,127,99,3,7,30,56,112,96,127,127],[62,127,99,3,30,30,3,3,99,127,62],[6,14,30,54,102,102,127,127,6,6,6],[127,127,96,96,126,127,3,3,99,127,62],[62,127,99,96,126,127,99,99,99,127,62],[127,127,3,6,6,12,12,24,24,24,24],[62,127,99,99,62,127,99,99,99,127,62],[62,127,99,99,99,127,63,3,99,127,62]],"t":["#FFF4DE","#FEF1D6","#FEECCB","#FDE6BF","#FCDFB0","#FBD8A1","#F9D191","#F8C980","#F7C16E","#F5B95B","#F4B048"]}};
 // ===== core.js =====
 const APP = D.app;
 const API = "http://localhost/api/";
@@ -664,6 +664,7 @@ seenAt = Date.now();
 }
 async function startOver() {
 await unpark();                   // (switched in the shop: the next capsule's films go - the guide that follows can take minutes)
+await unparkAway();
 clearAll();
 await save();
 await card("STARTING OVER", "NEW TANK", AQUA, 1500);
@@ -1434,6 +1435,13 @@ const sp = D.fish[i];
 return tag([deep(), film("ha" + sp.r, "halo_" + sp.r, 0, 0, 1, false), film("fi" + i, "f" + i + "_big", Math.round(D.fishAt[0] - sp.bw / 2), Math.round(D.fishAt[1] - sp.bh / 2), 2),
 small("nm", sp.n, 27, 0, WHITE), small("ra", RARE_WORD[sp.r], 27, 7, RARE[sp.r])], "r");
 }
+function releaseEls(i, swim, glow) {
+const sp = D.fish[i], fx = Math.round(D.fishAt[0] - sp.bw / 2), fy = Math.round(D.fishAt[1] - sp.bh / 2);
+const ha = film("ha" + sp.r, "halo_" + sp.r, glow > 0 ? 0 : OFF, 0, 1, false);
+if (glow > 0 && glow < 100) ha.opacity = glow;
+return tag([deep(), ha, film("fi" + i, "f" + i + "_big", fx + (swim ? OFF : 0), fy, 2), film("aw" + i, "f" + i + "_away", swim ? 0 : OFF, 0, 3, false),
+small("nm", sp.n, 27, 0, WHITE), small("rl", "RELEASED", 27, 7, GREY)], "l");
+}
 const PAGES = 5;
 function guideEls(page) {
 const at = (n) => (n === page ? 0 : OFF), mids = (word, font) => mid(word, 35.5, font), right = (word) => 56 - smallWidth(word);
@@ -1644,9 +1652,13 @@ await post([over("zz_cp", "open_" + D.fish[f].r, TOP_Z, OFF, PARK_LIFE)].concat(
 parked = { fish: f, at: at, ids: ["zz_cp"].concat(els.map((el) => el.id)) };
 }
 async function unpark() {
-if (!parked) return;
-const ids = parked.ids.filter((id) => !live.has(id)), old = Date.now() - parked.at;   // (what a page has taken over is that page's)
+const p = parked;
 parked = null;
+await unparkThese(p);
+}
+async function unparkThese(p) {
+if (!p) return;
+const ids = p.ids.filter((id) => !live.has(id)), old = Date.now() - p.at;            // (what a page has taken over is that page's)
 if (ids.length && old < PARK_LIFE * 1000 - 3000) await wipe(ids);
 }
 async function openCapsule() {
@@ -1686,6 +1698,7 @@ if (resetWanted()) return startOver();
 }
 if (Date.now() - washAt > 90000) await parkWash();   // (said again before the bar forgets them)
 if (parked && mode !== "menu" && mode !== "full") await unpark();     // the shop was left without a draw
+if (parkedAway && mode !== "keep") await unparkAway();             // the fish was kept
 if (mode === "tank") return tank();
 if (mode === "menu") return menu();
 if (mode === "full") {                              // eight fish or more: one would die every night
@@ -1705,6 +1718,7 @@ return;
 if (mode === "keep") {
 const sp = D.fish[got];
 await draw("keep", choiceEls("k", sp.n, RARE[sp.r], "KEEP", "RELEASE", pick));
+await parkAway();                                   // (the films of a release, off-screen: see release)
 await nap(5000);
 const k = keys();
 if (k.turn) {
@@ -1722,11 +1736,45 @@ mode = "tank";
 } else if (k.ok || k.start) {
 delete st.pend;
 save();
-await card(sp.n, "RELEASED", GREY, 1500);
+await release(got);
 wentBack = true;
 mode = "menu";
 }
 }
+}
+let parkedAway = null;              // { fish, at, ids }
+async function parkAway() {
+const at = Date.now();
+if (parkedAway && parkedAway.fish === got && at - parkedAway.at < PARK_AGAIN) return;
+if (parkedAway && parkedAway.fish !== got) await unparkAway();
+const els = raise(releaseEls(got, false, 100)).filter((el) => /^l_(ha|fi|aw)/.test(el.id));
+for (let i = 0; i < els.length; i++) {
+if (els[i].x < OFF - 80) els[i].x += OFF;
+els[i].timeout = PARK_LIFE;
+}
+await post(els.map((el) => wire(el)));
+parkedAway = { fish: got, at: at, ids: els.map((el) => el.id) };
+}
+async function unparkAway() {
+const p = parkedAway;
+parkedAway = null;
+await unparkThese(p);
+}
+async function release(i) {
+if (!parkedAway || parkedAway.fish !== i) await parkAway();      // (not to be expected: the question made them)
+await draw("release", releaseEls(i, false, 100));                 // its page, behind the water: the films only move in
+parkedAway = null;                                                // (they are the page's now)
+await sleep(600);                                                 // it swims on the spot in its light a moment
+const t0 = Date.now(), next = raise(releaseEls(i, true, 100));
+const swap = ["l_aw" + i, "l_fi" + i].map((id) => next.filter((el) => el.id === id)[0]);
+await post(swap.map((el) => wire(el)));                           // it turns and swims off: its film comes in, then the fish goes
+for (let k = 0; k < swap.length; k++) live.set(swap[k].id, { s: wire(swap[k]), t: Date.now(), el: swap[k] });
+for (const glow of [80, 60, 42, 26, 12, 0]) {                     // and its light fades out
+await sleep(120);
+await sync(raise(releaseEls(i, true, glow)));
+}
+await sleep(t0 + D.ms.swimOff + 300 - Date.now());                   // (the film ends on empty water; the words stay a little)
+keys();                                                           // (what was pressed meanwhile does not count)
 }
 function awayLine(ms) {
 const h = Math.floor(ms / HOUR), d = Math.floor(h / 24);
