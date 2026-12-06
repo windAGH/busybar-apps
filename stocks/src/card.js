@@ -72,9 +72,23 @@ export function cardEls(q, pp, nod, now) {
   const els = [still(bar(pp + "k", 0, 0, X0, 16, "#000000FF", z))];
   els[0]._plate = "L";                           // what lies on it: the name and the price
   const rows = q.views[ui.span].has ? q.views[ui.span].rows : null, v = rows ? drawnTo(now) : COLS;
+  const sk = sweep && sweep.sym === q.sym ? sweepStep(now) : -1;
+  const cut = sk < 0 ? X0 : 71 - Math.round((71 - X0) * SWEEP_F[sk]);    // the new box from this column on
+  if (sk >= 0) {                                 // the old box, without its writing, under the new one
+    for (let n = 0; n < sweep.old.length; n++) {
+      els.push({ id: pp + "o" + n, type: "xpmbitmap", x: sweep.old[n].x, y: 0, align: "top_left", timeout: STILL,
+        data: sweep.old[n].data, z_index: z, _box: true });
+    }
+  }
   let x = X0;
   for (let n = 0; n < box.length; n++) {
-    els.push({ id: pp + "g" + n, type: "xpmbitmap", x: x, y: 0, align: "top_left", timeout: STILL, data: box[n],
+    if (cut >= x + halves[n].w) {                // (not come in yet)
+      x += halves[n].w;
+      continue;
+    }
+    const at = Math.max(x, cut), data = cut > x ? cropXpm(box[n], cut - x) : box[n];
+    els.push({ id: halfId(pp, n, sk, x, at, data), type: "xpmbitmap", x: at, y: 0, align: "top_left", timeout: STILL,
+      data: data,
       z_index: z + 1, _plate: "R", _box: true });          // what lies on it: the percentage and the arrow
     // the part of the line not drawn in yet, covered right after its half (the bar shows each element of a request
     // as it comes: the line must not flash up in between)
@@ -84,6 +98,19 @@ export function cardEls(q, pp, nod, now) {
         data: coverOf(kind, n, a - (x - X0), b - (x - X0)), z_index: z + 2, _on: "R", _box: true });
     }
     x += halves[n].w;
+  }
+  if (sk >= 0) {                                 // the seam: the new colour's first column, lit
+    let at = X0;
+    for (let n = 0; n < box.length; n++) {
+      if (cut < at + halves[n].w) {
+        const plate = xpmAt(box[n], cut - at, 4) || "#000000", light = hexMix(D.style[kind].line, "#FFFFFF", 0.55);
+        els.push(still(bar(pp + "j", cut, 1, 1, 14, hexMix(plate, light, 0.6) + "FF", z + 2)),
+          still(bar(pp + "i", Math.min(71, cut + 1), 1, 1, 14, hexMix(plate, light, 0.22) + "FF", z + 2)));
+        els[els.length - 2]._on = els[els.length - 1]._on = "R";
+        break;
+      }
+      at += halves[n].w;
+    }
   }
   const left = els.length;
   // While OK holds the ticker, the two bars of mark() stand in columns 0 and 2: the name moves right, clear of them.
@@ -146,7 +173,8 @@ export function lookOf(q) {
 
 /** What a card says besides: when only this changes, the elements that differ are sent. */
 export function stampOf(q, now) {
-  return q.ver + (cfg.redUp ? "r" : "g") + (ctl.held ? "h" : "") + topRight(q, now) + (tick && tick.sym === q.sym ? "t" + tickStep(now) : "");
+  return q.ver + (cfg.redUp ? "r" : "g") + (ctl.held ? "h" : "") + topRight(q, now) + (tick && tick.sym === q.sym ? "t" + tickStep(now) : "") +
+    (sweep && sweep.sym === q.sym ? "s" + sweepStep(now) : "");
 }
 
 // ---------- the card on screen ----------
@@ -282,13 +310,14 @@ function clearCols(parts, cells) {
   return out;
 }
 
-let shownAs = null, shownAt = 0;    // the price on screen as text (priceParts) and as a number
+let shownAs = null, shownAt = 0;
 
 /** A ticker comes on screen: its price as it is put up is the one later ticks are measured from (and does not glow). */
 export function watchFrom(q) {
   const parts = q.has ? priceParts(q.price, q.hint) : null;
   // (the same ticker staying on - the only one, its time over - keeps a glow that is under way)
   if (!(tick && tick.sym === q.sym && parts && shownAs && parts.join("|") === shownAs.join("|"))) tick = null;
+  if (!tick) sweep = null;
   shownAs = parts;
   shownAt = q.price;
 }
@@ -297,10 +326,12 @@ export function watchFrom(q) {
  *  exchanged), a market that trades now, numbers that are fresh - the changed characters start to glow. */
 export function watch(q, now, same) {
   const parts = q.has ? priceParts(q.price, q.hint) : null;
+  const live = parts && shownAs && q.price !== shownAt && same && !staleOf(q) && (q.open || (q.ext && ui.span === 0));
+  if (live) movedAt = now;                       // (a live move, its digits changed or not: see sweepFrom())
   if (parts && shownAs && parts.join("|") !== shownAs.join("|")) {
     // another price on screen: it glows, or - not a live tick (a new span, old numbers, the same number written
     // another way) - a glow under way ends with it, its digits being those of the price before
-    if (q.price !== shownAt && same && !staleOf(q) && (q.open || (q.ext && ui.span === 0))) {
+    if (live) {
       const up = q.price > shownAt;
       const cells = changedCells(shownAs, parts);
       tick = { sym: q.sym, at: now, ink: D.style[up !== cfg.redUp ? "up" : "down"].line, cells: cells, clear: clearCols(parts, cells) };
@@ -372,11 +403,110 @@ function tickEls(pp, k) {
     }
     rows.push(row);
   }
-  const els = [{ id: pp + "w", type: "xpmbitmap", x: x0, y: y0, align: "top_left", timeout: STILL, z_index: z + 4,
-    data: "! XPM2\n" + (x1 - x0 + 1) + " " + rows.length + " 4 1\n. c none\na c " + inks[0] + "\nb c " + inks[1] + "\nc c " + inks[2] + "\n" + rows.join("\n") }];
+  const data = "! XPM2\n" + (x1 - x0 + 1) + " " + rows.length + " 4 1\n. c none\na c " + inks[0] + "\nb c " + inks[1] + "\nc c " + inks[2] + "\n" + rows.join("\n");
+  // (the bar blanks a picture on screen for a moment when it is changed in place: each step's patch goes up under the
+  // other id, w / W, over the one before, which refresh() deletes after the request; one that is as it was stays)
+  let id = pp + "w";
+  const was = live.get(id), other = live.get(pp + "W");
+  if (other && other.el.data === data && other.el.x === x0 && other.el.y === y0) id = pp + "W";
+  else if (was && !(was.el.data === data && was.el.x === x0 && was.el.y === y0)) id = pp + "W";
+  const els = [{ id: id, type: "xpmbitmap", x: x0, y: y0, align: "top_left", timeout: STILL, z_index: z + 4, data: data }];
   const ink = hexMix("#FFFFFF", tick.ink, Math.min(1, 1.5 * level)) + "FF";
   for (let i = 0; i < cells.length; i++) {
     els.push(still(text(pp + "v" + i, cells[i][0], cells[i][1], cells[i][2], cells[i][3], ink, "top_left", z + 6)));
   }
   return els;
+}
+
+let movedAt = 0;                    // when the price on screen last moved in a live tick    // the price on screen as text (priceParts) and as a number
+
+// ---------- a live tick that crosses the close before: the new colour runs through the box ----------
+// When a tick turns a rise into a fall (or back) the box changes colour. Instead of the whole card at once, the new
+// box comes in from the price point (its right end) to the left in a few steps, a light seam where the two colours
+// meet, while the changed digits glow as on any tick. The old box stays as a picture under it (a copy of its two
+// halves in the new card's band, without the writing that lay on it: the new percentage and arrow are there at
+// once), the new halves are sent cut to what has come in so far, and at the end whole; the copy and the seam go.
+// Only for a live tick (the price moved, the market trades, the numbers are fresh); a new span, a new ticker, old numbers, a closed market: one step.
+const SWEEP_AT = [0, 110, 230, 340], SWEEP_F = [0.22, 0.5, 0.76, 0.93], SWEEP_MS = 450;
+let sweep = null;                   // { sym, at, old: [{ x, data }, ...] } while the new colour comes in
+
+/** Look `b` is look `a` with the other colour of the change (a rise turned into a fall or back), nothing else. */
+export function crossOf(a, b) {
+  const pairs = [["up", "down"], ["extu", "extd"]];
+  for (let i = 0; i < pairs.length; i++) {
+    for (let j = 0; j < 2; j++) {
+      const f = pairs[i][j], t = pairs[i][1 - j];
+      if (a.slice(0, f.length) === f && b.slice(0, t.length) === t && a.slice(f.length) === b.slice(t.length)) return true;
+    }
+  }
+  return false;
+}
+
+/** Called as the card changes its look: a live tick that crossed (`cross`, the glow started now) starts the sweep,
+ *  with the box on screen as the old picture; anything else ends a sweep under way. */
+export function sweepFrom(cross, q, now) {
+  sweep = null;
+  if (!cross || movedAt !== now || drawIn) return;
+  const old = [];
+  for (let n = 0; n < 2; n++) {
+    const rec = live.get("ab"[flip] + "g" + n) || live.get("ab"[flip] + "G" + n);
+    if (!rec || rec.el.x < X0) return;
+    old.push({ x: rec.el.x, data: rec.el.data });
+  }
+  if (old[0].x !== X0) return;                   // (the box on screen is itself a sweep: no copy of it)
+  sweep = { sym: q.sym, at: now, old: old };
+}
+
+/** Which step of the sweep it is now (-1: over, or none). */
+export function sweepStep(now) {
+  if (!sweep) return -1;
+  const t = now - sweep.at;
+  if (t >= SWEEP_MS) return -1;
+  let k = 0;
+  while (k + 1 < SWEEP_AT.length && SWEEP_AT[k + 1] <= t) k++;
+  return k;
+}
+
+/** How long dwell() may rest before the sweep's next step (or its end) is due. */
+export function sweepWait(now) {
+  const k = sweepStep(now);
+  if (k < 0) return 200;
+  return (k + 1 >= SWEEP_AT.length ? SWEEP_MS : SWEEP_AT[k + 1]) - (now - sweep.at) + 5;
+}
+
+/** The id of half n of the box. The bar blanks a picture on screen for a moment when it is changed in place, so
+ *  in a sweep each new cut of a half goes up under its other id (g / G), over the one before, which is deleted after
+ *  the request (refresh()); they take turns so that the sweep ends on "g". Out of a sweep the half keeps its id - but
+ *  the whole half after a cut one (a sweep ending, or cut short by a step left out) takes the other one too. */
+function halfId(pp, n, sk, x, at, data) {
+  const g = pp + "g" + n, G = pp + "G" + n;
+  for (const id of [g, G]) {                     // (already up as it is to be: it stays)
+    const on = live.get(id);
+    if (on && on.el.x === at && on.el.data === data) return id;
+  }
+  let want = sk < 0 ? (live.get(G) && !live.get(g) ? G : g) : (SWEEP_AT.length - sk) % 2 ? G : g;
+  const on = live.get(want);
+  if (on && (sk < 0 ? on.el.x !== x : on.el.x !== at || on.el.data !== data)) want = want === g ? G : g;
+  return want;
+}
+
+/** Columns a ... of an XPM2 picture (one letter a pixel). */
+function cropXpm(data, a) {
+  const lines = data.split("\n"), head = lines[1].split(" "), w = +head[0], h = +head[1], count = +head[2];
+  const out = [lines[0], (w - a) + " " + h + " " + count + " 1"];
+  for (let i = 2; i < 2 + count; i++) out.push(lines[i]);
+  for (let i = 2 + count; i < 2 + count + h; i++) out.push(lines[i].slice(a));
+  return out.join("\n");
+}
+
+/** The colour of pixel (col, row) of an XPM2 picture, as "#RRGGBB" ("" where it has none). */
+function xpmAt(data, col, row) {
+  const lines = data.split("\n"), count = +lines[1].split(" ")[2], ch = lines[2 + count + row].charAt(col);
+  for (let i = 2; i < 2 + count; i++) {
+    if (lines[i].charAt(0) === ch) {
+      const m = /#[0-9A-Fa-f]{6}/.exec(lines[i]);
+      return m ? m[0] : "";
+    }
+  }
+  return "";
 }

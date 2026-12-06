@@ -8,7 +8,8 @@
 //   Back     ends the app
 
 import {
-  arrow, arrowAt, cardEls, drawIn, drawOn, flip, lookOf, put, refresh, stampOf, tickWait, watch, watchFrom,
+  arrow, arrowAt, cardEls, crossOf, drawIn, drawOn, flip, lookOf, put, refresh, stampOf, sweepFrom, sweepStep,
+  sweepWait, tickWait, watch, watchFrom,
 } from "./card.js";
 import { cfg, SPANS, ui } from "./quotes.js";
 import { show } from "./draw.js";
@@ -43,7 +44,9 @@ export async function dwell(q, sym) {
   while (!run.stopped) {                                   // takes away the bars of "staying")
     takeKeys();
     const now = Date.now();
-    watch(q, now, lookOf(q) === look);                     // the price on screen has moved: its changed digits glow
+    const looks = lookOf(q), cross = looks !== look && crossOf(look, looks) && sweepStep(now) < 0;
+    watch(q, now, looks === look || cross);                // the price on screen has moved: its changed digits glow
+    //                                                        (also when it crossed the close before: see sweepFrom())
     if (wasHeld && !ctl.held) until = now + cfg.pace;      // let go: it stays its full time once more
     wasHeld = ctl.held;
     if (ctl.turn !== 0 || ui.symbols.indexOf(sym) === -1 || (!ctl.held && now >= until)) return;
@@ -51,7 +54,8 @@ export async function dwell(q, sym) {
     const pp = "ab"[flip];
     const ar = arrowAt(q, now);
     const nod = ar && !ar.still && (now - t0) % BEAT >= BEAT - NOD ? 1 : 0;
-    if (lookOf(q) !== look) {                              // another box altogether: exchanged in one step
+    if (lookOf(q) !== look) {                              // another box altogether: exchanged in one step (or, a live
+      sweepFrom(cross, q, now);                            // tick that crossed the close before, coming in from the right)
       look = lookOf(q);
       drawn = "";
       out = 0;
@@ -77,7 +81,7 @@ export async function dwell(q, sym) {
     if (!ctl.held) wait = Math.min(wait, until - after);
     if (after < ui.nameUntil) wait = Math.min(wait, ui.nameUntil - after + 5);
     if (drawIn) wait = Math.min(wait, 60);
-    wait = Math.min(wait, tickWait(after));                // the glow's next step (or its end)
+    wait = Math.min(wait, tickWait(after), sweepWait(after));      // the glow's and the sweep's next steps
     await nap(Math.max(10, wait));
   }
 }
