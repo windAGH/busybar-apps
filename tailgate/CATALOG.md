@@ -8,12 +8,12 @@ College football on your BUSY Bar. Your team's game and the AP Top 25, one at a 
 - **Big plays**: a sign in the team's colour for a touchdown, a field goal, a safety, a two-point play, an interception, a lost fumble, a sack, a stop on fourth down, a missed or blocked kick, then the player's number and name and what he did (1 YD RUSH). A gain of 20 yards or more gets a short card. Only for the game the app stays on.
 - **Every play**: for three seconds a word over the clock in the team's colour: Pass +12, Run -2, Pass Inc, Sack -8, Flag -15; the yards turn green for a first down.
 - **Red zone**: the last 20 yards of the field turn red when the ball comes near.
-- **Kick-off and punt**: the ball's flight, the return, who has the ball where. **Timeouts**: the team's or the officials'. **Breaks**: END OF Q1, HALFTIME, END OF Q3. **Overtime**: OT, 2OT ...
+- **Kick-off and punt**: the ball's flight, the return, who has the ball where. **Breaks**: END OF Q1, HALFTIME, END OF Q3. **Overtime**: OT, 2OT ...
 - **The hour before kick-off**: 0 - 0 and a countdown; the line along the bottom shrinks to the middle, orange for the last five minutes, red for the last one.
 - **Earlier**: the AP ranks (#3, when they fit), the day and the kick-off time. **Afterwards**: Final and the score, the loser dimmed.
 - Each school is a football helmet of our own drawing in its colours over its letters, or its letters alone in tall capitals.
 
-While a game is on, the app stays on one game: your team's if it is on, otherwise the first one. When no game is on, the finished games and the ones to come take turns, six seconds each.
+While a game is on, the app stays on one game: your team's if it is on, otherwise the first one. When no game is on, the finished games and those of the next seven days take turns, six seconds each.
 
 ## Controls
 

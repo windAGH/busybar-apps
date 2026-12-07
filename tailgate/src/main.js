@@ -65,6 +65,15 @@ const OFF = 300;                    // where elements wait off-screen
 const T = 20, STILL = 120;          // seconds an element lives without being sent again: moving parts, still parts
 const WHITE = "#FFFFFFFF", SOFT = "#FFFFFFB0", FAINT = "#FFFFFF66";
 const DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+/** What a game to come is shown under: Today, the weekday, or (12/07: a week and more ahead, where the weekday would be
+ *  today's) the date, 12/14. lt, today: local times as local() gives them. */
+function dayLabel(lt, today) {
+  const a = Date.UTC(lt.getUTCFullYear(), lt.getUTCMonth(), lt.getUTCDate());
+  const b = Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate());
+  const ahead = Math.round((a - b) / 86400000);
+  if (ahead === 0) return "Today";
+  return ahead >= 7 ? lt.getUTCMonth() + 1 + "/" + lt.getUTCDate() : DAYS[lt.getUTCDay()];
+}
 const MONTHS = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
 
 let stopped = false;
@@ -831,6 +840,10 @@ const STALE_MS = 150000;            // a live game's numbers older than this are
 callWait = 7000;
 netWait = 15000;
 let gameIds = [];
+// 12/07: the games still to come are those of the next seven days, not only the rest of the feed's week: the list is the
+// feed's week (weekN games) followed by the games of the next seven days that are not in it. Those come in last: they are
+// left out of the first round, and asked for only when no other game needs a look.
+let weekN = 0;
 // The first followed team's games of the week (ids; none: it does not play) - null while that is not known yet -
 // and the team they were asked for. Asked for by the team's name (0.2 KB), right after the week's list.
 let mineIds = null, mineFor = "";
@@ -889,7 +902,7 @@ function keepWeek() {
   const st = {};
   for (let i = 0; i < gameIds.length; i++) if (lastKnown[gameIds[i]]) st[gameIds[i]] = lastKnown[gameIds[i]];
   lastDirty = false;
-  call("POST", "storage/write?path=/ext/data/week.json", JSON.stringify({ at: Date.now(), list: listAt, team: TEAMS[0], ids: gameIds,
+  call("POST", "storage/write?path=/ext/data/week.json", JSON.stringify({ at: Date.now(), list: listAt, team: TEAMS[0], ids: gameIds, wk: weekN,
     st: st }), "application/octet-stream");
 }
 
@@ -900,7 +913,7 @@ let roundUntil = 0;
 function allSeen() {
   if (!roundUntil) return false;                 // which games there are is not known yet
   if (Date.now() > roundUntil) return true;
-  for (let i = 0; i < gameIds.length; i++) if (!games.get(gameIds[i])) return false;
+  for (let i = 0; i < weekN; i++) if (!games.get(gameIds[i])) return false;
   return true;
 }
 
@@ -912,7 +925,7 @@ function allSeen() {
 //   found being played, or else half-way between those two; last the ones known to be over, and the ones for later.
 // Returns a number per place in the list, higher = sooner (all under 1e12).
 function firstLooks(now) {
-  const n = gameIds.length, live = [], out = [];
+  const n = weekN, live = [], out = [];
   let lo = -1, hi = n;
   for (let i = 0; i < n; i++) {
     const g = games.get(gameIds[i]), k = lastKnown[gameIds[i]];
@@ -945,14 +958,38 @@ function firstLooks(now) {
 let listAt = 0;
 const ranked = {};                  // team number -> AP rank, from the last poll read
 
+/** The feed's day ("20261207") for a time: the US day, which turns over at 10:00 UTC. */
+function usDay(ms) {
+  const d = new Date(ms - 36000000);
+  return "" + d.getUTCFullYear() + pad2(d.getUTCMonth() + 1) + pad2(d.getUTCDate());
+}
+
+/** "&dates=" for today and the next seven days. */
+function aheadDates() {
+  const now = Date.now();
+  return "&dates=" + usDay(now) + "-" + usDay(now + 7 * 86400000);
+}
+
+/** Adds the game numbers of a list to `into` (each once). */
+async function addIds(into, path) {
+  const got = await getJsonAny(LIST_HOSTS, path);
+  const items = got.items || [];
+  for (let i = 0; i < items.length; i++) {
+    const m = /\/events\/(\d+)/.exec(items[i].$ref || "");
+    if (m && into.indexOf(m[1]) === -1) into.push(m[1]);
+  }
+}
+
 async function collegeIds() {
-  const week = [];
+  const week = [], ahead = [];
   for (const group of ["80", "81"]) {            // FBS, FCS
-    const got = await getJsonAny(LIST_HOSTS, LIST_PATH.replace("limit=40", "limit=200&groups=" + group));
-    const items = got.items || [];
-    for (let i = 0; i < items.length; i++) {
-      const m = /\/events\/(\d+)/.exec(items[i].$ref || "");
-      if (m && week.indexOf(m[1]) === -1) week.push(m[1]);
+    await addIds(week, LIST_PATH.replace("limit=40", "limit=200&groups=" + group));
+  }
+  for (const group of ["80", "81"]) {            // and the next seven days (without them: the week alone)
+    try {
+      await addIds(ahead, LIST_PATH.replace("limit=40", "limit=200&groups=" + group) + aheadDates());
+    } catch (err) {
+      report("ahead", err);
     }
   }
   const teams = [];
@@ -995,19 +1032,25 @@ async function collegeIds() {
     }
   }
   listAt = Date.now();
-  return week.filter((id) => want[id]);
+  const mineWeek = week.filter((id) => want[id]);
+  return { week: mineWeek, ahead: ahead.filter((id) => want[id] && mineWeek.indexOf(id) === -1) };
 }
 
 async function loadList() {
-  let ids = [];
+  let ids = [], ahead = [];
   try {
-    if (COLLEGE) ids = await collegeIds();
-    else {
-      const got = await getJsonAny(LIST_HOSTS, LIST_PATH);
-      const items = got.items || [];
-      for (let i = 0; i < items.length; i++) {
-        const m = /\/events\/(\d+)/.exec(items[i].$ref || "");
-        if (m) ids.push(m[1]);
+    if (COLLEGE) {
+      const got = await collegeIds();
+      ids = got.week;
+      ahead = got.ahead;
+    } else {
+      await addIds(ids, LIST_PATH);
+      try {
+        const more = [];
+        await addIds(more, LIST_PATH + aheadDates());
+        ahead = more.filter((id) => ids.indexOf(id) === -1);
+      } catch (err) {
+        report("ahead", err);                    // the week alone
       }
     }
   } catch (err) {                                // no list: the one kept from last time, if it is under a week old
@@ -1021,21 +1064,24 @@ async function loadList() {
     if (gameIds.length) throw err;
     if (kept.ok && old && old.ids && old.ids.length && Date.now() - old.at < 7 * 86400000) {
       gameIds = old.ids;
+      weekN = old.wk || old.ids.length;
       lastKnown = old.st || lastKnown;
     } else {                                     // nothing kept either: at least the followed team's next game
       const team = await getJsonAny(GAME_HOSTS, "/apis/site/v2/sports/football/" + LEAGUE + "/teams/" + teamKey(TEAMS[0]));
       const next = (team.team && team.team.nextEvent) || [];
       gameIds = next.map((e) => String(e.id)).filter((id) => /^\d+$/.test(id));
+      weekN = gameIds.length;
     }
     if (gameIds.length && !roundUntil) roundUntil = Date.now() + 45000;
     throw err;                                   // still a failure (it is tried again), but the games can be asked for
   }
-  gameIds = ids;
+  gameIds = ids.concat(ahead);
+  weekN = ids.length;
   listLoaded = true;
   if (!roundUntil) roundUntil = Date.now() + 45000;
   keepWeek();
   for (const id of games.keys()) {
-    if (ids.indexOf(id) === -1) {
+    if (gameIds.indexOf(id) === -1) {
       games.delete(id);
       fetched.delete(id);
     }
@@ -1532,7 +1578,8 @@ function staleGame(now) {
     if (f && now < f.hold) continue;
     const g = games.get(id);
     let late;
-    if (!g) {                                    // never seen: before the games that are only due again, the ones
+    if (!g && i >= weekN) late = 0;              // the next seven days, never seen: when nothing else needs a look
+    else if (!g) {                               // never seen: before the games that are only due again, the ones
       if (!first) first = firstLooks(now);       // most likely being played first (firstLooks)
       late = 1e12 + first[i];
     } else {
@@ -1561,6 +1608,7 @@ feeds.push(async (now) => {
       if (kept.ok && old && old.st && Date.now() - old.at < 7 * 86400000) lastKnown = old.st;
       if (COLLEGE && kept.ok && old && old.ids && old.list && old.team === TEAMS[0] && Date.now() - old.list < 6 * 3600000) {
         gameIds = old.ids;                       // (college: the thirty requests of the list are not made again)
+        weekN = old.wk || old.ids.length;
         listAt = old.list;
         listLoaded = true;
         listDue = old.list + 6 * 3600000;
@@ -1848,7 +1896,7 @@ let nameSince = 0, startDone = false;
  *  ran is over, and one that was more than an hour from its start then and still is cannot be on: neither need be
  *  waited for.) */
 function bandOpen() {
-  const n = gameIds.length, now = Date.now();
+  const n = weekN, now = Date.now();
   let lo = -1, hi = n;
   for (let i = 0; i < n; i++) {
     const g = games.get(gameIds[i]), k = lastKnown[gameIds[i]];
@@ -1875,10 +1923,10 @@ function loadEls(p) {
   // (rows 0-8: 12/05 one row up, so that a dark row is left between the tails of p, g, y and the count under it)
   const els = [{ id: p + "e", type: "animation", path: "animations/name.anim", x: 36 - (D.nameW >> 1), y: 0, align: "top_left",
     loop: true, section: "default", timeout: STILL, z_index: 3, _w: D.nameW }];
-  if (roundUntil && gameIds.length) {
+  if (roundUntil && weekN) {
     let n = 0;
-    for (let i = 0; i < gameIds.length; i++) if (games.get(gameIds[i])) n++;
-    els.push(text(p + "m2", n + " OF " + gameIds.length, "small", 36, 8, FAINT, "top_mid"));
+    for (let i = 0; i < weekN; i++) if (games.get(gameIds[i])) n++;
+    els.push(text(p + "m2", n + " OF " + weekN, "small", 36, 8, FAINT, "top_mid"));
   }
   // (the line of the hour before a game, its light running)
   els.push(bar(p + "hb0", 4, 15, 64, 1, "#FFFFFF1C", 1),
@@ -2287,7 +2335,7 @@ function gameEls(g, p, phase, at) {
     const lt = local(g.start), today = local();
     const same = lt.getUTCFullYear() === today.getUTCFullYear() && lt.getUTCMonth() === today.getUTCMonth() &&
       lt.getUTCDate() === today.getUTCDate();
-    const day = same ? "Today" : DAYS[lt.getUTCDay()];
+    const day = same ? "Today" : dayLabel(lt, today);
     const hour = (lt.getUTCHours() % 12 || 12) + ":" + pad2(lt.getUTCMinutes());
     const ampm = lt.getUTCHours() < 12 ? "AM" : "PM";
     // Each record sits in the middle of the room it really has, like the scores: between its logo and the day,

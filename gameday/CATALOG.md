@@ -10,11 +10,11 @@ NFL game day on your BUSY Bar. One game at a time as a score strip: both teams, 
 - **Red zone**: the last 20 yards of the field turn red when the ball comes near.
 - **Kick-off and punt**: the ball's flight over the whole field, the return, and who has the ball where. **Timeout**: a team's own is a yellow T/O and its mark blinks; the officials' is a grey TV. **Breaks**: END OF Q1, HALFTIME, END OF Q3 and the 2:00 WARNING, then Half over an estimated countdown at halftime.
 - **The hour before kick-off**: 0 - 0 and a countdown; the line along the bottom shrinks to the middle, orange for the last five minutes, red for the last one.
-- **Earlier**: both records, the day and the kick-off time. **Afterwards**: Final and the score, the loser dimmed. Postponed, cancelled and Delay are shown.
+- **Earlier**: both records, the day (a week ahead, the date) and the kick-off time. **Afterwards**: Final and the score, the loser dimmed. Postponed, cancelled and Delay are shown.
 - **After the season**: a gold champions' banner for 30 days, then OFFSEASON with the days to the next kick-off.
-- Each team is a small pixel drawing of its mark, made by hand for this app, or its three letters in tall capitals. (The branch no-logos has the app with a plain helmet instead.)
+- Each team is a small pixel drawing of its mark, made by hand for this app, or its three letters in tall capitals. (Branch no-logos: a plain helmet.)
 
-While a game is on, the app stays on one game: your team's if it is on, otherwise the first one. When no game is on, the finished games and the ones to come take turns, six seconds each.
+While a game is on, the app stays on one game: your team's if it is on, otherwise the first one. When no game is on, the finished games and those of the next seven days take turns, six seconds each.
 
 ## Controls
 

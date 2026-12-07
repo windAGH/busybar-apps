@@ -1,7 +1,7 @@
 {
   "name": "gameday",
   "private": true,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "NFL game day on the BUSY Bar: live score strips with the field, timeouts and countdowns.",
   "author": "Dennis Zhang",
   "license": "MIT",

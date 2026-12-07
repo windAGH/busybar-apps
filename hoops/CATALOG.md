@@ -12,7 +12,7 @@ NBA game night on your BUSY Bar. One game at a time as a score strip: both teams
 - **When the season is over**: for 30 days after the last game of the Finals, a champions' banner takes turns with the result of the Finals in games won. Then SEASON IS OVER / OFFSEASON, with the days to the next tip-off once known.
 - Each team is a small jersey in its two colours over its three letters; no league or team logos.
 
-While a game is on, the app stays on one game: your team's if it is on, otherwise the first one. When no game is on, today's finished games and the ones to come take turns, six seconds each.
+While a game is on, the app stays on one game: your team's if it is on, otherwise the first one. When no game is on, today's finished games and the ones to come take turns, six seconds each: today's and as many days ahead as make some twelve games, up to a week.
 
 ## Controls
 
@@ -31,13 +31,13 @@ Changes apply within 10 seconds.
 
 ## Data and privacy
 
-- Scores come from ESPN's public scoreboard endpoints (site.api.espn.com, site.web.api.espn.com and sports.core.api.espn.com), read by the bar itself over Wi-Fi. Unofficial, with no key or account, they can change without notice. Live numbers run 10 to 30 seconds late.
+- Scores come from ESPN's public scoreboard endpoints (site.api.espn.com, site.web.api.espn.com and sports.core.api.espn.com), read by the bar itself over Wi-Fi. Unofficial and keyless, they can change without notice. Live numbers run 10 to 30 seconds late.
 - The app looks at the game on show every 2 seconds. Between looks the clock counts down by itself, so it can run a few seconds late. A sign is never made up, but one can be missing. Who has the ball is read from the plays and the score; while unsure, the line stands in both colours.
-- The app sends no personal data: only plain requests for the day's games, single games and plays, timeouts and fouls and, after the season, the Finals and the next season's start. On the bar it keeps two small files: the list of the day's games and a count of failed requests.
+- The app sends no personal data: only plain requests for the games, their plays, timeouts and fouls, and after the season the Finals. On the bar it keeps two small files: the list of the day's games and a count of failed requests.
 - This app is not affiliated with or endorsed by the NBA, its teams or ESPN. Team names and abbreviations are used only to say who is playing.
 
 ## Without a connection
 
 - The last numbers stay on screen, and the app asks again after 10, 20, 40 seconds and so on, up to every 2 minutes. Numbers over two and a half minutes old show a grey quarter and --:-- for the clock.
 - If nothing could be loaded, a card says why: NO WI-FI when the bar is offline, NO DATA / RETRYING when the hosts do not answer.
-- With no game today or in the next four days of the season, the card reads NO GAMES / THIS WEEK.
+- With no game today or in the next seven days of the season, the card reads NO GAMES / THIS WEEK.

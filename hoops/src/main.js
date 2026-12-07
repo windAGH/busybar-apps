@@ -61,6 +61,15 @@ const OFF = 300;                    // where elements wait off-screen
 const T = 20, STILL = 120;          // seconds an element lives without being sent again: moving parts, still parts
 const WHITE = "#FFFFFFFF", SOFT = "#FFFFFFB0", FAINT = "#FFFFFF66";
 const DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+/** What a game to come is shown under: Today, the weekday, or (12/07: a week and more ahead, where the weekday would be
+ *  today's) the date, 12/14. lt, today: local times as local() gives them. */
+function dayLabel(lt, today) {
+  const a = Date.UTC(lt.getUTCFullYear(), lt.getUTCMonth(), lt.getUTCDate());
+  const b = Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate());
+  const ahead = Math.round((a - b) / 86400000);
+  if (ahead === 0) return "Today";
+  return ahead >= 7 ? lt.getUTCMonth() + 1 + "/" + lt.getUTCDate() : DAYS[lt.getUTCDay()];
+}
 const MONTHS = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
 
 let stopped = false;
@@ -784,7 +793,7 @@ const unbind = listen("input", (event) => {
 //   Back     ends the app.
 //   Signs (setting "Big play signs"), only for the game the app stays on: 3 POINTER (and, when the feed names him,
 //   who shot it: his number and name on the same plate), a run of eight and more, a change of lead, OVERTIME, FINAL.
-//   When the season is over (no game today, none in the next four days, and the Finals decided): for 30 days the
+//   When the season is over (no game today, none in the next seven days, and the Finals decided): for 30 days the
 //   champions' banner taking turns with the Finals' result, then "SEASON IS OVER / OFFSEASON" taking turns with the
 //   days to the next tip-off - see "when the season is over" below.
 
@@ -807,8 +816,8 @@ let onScreen = null;                // the game on screen
 // ESPN's whole NBA scoreboard is 220 KB, more than an app's memory. So the bar asks for the list of a day's games
 // (1 KB, ids only) and then for one game at a time (15-24 KB each), keeping only the few fields the strip shows.
 // "Today" is the league's day: it only turns over at 10:00 UTC (5 or 6 in the morning in New York), so a game that
-// runs past midnight still belongs to its evening. When today's games are all finished (or there are none), the
-// next day that has games is looked for, up to four days ahead, and its games become the "to come" part.
+// runs past midnight still belongs to its evening. The games of the next days (12/07: whole days, until some twelve
+// games are to come, at most seven days) are the "to come" part as well; they are asked for one by one when no other game needs a look.
 // The game on show is looked at every two seconds; so that it really gets them, the other games that are being
 // played are looked at once a minute while a game is on show (every 30 seconds while the carousel runs) - the bar
 // asks one thing at a time, and on a night with ten games the others would fill the line.
@@ -847,7 +856,7 @@ function leagueDay(ms, plus) {
 }
 
 async function idsFor(day) {
-  const got = await getJsonAny(LIST_HOSTS, CORE + "?dates=" + day + "&limit=40");
+  const got = await getJsonAny(LIST_HOSTS, CORE + "?dates=" + day + (day.length > 8 ? "&limit=100" : "&limit=40"));
   const items = got.items || [], ids = [];
   for (let i = 0; i < items.length; i++) {
     const m = /\/events\/(\d+)/.exec(items[i].$ref || "");
@@ -997,7 +1006,7 @@ async function loadList() {
   }
   if (dayKey && dayKey !== day) lastKnown = {};   // a new day: nothing is known of its games
   setLists(day, today, dayKey === day ? nextIds.filter((id) => today.indexOf(id) === -1) : []);
-  if (!nextIds.length) nextProbe = 1;            // the next day with games is looked for when it is wanted
+  nextProbe = 1;                                 // the next days' games are looked for when the line is free
   listLoaded = true;
   if (!roundUntil) roundUntil = Date.now() + 45000;
 }
@@ -1428,17 +1437,18 @@ function goodFor(g) {
   return g.state === "post" ? 1800000 : 600000;
 }
 
-/** The game that most needs a fresh look, or null. Tomorrow's games only once today is done. */
+/** The game that most needs a fresh look, or null. The next days' games last. */
 function staleGame(now) {
   let pick = null, worst = -1, first = null;
-  const upTo = todayDone() ? gameIds.length : todayIds.length, round = allSeen();
+  const upTo = gameIds.length, round = allSeen();
   for (let i = 0; i < upTo; i++) {
     const id = gameIds[i];
     const f = fetched.get(id);
     if (f && now < f.hold) continue;
     const g = games.get(id);
     let late;
-    if (!g) {                                    // never seen: before the games that are only due again, the ones
+    if (!g && i >= todayIds.length) late = 0;    // the next days, never seen: when nothing else needs a look
+    else if (!g) {                               // never seen: before the games that are only due again, the ones
       if (!first) first = firstLooks(now);       // most likely being played first (firstLooks)
       late = 1e12 + first[i];
     } else {
@@ -1519,25 +1529,34 @@ feeds.push(async (now) => {
     if (lg && lg.back && (id === mainId || id === onScreen)) await lookBack(lg);    // plays were skipped: who has the ball
     return true;
   }
-  if (nextProbe && nextProbe <= 4 && todayDone() && now >= nextDue) {             // the next day that has games
+  // 12/07: the games to come are some twelve or more, not only the next day that has games: whole days are added, one
+  // request each, until today's games still to come and those of the days added make NEXT_WANT - at most NEXT_DAYS days
+  if (nextProbe && listLoaded && now >= nextDue) {
+    if (nextProbe === 1) nextAcc = [];
     const ids = await idsFor(leagueDay(now, nextProbe));
-    if (ids.length) {
-      setLists(dayKey, todayIds, ids);
-      nextProbe = 0;
-    } else if (++nextProbe > 4) {
-      nextProbe = 1;
-      nextDue = now + 3600000;                   // nothing in four days: look again in an hour
-      nothingAhead = true;
+    for (let i = 0; i < ids.length; i++) if (todayIds.indexOf(ids[i]) === -1 && nextAcc.indexOf(ids[i]) === -1) nextAcc.push(ids[i]);
+    let todayToCome = 0;
+    for (let i = 0; i < todayIds.length; i++) {
+      const g = games.get(todayIds[i]);
+      if (!g || g.state === "pre") todayToCome++;
     }
+    if (todayToCome + nextAcc.length >= NEXT_WANT || nextProbe >= NEXT_DAYS) {
+      setLists(dayKey, todayIds, nextAcc);
+      nextProbe = 1;
+      nextDue = now + (nextAcc.length ? 3 : 1) * 3600000;   // looked at again in three hours (nothing found: in one)
+      if (!nextAcc.length) nothingAhead = true;
+    } else nextProbe++;
     return true;
   }
   return seasonFeed(now);                        // no game needs a look: is the season over?
 });
 
-let nothingAhead = false;           // no game today and none found in the next four days
+const NEXT_WANT = 12, NEXT_DAYS = 7;
+let nextAcc = [];                   // the days after today found so far (while they are being looked for)
+let nothingAhead = false;           // no game today and none found in the next seven days
 
 // ---------- when the season is over ----------
-// No game today and none in the next four days: the app asks how the postseason ended. Three small requests - how
+// No game today and none in the next seven days: the app asks how the postseason ended. Three small requests - how
 // many games the postseason has (175 bytes), the last of them (175 bytes), then that game like any other (14 KB): it
 // is the last game of the Finals when its note says "NBA Finals" and its series is marked as completed, and the
 // series' games won by each side are in it. One more (1 KB) for the countdown: when the next regular season starts
@@ -2109,7 +2128,7 @@ function gameEls(g, p) {
     const hour = (lt.getUTCHours() % 12 || 12) + ":" + pad2(lt.getUTCMinutes());
     const ampm = lt.getUTCHours() < 12 ? "AM" : "PM";
     // (the time in our own digits, as the scores: clockEls; 12/05: the bar's bold ones before)
-    return els.concat(clockEls(p, hour, ampm, 1, FAINT), [text(p + "m1", same ? "Today" : DAYS[lt.getUTCDay()], "small", 36, 7, SOFT, "top_mid")]);
+    return els.concat(clockEls(p, hour, ampm, 1, FAINT), [text(p + "m1", same ? "Today" : dayLabel(lt, today), "small", 36, 7, SOFT, "top_mid")]);
   }
   const tight = g.as >= 100 || g.hs >= 100;
   els.push(score(p + "sa", g.as, 0, loseA ? "d" : "w", tight), score(p + "sh", g.hs, 1, loseH ? "d" : "w", tight));

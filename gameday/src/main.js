@@ -16,6 +16,13 @@ const OFF = 300;                    // where elements wait off-screen
 const T = 20, STILL = 120;          // seconds an element lives without being sent again: moving parts, still parts
 const WHITE = "#FFFFFFFF", SOFT = "#FFFFFFB0", FAINT = "#FFFFFF66";
 const DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+function dayLabel(lt, today) {
+const a = Date.UTC(lt.getUTCFullYear(), lt.getUTCMonth(), lt.getUTCDate());
+const b = Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate());
+const ahead = Math.round((a - b) / 86400000);
+if (ahead === 0) return "Today";
+return ahead >= 7 ? lt.getUTCMonth() + 1 + "/" + lt.getUTCDate() : DAYS[lt.getUTCDay()];
+}
 const MONTHS = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
 let stopped = false;
 let busy = false;                   // a change of page or of game is running: no internet request starts meanwhile
@@ -565,6 +572,7 @@ const STALE_MS = 150000;            // a live game's numbers older than this are
 callWait = 7000;
 netWait = 15000;
 let gameIds = [];
+let weekN = 0;
 let mineIds = null, mineFor = "";
 function mineToCome() {
 if (mineIds === null) return true;
@@ -606,18 +614,18 @@ function keepWeek() {
 const st = {};
 for (let i = 0; i < gameIds.length; i++) if (lastKnown[gameIds[i]]) st[gameIds[i]] = lastKnown[gameIds[i]];
 lastDirty = false;
-call("POST", "storage/write?path=/ext/data/week.json", JSON.stringify({ at: Date.now(), list: listAt, team: TEAMS[0], ids: gameIds,
+call("POST", "storage/write?path=/ext/data/week.json", JSON.stringify({ at: Date.now(), list: listAt, team: TEAMS[0], ids: gameIds, wk: weekN,
 st: st }), "application/octet-stream");
 }
 let roundUntil = 0;
 function allSeen() {
 if (!roundUntil) return false;                 // which games there are is not known yet
 if (Date.now() > roundUntil) return true;
-for (let i = 0; i < gameIds.length; i++) if (!games.get(gameIds[i])) return false;
+for (let i = 0; i < weekN; i++) if (!games.get(gameIds[i])) return false;
 return true;
 }
 function firstLooks(now) {
-const n = gameIds.length, live = [], out = [];
+const n = weekN, live = [], out = [];
 let lo = -1, hi = n;
 for (let i = 0; i < n; i++) {
 const g = games.get(gameIds[i]), k = lastKnown[gameIds[i]];
@@ -644,14 +652,32 @@ return out;
 }
 let listAt = 0;
 const ranked = {};                  // team number -> AP rank, from the last poll read
-async function collegeIds() {
-const week = [];
-for (const group of ["80", "81"]) {            // FBS, FCS
-const got = await getJsonAny(LIST_HOSTS, LIST_PATH.replace("limit=40", "limit=200&groups=" + group));
+function usDay(ms) {
+const d = new Date(ms - 36000000);
+return "" + d.getUTCFullYear() + pad2(d.getUTCMonth() + 1) + pad2(d.getUTCDate());
+}
+function aheadDates() {
+const now = Date.now();
+return "&dates=" + usDay(now) + "-" + usDay(now + 7 * 86400000);
+}
+async function addIds(into, path) {
+const got = await getJsonAny(LIST_HOSTS, path);
 const items = got.items || [];
 for (let i = 0; i < items.length; i++) {
 const m = /\/events\/(\d+)/.exec(items[i].$ref || "");
-if (m && week.indexOf(m[1]) === -1) week.push(m[1]);
+if (m && into.indexOf(m[1]) === -1) into.push(m[1]);
+}
+}
+async function collegeIds() {
+const week = [], ahead = [];
+for (const group of ["80", "81"]) {            // FBS, FCS
+await addIds(week, LIST_PATH.replace("limit=40", "limit=200&groups=" + group));
+}
+for (const group of ["80", "81"]) {            // and the next seven days (without them: the week alone)
+try {
+await addIds(ahead, LIST_PATH.replace("limit=40", "limit=200&groups=" + group) + aheadDates());
+} catch (err) {
+report("ahead", err);
 }
 }
 const teams = [];
@@ -694,18 +720,24 @@ if (i === 0) throw err;                    // not even the followed team's: trie
 }
 }
 listAt = Date.now();
-return week.filter((id) => want[id]);
+const mineWeek = week.filter((id) => want[id]);
+return { week: mineWeek, ahead: ahead.filter((id) => want[id] && mineWeek.indexOf(id) === -1) };
 }
 async function loadList() {
-let ids = [];
+let ids = [], ahead = [];
 try {
-if (COLLEGE) ids = await collegeIds();
-else {
-const got = await getJsonAny(LIST_HOSTS, LIST_PATH);
-const items = got.items || [];
-for (let i = 0; i < items.length; i++) {
-const m = /\/events\/(\d+)/.exec(items[i].$ref || "");
-if (m) ids.push(m[1]);
+if (COLLEGE) {
+const got = await collegeIds();
+ids = got.week;
+ahead = got.ahead;
+} else {
+await addIds(ids, LIST_PATH);
+try {
+const more = [];
+await addIds(more, LIST_PATH + aheadDates());
+ahead = more.filter((id) => ids.indexOf(id) === -1);
+} catch (err) {
+report("ahead", err);                    // the week alone
 }
 }
 } catch (err) {                                // no list: the one kept from last time, if it is under a week old
@@ -718,22 +750,25 @@ old = JSON.parse(kept.text);
 if (gameIds.length) throw err;
 if (kept.ok && old && old.ids && old.ids.length && Date.now() - old.at < 7 * 86400000) {
 gameIds = old.ids;
+weekN = old.wk || old.ids.length;
 lastKnown = old.st || lastKnown;
 } else {                                     // nothing kept either: at least the followed team's next game
 const team = await getJsonAny(GAME_HOSTS, "/apis/site/v2/sports/football/" + LEAGUE + "/teams/" + teamKey(TEAMS[0]));
 const next = (team.team && team.team.nextEvent) || [];
 gameIds = next.map((e) => String(e.id)).filter((id) => /^\d+$/.test(id));
+weekN = gameIds.length;
 }
 if (gameIds.length && !roundUntil) roundUntil = Date.now() + 45000;
 throw err;                                   // still a failure (it is tried again), but the games can be asked for
 }
-if (D.when) ids = [];                           // test builds (build.py --when): a date after the season, no games
-gameIds = ids;
+if (D.when) ids = ahead = [];                   // test builds (build.py --when): a date after the season, no games
+gameIds = ids.concat(ahead);
+weekN = ids.length;
 listLoaded = true;
 if (!roundUntil) roundUntil = Date.now() + 45000;
 keepWeek();
 for (const id of games.keys()) {
-if (ids.indexOf(id) === -1) {
+if (gameIds.indexOf(id) === -1) {
 games.delete(id);
 fetched.delete(id);
 }
@@ -1140,7 +1175,8 @@ const f = fetched.get(id);
 if (f && now < f.hold) continue;
 const g = games.get(id);
 let late;
-if (!g) {                                    // never seen: before the games that are only due again, the ones
+if (!g && i >= weekN) late = 0;              // the next seven days, never seen: when nothing else needs a look
+else if (!g) {                               // never seen: before the games that are only due again, the ones
 if (!first) first = firstLooks(now);       // most likely being played first (firstLooks)
 late = 1e12 + first[i];
 } else {
@@ -1166,6 +1202,7 @@ const old = JSON.parse(kept.text);
 if (kept.ok && old && old.st && Date.now() - old.at < 7 * 86400000) lastKnown = old.st;
 if (COLLEGE && kept.ok && old && old.ids && old.list && old.team === TEAMS[0] && Date.now() - old.list < 6 * 3600000) {
 gameIds = old.ids;                       // (college: the thirty requests of the list are not made again)
+weekN = old.wk || old.ids.length;
 listAt = old.list;
 listLoaded = true;
 listDue = old.list + 6 * 3600000;
@@ -1377,7 +1414,7 @@ const NAME_MS = 1000;               // how long the name stands before LOADING t
 const LOADPAGE = { id: "load", kind: "load", state: "pre", away: "", home: "", start: 0 };
 let nameSince = 0, startDone = false;
 function bandOpen() {
-const n = gameIds.length, now = Date.now();
+const n = weekN, now = Date.now();
 let lo = -1, hi = n;
 for (let i = 0; i < n; i++) {
 const g = games.get(gameIds[i]), k = lastKnown[gameIds[i]];
@@ -1399,10 +1436,10 @@ return startDone;
 function loadEls(p) {
 const els = [{ id: p + "e", type: "animation", path: "animations/name.anim", x: 36 - (D.nameW >> 1), y: 0, align: "top_left",
 loop: true, section: "default", timeout: STILL, z_index: 3, _w: D.nameW }];
-if (roundUntil && gameIds.length) {
+if (roundUntil && weekN) {
 let n = 0;
-for (let i = 0; i < gameIds.length; i++) if (games.get(gameIds[i])) n++;
-els.push(text(p + "m2", n + " OF " + gameIds.length, "small", 36, 8, FAINT, "top_mid"));
+for (let i = 0; i < weekN; i++) if (games.get(gameIds[i])) n++;
+els.push(text(p + "m2", n + " OF " + weekN, "small", 36, 8, FAINT, "top_mid"));
 }
 els.push(bar(p + "hb0", 4, 15, 64, 1, "#FFFFFF1C", 1),
 { id: p + "hfg", type: "animation", path: "animations/flow_g.anim", x: 4, y: 15, align: "top_left", loop: true,
@@ -1682,7 +1719,7 @@ if (g.state === "pre") {                       // records . day / kick-off time
 const lt = local(g.start), today = local();
 const same = lt.getUTCFullYear() === today.getUTCFullYear() && lt.getUTCMonth() === today.getUTCMonth() &&
 lt.getUTCDate() === today.getUTCDate();
-const day = same ? "Today" : DAYS[lt.getUTCDay()];
+const day = same ? "Today" : dayLabel(lt, today);
 const hour = (lt.getUTCHours() % 12 || 12) + ":" + pad2(lt.getUTCMinutes());
 const ampm = lt.getUTCHours() < 12 ? "AM" : "PM";
 const ra_ = g.rank_a ? "#" + g.rank_a : g.rec_a || "", rh_ = g.rank_h ? "#" + g.rank_h : g.rec_h || "";   // (college: the rank)
