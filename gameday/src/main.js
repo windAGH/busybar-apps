@@ -434,13 +434,14 @@ for (let i = 0; i < els.length; i++) els[i].z_index -= 40;   // lifted one band 
 band -= 40;
 const whole = (await postAll(inOrder(els, 1).map((el) => wire(el, OFF, 0)))) && (await postAll(els.map((el) => wire(el))));
 const t0 = Date.now();
+const ms = /^side/.test(way) ? Math.round(D.roll * 11 / 6) : D.roll;    // (the curtain sideways has 11 frames, up / down 6)
 await post([cardAnim("zz_c1", way + "_in", 0)]);
-await sleep(D.roll - 30 - (Date.now() - t0));     // the request below needs about that long to take effect
+await sleep(ms - 30 - (Date.now() - t0));         // the request below needs about that long to take effect
 await drop(olds);
 if (whole) remember(els);
 else await show(els, true);
 await post([cardAnim("zz_c2", way + "_out", 0), cardAnim("zz_c1", way + "_in", OFF)]);
-await sleep(D.roll + 50);
+await sleep(ms + 50);
 await call("DELETE", "display/draw", JSON.stringify({ application_name: APP, element_ids: ["zz_c1", "zz_c2"] }));
 } finally {
 busy = false;
@@ -668,14 +669,21 @@ const m = /\/events\/(\d+)/.exec(items[i].$ref || "");
 if (m && into.indexOf(m[1]) === -1) into.push(m[1]);
 }
 }
+const FBS_ALL = 30;
 async function collegeIds() {
-const week = [], ahead = [];
+const week = [], ahead = [], fbs = [];
 for (const group of ["80", "81"]) {            // FBS, FCS
 await addIds(week, LIST_PATH.replace("limit=40", "limit=200&groups=" + group));
+if (group === "80") for (let i = 0; i < week.length; i++) fbs.push(week[i]);
 }
 for (const group of ["80", "81"]) {            // and the next seven days (without them: the week alone)
 try {
-await addIds(ahead, LIST_PATH.replace("limit=40", "limit=200&groups=" + group) + aheadDates());
+const got = [];
+await addIds(got, LIST_PATH.replace("limit=40", "limit=200&groups=" + group) + aheadDates());
+for (let i = 0; i < got.length; i++) {
+if (ahead.indexOf(got[i]) === -1) ahead.push(got[i]);
+if (group === "80" && fbs.indexOf(got[i]) === -1) fbs.push(got[i]);
+}
 } catch (err) {
 report("ahead", err);
 }
@@ -720,6 +728,7 @@ if (i === 0) throw err;                    // not even the followed team's: trie
 }
 }
 listAt = Date.now();
+if (fbs.length <= FBS_ALL) for (let i = 0; i < fbs.length; i++) want[fbs[i]] = true;
 const mineWeek = week.filter((id) => want[id]);
 return { week: mineWeek, ahead: ahead.filter((id) => want[id] && mineWeek.indexOf(id) === -1) };
 }
@@ -2182,6 +2191,7 @@ if (how === "open" || how === "close") await shutter(how, next);
 else if (how === "roll") await roll(next, dir);
 else if (how === "flip") await roll(next, 1, "flip");           // OK: only the two marks turn over
 else if (how === "mid") await roll(next, 1, "mid");             // a new quarter, a timeout: only the middle
+else if (how === "side" && !onLoad && game !== LOADPAGE) await roll(next, 1, dir >= 0 ? "side_l" : "side_r");   // 12/07: the light curtain, sideways
 else await slide(next, dir);
 z = bandOf(pp);                          // a roll puts the strip under the old one: its band is not the asked one
 }

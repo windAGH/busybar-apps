@@ -1,7 +1,7 @@
 {
   "name": "tailgate",
   "private": true,
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "College football on the BUSY Bar: live score strips for your team and the AP Top 25, FBS and FCS.",
   "author": "Dennis Zhang",
   "license": "MIT",

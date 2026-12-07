@@ -633,13 +633,14 @@ async function roll(els, dir, blind) {
     // same, the page is not taken as being on screen: it is drawn afresh below, piece by piece.
     const whole = (await postAll(inOrder(els, 1).map((el) => wire(el, OFF, 0)))) && (await postAll(els.map((el) => wire(el))));
     const t0 = Date.now();
+    const ms = /^side/.test(way) ? Math.round(D.roll * 11 / 6) : D.roll;    // (the curtain sideways has 11 frames, up / down 6)
     await post([cardAnim("zz_c1", way + "_in", 0)]);
-    await sleep(D.roll - 30 - (Date.now() - t0));     // the request below needs about that long to take effect
+    await sleep(ms - 30 - (Date.now() - t0));         // the request below needs about that long to take effect
     await drop(olds);
     if (whole) remember(els);
     else await show(els, true);
     await post([cardAnim("zz_c2", way + "_out", 0), cardAnim("zz_c1", way + "_in", OFF)]);
-    await sleep(D.roll + 50);
+    await sleep(ms + 50);
     await call("DELETE", "display/draw", JSON.stringify({ application_name: APP, element_ids: ["zz_c1", "zz_c2"] }));
   } finally {
     busy = false;
@@ -2904,6 +2905,7 @@ async function scoresPage(ms, p, enter, solo) {
         else if (how === "roll") await roll(next, dir);
         else if (how === "flip") await roll(next, 1, "flip");           // OK: only the two marks turn over
         else if (how === "mid") await roll(next, 1, "mid");             // a new quarter, a timeout: only the middle
+        else if (how === "side" && !onLoad && game !== LOADPAGE) await roll(next, 1, dir >= 0 ? "side_l" : "side_r");   // 12/07: the light curtain, sideways
         else await slide(next, dir);
         z = bandOf(pp);                          // a roll puts the strip under the old one: its band is not the asked one
       }
