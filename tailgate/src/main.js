@@ -980,14 +980,24 @@ async function addIds(into, path) {
   }
 }
 
+// 12/07: when the FBS has only a few games in the list (the week of Army-Navy, the bowls and the playoff: FBS_ALL or
+// fewer), every one of them is shown, ranked teams or not.
+const FBS_ALL = 30;
+
 async function collegeIds() {
-  const week = [], ahead = [];
+  const week = [], ahead = [], fbs = [];
   for (const group of ["80", "81"]) {            // FBS, FCS
     await addIds(week, LIST_PATH.replace("limit=40", "limit=200&groups=" + group));
+    if (group === "80") for (let i = 0; i < week.length; i++) fbs.push(week[i]);
   }
   for (const group of ["80", "81"]) {            // and the next seven days (without them: the week alone)
     try {
-      await addIds(ahead, LIST_PATH.replace("limit=40", "limit=200&groups=" + group) + aheadDates());
+      const got = [];
+      await addIds(got, LIST_PATH.replace("limit=40", "limit=200&groups=" + group) + aheadDates());
+      for (let i = 0; i < got.length; i++) {
+        if (ahead.indexOf(got[i]) === -1) ahead.push(got[i]);
+        if (group === "80" && fbs.indexOf(got[i]) === -1) fbs.push(got[i]);
+      }
     } catch (err) {
       report("ahead", err);
     }
@@ -1032,6 +1042,7 @@ async function collegeIds() {
     }
   }
   listAt = Date.now();
+  if (fbs.length <= FBS_ALL) for (let i = 0; i < fbs.length; i++) want[fbs[i]] = true;
   const mineWeek = week.filter((id) => want[id]);
   return { week: mineWeek, ahead: ahead.filter((id) => want[id] && mineWeek.indexOf(id) === -1) };
 }

@@ -1,6 +1,6 @@
 # Tailgate
 
-College football on your BUSY Bar. Your team's game and the AP Top 25, one at a time as a score strip: both teams, the score, the quarter and the clock, the timeouts each side has left, and along the bottom the field with the ball on it. All of Division I: 265 FBS and FCS schools.
+College football on your BUSY Bar. Your team's game and the AP Top 25 (in bowl season every FBS game), one at a time as a score strip: both teams, the score, the quarter and the clock, the timeouts each side has left, and along the bottom the field with the ball on it. All of Division I: 265 FBS and FCS schools.
 
 ## What you see
 
