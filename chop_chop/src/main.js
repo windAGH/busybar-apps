@@ -8,7 +8,7 @@
 // the animations), then the bar (its API, clock, controls, drawing), then the app (what is kept, the settings, the
 // guide, the pages, a round, the judging, the end of a game, the five best), then the start.
 
-const D = {"app":"io.github.windagh.chop_chop","name":"Chop Chop","foods":[{"n":"LOAF","h":8,"k":27,"pal":"a c #FBE9BC\nb c #F9E4B4\nc c #F8E0AE\nd c #F5DCA7\ne c #F3D9A0\nf c #F4CA91\ng c #ECA860\nh c #F29034\ni c #E28A39\nj c #DB7829\nk c #CE6F24\nl c #B3753D\nm c #BC6420\nn c #B06424\no c #B7601E\np c #AC5C1E\nq c #9D531A\nr c #845322\ns c #8E4B18\nt c #7A5325\nu c #844515\nv c #7A4014\nw c #723C12\nx c #6A3912\ny c #5C310F\nz c #4B280C","v":[{"L":35,"rows":["...xtttttttttttttttttttttttttttt...","..hiifgiiihhhfghhhhhhfghhhhhhffhh..",".ijjfgkkkkkifgjkjjjifgjjjjjifgjjhh.","zmoggooooolfgmmmmmkfgmmmmkjfgkkkkjz","vpllqqqqqpllqqqqqpllpppppnilopoomks","ssruuuuuussuussssssssssssqqsqqqqqpp","vxxxxxxxxxwwwwwwwwwwwwvvvvvvvvvvvuq","zzzzzzzzyyyyyyyyyyyyyyyyyyyyyyyyyzz"]},{"L":47,"rows":["...ytttttttttttttttttttttttttttttttttttttttx...","..hiifgiiiiihfghhhhhhfghhhhhhfghhhhhhffhhhhhh..",".ikjfgkkkkkjfgkkkkkifgjjjjjifgjjjjjifgjjjjjhgf.","zmoggppppolfgoooookfgmmmmmkfgmmmmmjfgkkkkkjfefz","vqllqqqqqqllqqqqqpllpqqpppllpppppnilpppponiglkl","ssruuuuuuusuuuuuussssssssssssssssqqsssqqqqqqqpn","vxxxxxxxxxxxxxwwwwwwwwwwwwwwwvvvvvvvvvvvvvvvuuq","zzzzzzzzzzyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyzz"]}],"face":["","c","ae","ace","nbdn","nacdn","nabcen","nabcden","naabcden"],"plain":1,"tint":["#FFC460FF","#B06424FF"],"cr":"#FFECBE"},{"n":"BAGUETTE","h":6,"k":27,"pal":"a c #FCEDC3\nb c #FAE7B9\nc c #F7E0AE\nd c #F6C276\ne c #EEAA50\nf c #F3A23B\ng c #DF9F4C\nh c #E78D2A\ni c #D68A30\nj c #CF7E25\nk c #C47828\nl c #BE7A2E\nm c #BB7223\nn c #B36D20\no c #A7661F\np c #995D1C\nq c #7E6536\nr c #7F5F2B\ns c #865C24\nt c #8F5619\nu c #885218\nv c #764714\nw c #64451B\nx c #673E12\ny c #633C11\nz c #482D0E","v":[{"L":59,"rows":[".......zwrrrrqqrrrrrrrqqrrrrrrrqqrrrrrrrqqrrrrrrrqwz.......","...wgefffffecdffffffecdffffffecdffffffecdffffffecdfffegw...",".lijjjkkkjgdgjjjjjjedgjjjjjiedgjjjiiiedghhhhhhedghhhhhhffi.","ztpppooonggnoooooldgnonnnnldgmnnnnnldglmmmmmldglmmmmmmmmnny","..zxvvvussuuuuuuussuuuuuutpptttttttppttttttpopppppppttuvz..",".....zzzyyyyyyyyyyyyyyyyyyyxxxxxxxxxxxxxxxxxxxxxxxxyzz....."]},{"L":41,"rows":[".......zwrrrrqqrrrrrrrqqrrrrrrrqwz.......","...wgefffffecdffffffecdffffffecdfffegw...",".liijjjjjjedgjjjjjiedgjjiiihedghhhhhhffi.","ztpppooonggnooonnldgmnnnnnldglmmmmmmmmnny","..zxvvvussuuuuuutpptttttttpptttpptttuvz..",".....zzzyyyyyyyyyyyxxxxxxxxxxxxxxyzz....."]}],"face":["","b","ac","abc","kack","kabck","kabbck"],"plain":0,"tint":["#FFD678FF","#C47828FF"],"cr":"#FFECBE"},{"n":"CUCUMBER","h":5,"k":26,"pal":"a c #F0FFD0\nb c #C4EEA0\nc c #8AD49A\nd c #89D099\ne c #88CE97\nf c #88CA96\ng c #5EAC5F\nh c #5EA95E\ni c #5DA85D\nj c #5DA55C\nk c #2C9642\nl c #1D9039\nm c #1B8A37\nn c #1A8435\no c #1A7E33\np c #1C7231\nq c #146B29\nr c #136729\ns c #166128\nt c #116027\nu c #0F5121\nv c #0E4C1E\nw c #0E4A1D\nx c #0D471D\ny c #0C431A","v":[{"L":47,"rows":[".sjjjjjjjjjjjjiiiiiiiiihhhhhhhhhgggggggggggggp.","pfffffffffffffffffffeefeeeeeddddddddddcccccccep","pppoooooooooooonnonnnnonnmnommmmnmmllnllllmlllo","wttttttttttttttrrtrrrrtrrrrtqqqqrqqqqrqqqqqqqqu",".yxyyyyxyyyyxyxxxwxxxxvwwwwvwwwvvvvvvuvvvvuuvy."]},{"L":55,"rows":[".sjjjjjjjjjjjjjjjiiiiiiiiiihhhhhhhhhhhgggggggggggggggp.","pfffffffffffffffffffffffeeeeeeeeedddddddddddcccdcccccep","pppoooopooooooooooonnnonnnnonmmmnmmmmnmmmlnmlllnllllmlo","wttttttttttttttttttrrrtrrrrtrrrrrqqqqrqqqqrqqqqrqqqqqqu",".yxyyyyxyyyyxyyyxxxxxxvwxxwvwwwwvwwwwvvvvvvvvvvuvvvuuy."]}],"face":["","a","bb","bab","kaak","kbabk"],"plain":1,"tint":["#78E26EFF","#22963EFF"],"cr":"#C4EEA0"},{"n":"AUBERGINE","h":8,"k":26,"pal":"a c #F5F1C6\nb c #F2EEC2\nc c #EFEBBD\nd c #EBE7B8\ne c #E8E4B4\nf c #D3B5E8\ng c #C59CE1\nh c #B68BD3\ni c #639B69\nj c #B177D8\nk c #9E65C5\nl c #725F83\nm c #2B5930\nn c #823CB4\no c #7A3FA2\np c #7435A0\nq c #6A3390\nr c #632A8A\ns c #542D71\nt c #532374\nu c #502270\nv c #451D60\nw c #3F1B57\nx c #301B3F\ny c #230F31","v":[{"L":39,"rows":[".....................xvqnkjjjjjjjjjjo..","...............xskjjhggffffffffffffffg.","....mmmmsokjhggffffffgghhhjjjjjjjjjjhgl","...iiiiihgghhhkkknoooppppppppppppppppok","..ymmsrqqqrrrrrrrrrrrrrrrrrrrrrrrrrrrrr","mmmmmmvuuuuuuuuuuuuuuuuuuutttttttttttux","yyymmmmmxwwwwwwwwwwwwwwvvvvvvvvvvvvvvw.","............yyyyyyyyyyyxxxxxxxxxxxxxy.."]},{"L":29,"rows":["................wqnjjjjjjjo..","...........wqjjggffffffffffg.","...mmmqkjhgffffgghhjjjjjjjhgl","..iiiihghhkknooopppppppppppok","..mmsqqqrrrrrrrrrrrrrrrrrrrrr","mmmmvuuuuuuuuuuuuuuttttttttux","yymmmmxwwwwwwwwwwvvvvvvvvvvw.",".........yyyyyyyyxxxxxxxxxy.."]}],"face":["","c","ae","ace","nbdn","nbcen","nacden","nabcden","nabcdeen"],"plain":0,"tint":["#C482F0FF","#7A34AAFF"],"cr":"#F0ECC4"},{"n":"FISH","h":7,"k":27,"pal":"a c #EDF5FA\nb c #ECF4FA\nc c #EBF4FA\nd c #E6EEF5\ne c #E2EAF0\nf c #FFAA88\ng c #CCDDEC\nh c #BCD2E8\ni c #B6CFE7\nj c #A1CFF2\nk c #A4C5E3\nl c #A1ABB4\nm c #83C4F1\nn c #58A4DF\no c #FF7A5C\np c #5F93C7\nq c #548CC8\nr c #748897\ns c #4F8DC9\nt c #4B88C5\nu c #4784C2\nv c #467EB3\nw c #4E7292\nx c #456077\ny c #304557\nz c #1F2F3E","v":[{"L":55,"rows":["........zyyvvvvvvvvxyyzz.............................yw","...yqsstttuuuuuuuuuuuuttssssqpwwyyz.............zwmmmmm",".stuuqyxqptquuqpqqpptqpttqtuqtuttuututssvwyzzynnnnnnnw.","kiiihhrlhiihlkhhihhiihhihhihhiihiihiiiikkikkkkjjjjjjr..",".ebbabbaabaaigabbabbaabaabbaabaabbabbbddhlryyxnnnnnnnw.","...xgedbbbbbhgbbbbbbbbbbbdddeellxxy.............zwmmmmm","........yxxllllllllrxxyz.............................yw"]},{"L":41,"rows":["......zywvvvvvxyzz.....................zw","..yqsstuuvuuuuuuttsssqvwyz..........xmmmm","zttuwzqtpvtppqqpqtqquttuutuusswyzzunnnnw.","kiiikxihhpkhhihhihhiihiihhiiikkikkjjjjr..","zcbbabbableacbabbaabaabbabbbddlryylnnnnw.","..xedbbbbkebbbbbbbbdeeilxy..........xmmmm","......yxrlllllrxyz.....................zw"]}],"face":["","f","oo","ofo","qffe","qofoe","qoffoe","qoofooe"],"plain":0,"tint":["#96D6FFFF","#3C7CBEFF"],"cr":"#FF9678"},{"n":"CARROT","h":6,"k":27,"pal":"a c #FFD678\nb c #FF9E32\nc c #FF9523\nd c #FD8F20\ne c #90B53E\nf c #F88519\ng c #F17A14\nh c #DE7617\ni c #DB6F12\nj c #E26810\nk c #D46A10\nl c #CF630D\nm c #C55E0D\nn c #BA590C\no c #B1550B\np c #A2510C\nq c #9C4B0A\nr c #954709\ns c #8E4409\nt c #83490F\nu c #803F09\nv c #7A3A08\nw c #723808\nx c #6E3507\ny c #673207\nz c #492909","v":[{"L":47,"rows":["....z..........................................","..zdfddcchotzz.................................","eekikiijhgggfffdddfkttz........................","eeloonnnnmmmllkkijjjgggfgfddfkttzz.............","..qssssrrqqqqppppoooonnnmmlllkjjjggggfffmmmruy.","..xyyyyyywxxxxxxwvwwvvvvsuuusussssrrqqqqvvvyzz."]},{"L":39,"rows":[".......................................","...dfdccktyz...........................","eekikijgggfffdccktyz...................","eelnonnmmmllkkjjggggffddmtwz...........","..qsssrrrqqpppooonnnmmllljjgggfffkmmuy.","..xyyyyyywxxxwwwwuvvvuuussssrrrqquvvzz."]}],"face":["","a","bb","bab","jaaj","jbaaj","jbaabj"],"plain":0,"tint":["#FFBE54FF","#F67C16FF"],"cr":"#FFAA46"},{"n":"SAUSAGE","h":5,"k":26,"pal":"a c #FFB7A3\nb c #FFB39F\nc c #FFAF9B\nd c #FFA995\ne c #F2A493\nf c #E6A091\ng c #E19E90\nh c #DC9D8F\ni c #BF6E55\nj c #BC6D54\nk c #BA6C53\nl c #B0654F\nm c #BE462E\nn c #AE4631\no c #B2432D\np c #AB412B\nq c #A33E29\nr c #903624\ns c #843120\nt c #7A3222\nu c #792C1E\nv c #622518\nw c #5E2317\nx c #5A2216\ny c #531F14","v":[{"L":29,"rows":["..tkkkkkkkkjjjjjjiiiiiiiiit..",".lhhhhhghhggggffhgffffffgfel.","uqqqqqqqqqqppppqppooooppommmu",".yuuuuuusssssssssssssssrrrrv.","..yyyxxxxxxxxwwwwwwwvvvvvvy.."]},{"L":41,"rows":["..tkkkkkkkkkkkkkjjjjjjjjiiiiiiiiiiiiiit..",".lhhhhhhhhhggggghhggfffghffffffgffffeeel.","uqqqqqqqqqqqqqqqqpppppqqpooooopooooomoonu",".yuuuuuuuuutssusssssssssssssssrrrrrrrrrv.","..yyyyyyxxxxxxxxxxxxwwwwwwwwvvvvvvvvvvy.."]}],"face":["","c","ad","acd","mbdm","macdm"],"plain":1,"tint":["#FF9668FF","#CC4C32FF"],"cr":"#FFB4A0"},{"n":"ROLL CAKE","h":7,"k":26,"pal":"a c #FFFAEC\nb c #F3D190\nc c #F3C467\nd c #F5C057\ne c #EDB95D\nf c #F4B84C\ng c #E9B555\nh c #E3B051\ni c #D9A94B\nj c #D1A14D\nk c #C39844\nl c #B88E40\nm c #BF8649\nn c #AC863B\no c #A37F3A\np c #C17230\nq c #A07634\nr c #917235\ns c #8B6C30\nt c #B2692D\nu c #B0682C\nv c #7F632C\nw c #715827\nx c #695224\ny c #5E4921","v":[{"L":39,"rows":[".uuubmuumbtttbtttmmjmppmbpppampphbpppb.","yhhhcghgecgggcgeeedcdddccdddccddccccccy","rjjjjiiiiiiiiihhhhhhhgggggggddddddddddr","olllllllllkkkkkkkkkkkkkjjjjjjjjjiiiiiin","mqqqqqqqqoooooooooonnnnnnnnnnnnlllllllj","rvvvvvvvvvvvvvvvsssssssssssssrrrrrrrrrn","yyyyyyyyyyyyyxxxxxxxxxxxxxxxxxxwwwwwwwv"]},{"L":35,"rows":[".uuubmuumbtttbttpmmjmppmbpppamppeb.","yhhhcghgecgggceeeddccddccdddbcccccy","rjjjjiiiiiiihhhhhhhggggggdddddddddr","ollllllllkkkkkkkkkkkkjjjjjjjjiiiiin","mqqqqqqqooooooooonnnnnnnnnnnllllllk","rvvvvvvvvvvvvvssssssssssssrrrrrrrrn","yyyyyyyyyyyyxxxxxxxxxxxxxxxxwwwwwwv"]}],"face":["","u","uf","uff","ufaf","ufaff","ufafaf","ufafaff"],"plain":1,"tint":["#FFE496FF","#B0682CFF"],"cr":"#FFF0C8"},{"n":"TOFU","h":6,"k":27,"pal":"a c #FFFFFA\nb c #FEFEF7\nc c #FCFCF4\nd c #FBFAF1\ne c #FAF8EE\nf c #F8F6EA\ng c #F3F4E4\nh c #E6DDBD\ni c #E4DBBC\nj c #E1D9B9\nk c #DCD3B3\nl c #B7DAA5\nm c #D2C9AA\nn c #CEC5A6\no c #C7BD9E\np c #BFB596\nq c #BAB091\nr c #B6AC8D\ns c #B1A78A\nt c #ABA183\nu c #A69B7C\nv c #A09577\nw c #9C9173\nx c #978C6D\ny c #8F8365\nz c #847A5E","v":[{"L":29,"rows":[".gailaaaaaallaaaaaaaaaxiaaaa.","zjjjjjjjjjjjjjiiiiiiiiihhhhhy","tnnnnnnnnnnnnmmmmmmmmmmmmmmms","osrrrrrrqqqqqqpppppppppooooom","uwwwwwvvvvvuuuuutttttttsssssp","zzzzzzzzzzyyyyyyyxxxxxxwwwvvu"]},{"L":39,"rows":[".gailaaaaaallaaaaaaaaaxiaaaaaaaaalgaaa.","zjjjjjjjjjjjjjjjjjiiiiiiiiiiiihhhhhhhhy","tnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmks","osrrrrrrrrqqqqqqqqqppppppppppppooooooom","uwwwwwwwvvvvvvuuuuuuuuttttttttsssssssrp","zzzzzzzzzzzzzzyyyyyyyyyxxxxxxxwwwwwvvvu"]}],"face":["","e","cf","beg","bdfg","bcefg","bcdefg"],"plain":1,"tint":["#FFFFF6FF","#B0A88CFF"],"cr":"#FFFFF6"},{"n":"SUSHI ROLL","h":6,"k":27,"pal":"a c #FFFFF8\nb c #BDD9CB\nc c #B9AF9C\nd c #619E8A\ne c #8A9986\nf c #659285\ng c #4C947C\nh c #FF8442\ni c #B27746\nj c #608474\nk c #41866F\nl c #1A6854\nm c #1A5949\nn c #185445\no c #175042\np c #164D3F\nq c #11483A\nr c #0F4336\ns c #0F4134\nt c #0E3D31\nu c #0D382D\nv c #0C362C\nw c #0B3229\nx c #0A2C24\ny c #092A22\nz c #092820","v":[{"L":41,"rows":[".bkggkgkgkkgkgkggkgkggkgkgkggkgkggkdkggb.","cbjfjffjdjffjdjdjffjdjffjdjdffdjdjfdjdjbc","hippqoppopopoopnpnoonpnonnomonnnmomnnmnih","hitttttsttstsssssrsrrsrsrrrrrqrqqrqrqqqih","eewwwwwwvwvvvvvvvvvvvvuuuuuuuuuuuuuututee",".ezyzyzzyzxzyyzxzxyyxzxyxxyxyxxxxxxxxxxe."]},{"L":59,"rows":[".bkggkgkgkkgkgkggkgkggkgkgkkgkgkggkgkggkgkgkggkgkggkgkgggb.","cbjfjffjdjffjdjfjffjdjffjdjffjdjdjffjdjffjdjdffdjdjffjdjdbc","hippqpppppoppppopoppopnpoopnpnoonpnonnomonnomomnnmomnmmnmih","hittttttttststsststsssssrssrsrsrrrrsrrrrrqrrqrqrqqrqrqqqqih","eewwwwwwwwwwwvwvvvvvvvvvvvvvvvvvuuuuuuuuuuuuuuuuuuuuututtee",".ezyzyzzyzyzyyzxzyzzxzxzyyzxzxyyxyxyxxyxyxxxxyxxxxxxxxxxwe."]}],"face":["","h","aa","aha","lhhl","lahal","lahhal"],"plain":1,"tint":["#60BE96FF","#165C4AFF"],"cr":"#FFFFF8"}],"times":[5,6,7,8,9,10,12],"crumbs":[[[-1,-3,0],[1,-3,1],[-2,-2,0],[2,-2,1],[-1,-3,0],[1,-2,1]],[[-3,-3,0],[3,-4,1],[-5,-2,0],[4,-1,1],[-1,-4,0],[1,-2,1]]],"chop":{"P":["####.","##.##","##.##","####.","##...","##..."],"E":["#####","##...","####.","##...","##...","#####"],"R":["####.","##.##","##.##","####.","##.##","##.##"],"F":["#####","##...","####.","##...","##...","##..."],"C":[".####","##...","##...","##...","##...",".####"],"T":["######","..##..","..##..","..##..","..##..","..##.."],"L":["##...","##...","##...","##...","##...","#####"],"A":[".###.","##.##","##.##","#####","##.##","##.##"],"N":["##..##","###.##","######","##.###","##..##","##..##"],"D":["####.","##.##","##.##","##.##","##.##","####."],"O":[".###.","##.##","##.##","##.##","##.##",".###."],"U":["##.##","##.##","##.##","##.##","##.##",".###."],"G":[".####","##...","##...","##.##","##.##",".####"],"H":["##.##","##.##","#####","##.##","##.##","##.##"],"I":["##","##","##","##","##","##"],"0":[".###.","##.##","##.##","##.##","##.##",".###."],"1":[".##","###",".##",".##",".##",".##"],"2":["####.","...##","..##.",".##..","##...","#####"],"3":["####.","...##",".###.","...##","...##","####."],"4":["##.##","##.##","##.##","#####","...##","...##"],"5":["#####","##...","####.","...##","...##","####."],"6":[".###.","##...","####.","##.##","##.##",".###."],"7":["#####","...##","..##.","..##.",".##..",".##.."],"8":[".###.","##.##",".###.","##.##","##.##",".###."],"9":[".###.","##.##","##.##",".####","...##",".###."]},"tones":{"PERFECT":["#FFF4D6","#FFE3AE","#FFD48B","#FFC56B","#FFB74B","#FFAA2C","#4D4940","#24221E","#4D330D","#241806"],"CLEAN":["#DEFFE2","#B6F2C5","#93E7AD","#73DC95","#53D27E","#34C868","#434D44","#1F2420","#103C1F","#071C0F"],"DECENT":["#FFFFFF","#E9EEF7","#D5DFF0","#C3D1E9","#B1C3E2","#A0B6DC","#4D4D4D","#242424","#303742","#16191F"],"ROUGH":["#FFDEBA","#FFC695","#FFB075","#FF9C56","#FF8939","#FF761C","#4D4338","#241F1A","#4D2308","#241104"],"RUINED":["#FFB0A0","#FA9384","#F57A6B","#F06254","#EC4B3E","#E83428","#4D3530","#241916","#46100C","#200706"],"GOLD":["#FFF4D6","#FFE3AE","#FFD48B","#FFC56B","#FFB74B","#FFAA2C","#4D4940","#24221E","#4D330D","#241806"]},"chopOut":225,"ruined":1900,"ruinedOut":600,"flash":367,"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4,"#":5},"smallGap":1,"xl":{"0":7,"1":4,"2":7,"3":7,"4":7,"5":7,"6":7,"7":7,"8":7,"9":7},"bold":{"A":6,"B":6,"C":6,"D":6,"E":5,"F":5,"G":6,"H":6,"I":4,"J":5,"K":6,"L":5,"M":9,"N":7,"O":6,"P":6,"Q":6,"R":6,"S":6,"T":6,"U":6,"V":7,"W":10,"X":6,"Y":6,"Z":6,"0":6,"1":6,"2":6,"3":6,"4":6,"5":6,"6":6,"7":6,"8":6,"9":6,"+":6,"-":3," ":4,"'":1,".":2},"normal":{"0":5,"1":5,"2":5,"3":5,"4":5,"5":5,"6":5,"7":5,"8":5,"9":5},"sd":{"w":[5,3,5,5,5,5,5,5,5,5],"r":[[14,27,27,27,27,27,14],[3,7,3,3,3,3,7],[14,27,3,6,12,24,31],[30,3,3,14,3,3,30],[3,7,11,19,31,3,3],[31,24,30,3,3,27,14],[14,24,24,30,27,27,14],[31,3,3,6,6,12,12],[14,27,27,14,27,27,14],[14,27,27,15,3,3,14]],"t":{"w":["#FFFFFF","#FFFCF7","#FFF7ED","#FFF2E1","#FFEDD5","#FFE8C8","#FFE2BA"],"d":["#6E6E70","#6D6C6C","#6C6A67","#6B6762","#6A645C","#696156","#685E50"],"g":["#FFECA0","#FDE492","#FADA7F","#F7CE6A","#F3C254","#F0B53C","#ECA824"],"l":["#96783A","#927437","#8C6E33","#85682E","#7F6229","#775B24","#70541E"]}},"cd":{"w":[7,5,7,7,7,7,7,7,7,7],"r":[[62,127,99,99,99,99,99,99,99,127,62],[6,14,30,6,6,6,6,6,6,31,31],[62,127,99,3,7,30,56,112,96,127,127],[62,127,99,3,30,30,3,3,99,127,62],[6,14,30,54,102,102,127,127,6,6,6],[127,127,96,96,126,127,3,3,99,127,62],[62,127,99,96,126,127,99,99,99,127,62],[127,127,3,6,6,12,12,24,24,24,24],[62,127,99,99,62,127,99,99,99,127,62],[62,127,99,99,99,127,63,3,99,127,62]],"t":["#FFF4DE","#FEF1D6","#FEECCB","#FDE6BF","#FCDFB0","#FBD8A1","#F9D191","#F8C980","#F7C16E","#F5B95B","#F4B048"]}};
+const D = {"app":"io.github.windagh.chop_chop","name":"Chop Chop","foods":[{"n":"LOAF","h":8,"k":27,"pal":"a c #FBE9BC\nb c #F9E4B4\nc c #F8E0AE\nd c #F5DCA7\ne c #F3D9A0\nf c #F4CA91\ng c #ECA860\nh c #F29034\ni c #E28A39\nj c #DB7829\nk c #CE6F24\nl c #B3753D\nm c #BC6420\nn c #B06424\no c #B7601E\np c #AC5C1E\nq c #9D531A\nr c #845322\ns c #8E4B18\nt c #7A5325\nu c #844515\nv c #7A4014\nw c #723C12\nx c #6A3912\ny c #5C310F\nz c #4B280C","v":[{"L":35,"rows":["...xtttttttttttttttttttttttttttt...","..hiifgiiihhhfghhhhhhfghhhhhhffhh..",".ijjfgkkkkkifgjkjjjifgjjjjjifgjjhh.","zmoggooooolfgmmmmmkfgmmmmkjfgkkkkjz","vpllqqqqqpllqqqqqpllpppppnilopoomks","ssruuuuuussuussssssssssssqqsqqqqqpp","vxxxxxxxxxwwwwwwwwwwwwvvvvvvvvvvvuq","zzzzzzzzyyyyyyyyyyyyyyyyyyyyyyyyyzz"]},{"L":47,"rows":["...ytttttttttttttttttttttttttttttttttttttttx...","..hiifgiiiiihfghhhhhhfghhhhhhfghhhhhhffhhhhhh..",".ikjfgkkkkkjfgkkkkkifgjjjjjifgjjjjjifgjjjjjhgf.","zmoggppppolfgoooookfgmmmmmkfgmmmmmjfgkkkkkjfefz","vqllqqqqqqllqqqqqpllpqqpppllpppppnilpppponiglkl","ssruuuuuuusuuuuuussssssssssssssssqqsssqqqqqqqpn","vxxxxxxxxxxxxxwwwwwwwwwwwwwwwvvvvvvvvvvvvvvvuuq","zzzzzzzzzzyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyzz"]}],"face":["","c","ae","ace","nbdn","nacdn","nabcen","nabcden","naabcden"],"plain":1,"tint":["#FFC460FF","#B06424FF"],"cr":"#FFECBE"},{"n":"BAGUETTE","h":6,"k":27,"pal":"a c #FCEDC3\nb c #FAE7B9\nc c #F7E0AE\nd c #F6C276\ne c #EEAA50\nf c #F3A23B\ng c #DF9F4C\nh c #E78D2A\ni c #D68A30\nj c #CF7E25\nk c #C47828\nl c #BE7A2E\nm c #BB7223\nn c #B36D20\no c #A7661F\np c #995D1C\nq c #7E6536\nr c #7F5F2B\ns c #865C24\nt c #8F5619\nu c #885218\nv c #764714\nw c #64451B\nx c #673E12\ny c #633C11\nz c #482D0E","v":[{"L":59,"rows":[".......zwrrrrqqrrrrrrrqqrrrrrrrqqrrrrrrrqqrrrrrrrqwz.......","...wgefffffecdffffffecdffffffecdffffffecdffffffecdfffegw...",".lijjjkkkjgdgjjjjjjedgjjjjjiedgjjjiiiedghhhhhhedghhhhhhffi.","ztpppooonggnoooooldgnonnnnldgmnnnnnldglmmmmmldglmmmmmmmmnny","..zxvvvussuuuuuuussuuuuuutpptttttttppttttttpopppppppttuvz..",".....zzzyyyyyyyyyyyyyyyyyyyxxxxxxxxxxxxxxxxxxxxxxxxyzz....."]},{"L":41,"rows":[".......zwrrrrqqrrrrrrrqqrrrrrrrqwz.......","...wgefffffecdffffffecdffffffecdfffegw...",".liijjjjjjedgjjjjjiedgjjiiihedghhhhhhffi.","ztpppooonggnooonnldgmnnnnnldglmmmmmmmmnny","..zxvvvussuuuuuutpptttttttpptttpptttuvz..",".....zzzyyyyyyyyyyyxxxxxxxxxxxxxxyzz....."]}],"face":["","b","ac","abc","kack","kabck","kabbck"],"plain":0,"tint":["#FFD678FF","#C47828FF"],"cr":"#FFECBE"},{"n":"CUCUMBER","h":5,"k":26,"pal":"a c #F0FFD0\nb c #C4EEA0\nc c #8AD49A\nd c #89D099\ne c #88CE97\nf c #88CA96\ng c #5EAC5F\nh c #5EA95E\ni c #5DA85D\nj c #5DA55C\nk c #2C9642\nl c #1D9039\nm c #1B8A37\nn c #1A8435\no c #1A7E33\np c #1C7231\nq c #146B29\nr c #136729\ns c #166128\nt c #116027\nu c #0F5121\nv c #0E4C1E\nw c #0E4A1D\nx c #0D471D\ny c #0C431A","v":[{"L":47,"rows":[".sjjjjjjjjjjjjiiiiiiiiihhhhhhhhhgggggggggggggp.","pfffffffffffffffffffeefeeeeeddddddddddcccccccep","pppoooooooooooonnonnnnonnmnommmmnmmllnllllmlllo","wttttttttttttttrrtrrrrtrrrrtqqqqrqqqqrqqqqqqqqu",".yxyyyyxyyyyxyxxxwxxxxvwwwwvwwwvvvvvvuvvvvuuvy."]},{"L":55,"rows":[".sjjjjjjjjjjjjjjjiiiiiiiiiihhhhhhhhhhhgggggggggggggggp.","pfffffffffffffffffffffffeeeeeeeeedddddddddddcccdcccccep","pppoooopooooooooooonnnonnnnonmmmnmmmmnmmmlnmlllnllllmlo","wttttttttttttttttttrrrtrrrrtrrrrrqqqqrqqqqrqqqqrqqqqqqu",".yxyyyyxyyyyxyyyxxxxxxvwxxwvwwwwvwwwwvvvvvvvvvvuvvvuuy."]}],"face":["","a","bb","bab","kaak","kbabk"],"plain":1,"tint":["#78E26EFF","#22963EFF"],"cr":"#C4EEA0"},{"n":"AUBERGINE","h":8,"k":26,"pal":"a c #F5F1C6\nb c #F2EEC2\nc c #EFEBBD\nd c #EBE7B8\ne c #E8E4B4\nf c #D3B5E8\ng c #C59CE1\nh c #B68BD3\ni c #639B69\nj c #B177D8\nk c #9E65C5\nl c #725F83\nm c #2B5930\nn c #823CB4\no c #7A3FA2\np c #7435A0\nq c #6A3390\nr c #632A8A\ns c #542D71\nt c #532374\nu c #502270\nv c #451D60\nw c #3F1B57\nx c #301B3F\ny c #230F31","v":[{"L":39,"rows":[".....................xvqnkjjjjjjjjjjo..","...............xskjjhggffffffffffffffg.","....mmmmsokjhggffffffgghhhjjjjjjjjjjhgl","...iiiiihgghhhkkknoooppppppppppppppppok","..ymmsrqqqrrrrrrrrrrrrrrrrrrrrrrrrrrrrr","mmmmmmvuuuuuuuuuuuuuuuuuuutttttttttttux","yyymmmmmxwwwwwwwwwwwwwwvvvvvvvvvvvvvvw.","............yyyyyyyyyyyxxxxxxxxxxxxxy.."]},{"L":29,"rows":["................wqnjjjjjjjo..","...........wqjjggffffffffffg.","...mmmqkjhgffffgghhjjjjjjjhgl","..iiiihghhkknooopppppppppppok","..mmsqqqrrrrrrrrrrrrrrrrrrrrr","mmmmvuuuuuuuuuuuuuuttttttttux","yymmmmxwwwwwwwwwwvvvvvvvvvvw.",".........yyyyyyyyxxxxxxxxxy.."]}],"face":["","c","ae","ace","nbdn","nbcen","nacden","nabcden","nabcdeen"],"plain":0,"tint":["#C482F0FF","#7A34AAFF"],"cr":"#F0ECC4"},{"n":"FISH","h":7,"k":27,"pal":"a c #EDF5FA\nb c #ECF4FA\nc c #EBF4FA\nd c #E6EEF5\ne c #E2EAF0\nf c #FFAA88\ng c #CCDDEC\nh c #BCD2E8\ni c #B6CFE7\nj c #A1CFF2\nk c #A4C5E3\nl c #A1ABB4\nm c #83C4F1\nn c #58A4DF\no c #FF7A5C\np c #5F93C7\nq c #548CC8\nr c #748897\ns c #4F8DC9\nt c #4B88C5\nu c #4784C2\nv c #467EB3\nw c #4E7292\nx c #456077\ny c #304557\nz c #1F2F3E","v":[{"L":55,"rows":["........zyyvvvvvvvvxyyzz.............................yw","...yqsstttuuuuuuuuuuuuttssssqpwwyyz.............zwmmmmm",".stuuqyxqptquuqpqqpptqpttqtuqtuttuututssvwyzzynnnnnnnw.","kiiihhrlhiihlkhhihhiihhihhihhiihiihiiiikkikkkkjjjjjjr..",".ebbabbaabaaigabbabbaabaabbaabaabbabbbddhlryyxnnnnnnnw.","...xgedbbbbbhgbbbbbbbbbbbdddeellxxy.............zwmmmmm","........yxxllllllllrxxyz.............................yw"]},{"L":41,"rows":["......zywvvvvvxyzz.....................zw","..yqsstuuvuuuuuuttsssqvwyz..........xmmmm","zttuwzqtpvtppqqpqtqquttuutuusswyzzunnnnw.","kiiikxihhpkhhihhihhiihiihhiiikkikkjjjjr..","zcbbabbableacbabbaabaabbabbbddlryylnnnnw.","..xedbbbbkebbbbbbbbdeeilxy..........xmmmm","......yxrlllllrxyz.....................zw"]}],"face":["","f","oo","ofo","qffe","qofoe","qoffoe","qoofooe"],"plain":0,"tint":["#96D6FFFF","#3C7CBEFF"],"cr":"#FF9678"},{"n":"CARROT","h":6,"k":27,"pal":"a c #FFD678\nb c #FF9E32\nc c #FF9523\nd c #FD8F20\ne c #90B53E\nf c #F88519\ng c #F17A14\nh c #DE7617\ni c #DB6F12\nj c #E26810\nk c #D46A10\nl c #CF630D\nm c #C55E0D\nn c #BA590C\no c #B1550B\np c #A2510C\nq c #9C4B0A\nr c #954709\ns c #8E4409\nt c #83490F\nu c #803F09\nv c #7A3A08\nw c #723808\nx c #6E3507\ny c #673207\nz c #492909","v":[{"L":47,"rows":["....z..........................................","..zdfddcchotzz.................................","eekikiijhgggfffdddfkttz........................","eeloonnnnmmmllkkijjjgggfgfddfkttzz.............","..qssssrrqqqqppppoooonnnmmlllkjjjggggfffmmmruy.","..xyyyyyywxxxxxxwvwwvvvvsuuusussssrrqqqqvvvyzz."]},{"L":39,"rows":[".......................................","...dfdccktyz...........................","eekikijgggfffdccktyz...................","eelnonnmmmllkkjjggggffddmtwz...........","..qsssrrrqqpppooonnnmmllljjgggfffkmmuy.","..xyyyyyywxxxwwwwuvvvuuussssrrrqquvvzz."]}],"face":["","a","bb","bab","jaaj","jbaaj","jbaabj"],"plain":0,"tint":["#FFBE54FF","#F67C16FF"],"cr":"#FFAA46"},{"n":"SAUSAGE","h":5,"k":26,"pal":"a c #FFB7A3\nb c #FFB39F\nc c #FFAF9B\nd c #FFA995\ne c #F2A493\nf c #E6A091\ng c #E19E90\nh c #DC9D8F\ni c #BF6E55\nj c #BC6D54\nk c #BA6C53\nl c #B0654F\nm c #BE462E\nn c #AE4631\no c #B2432D\np c #AB412B\nq c #A33E29\nr c #903624\ns c #843120\nt c #7A3222\nu c #792C1E\nv c #622518\nw c #5E2317\nx c #5A2216\ny c #531F14","v":[{"L":29,"rows":["..tkkkkkkkkjjjjjjiiiiiiiiit..",".lhhhhhghhggggffhgffffffgfel.","uqqqqqqqqqqppppqppooooppommmu",".yuuuuuusssssssssssssssrrrrv.","..yyyxxxxxxxxwwwwwwwvvvvvvy.."]},{"L":41,"rows":["..tkkkkkkkkkkkkkjjjjjjjjiiiiiiiiiiiiiit..",".lhhhhhhhhhggggghhggfffghffffffgffffeeel.","uqqqqqqqqqqqqqqqqpppppqqpooooopooooomoonu",".yuuuuuuuuutssusssssssssssssssrrrrrrrrrv.","..yyyyyyxxxxxxxxxxxxwwwwwwwwvvvvvvvvvvy.."]}],"face":["","c","ad","acd","mbdm","macdm"],"plain":1,"tint":["#FF9668FF","#CC4C32FF"],"cr":"#FFB4A0"},{"n":"ROLL CAKE","h":7,"k":26,"pal":"a c #FFFAEC\nb c #F3D190\nc c #F3C467\nd c #F5C057\ne c #EDB95D\nf c #F4B84C\ng c #E9B555\nh c #E3B051\ni c #D9A94B\nj c #D1A14D\nk c #C39844\nl c #B88E40\nm c #BF8649\nn c #AC863B\no c #A37F3A\np c #C17230\nq c #A07634\nr c #917235\ns c #8B6C30\nt c #B2692D\nu c #B0682C\nv c #7F632C\nw c #715827\nx c #695224\ny c #5E4921","v":[{"L":39,"rows":[".uuubmuumbtttbtttmmjmppmbpppampphbpppb.","yhhhcghgecgggcgeeedcdddccdddccddccccccy","rjjjjiiiiiiiiihhhhhhhgggggggddddddddddr","olllllllllkkkkkkkkkkkkkjjjjjjjjjiiiiiin","mqqqqqqqqoooooooooonnnnnnnnnnnnlllllllj","rvvvvvvvvvvvvvvvsssssssssssssrrrrrrrrrn","yyyyyyyyyyyyyxxxxxxxxxxxxxxxxxxwwwwwwwv"]},{"L":35,"rows":[".uuubmuumbtttbttpmmjmppmbpppamppeb.","yhhhcghgecgggceeeddccddccdddbcccccy","rjjjjiiiiiiihhhhhhhggggggdddddddddr","ollllllllkkkkkkkkkkkkjjjjjjjjiiiiin","mqqqqqqqooooooooonnnnnnnnnnnllllllk","rvvvvvvvvvvvvvssssssssssssrrrrrrrrn","yyyyyyyyyyyyxxxxxxxxxxxxxxxxwwwwwwv"]}],"face":["","u","uf","uff","ufaf","ufaff","ufafaf","ufafaff"],"plain":1,"tint":["#FFE496FF","#B0682CFF"],"cr":"#FFF0C8"},{"n":"TOFU","h":6,"k":27,"pal":"a c #FFFFFA\nb c #FEFEF7\nc c #FCFCF4\nd c #FBFAF1\ne c #FAF8EE\nf c #F8F6EA\ng c #F3F4E4\nh c #E6DDBD\ni c #E4DBBC\nj c #E1D9B9\nk c #DCD3B3\nl c #B7DAA5\nm c #D2C9AA\nn c #CEC5A6\no c #C7BD9E\np c #BFB596\nq c #BAB091\nr c #B6AC8D\ns c #B1A78A\nt c #ABA183\nu c #A69B7C\nv c #A09577\nw c #9C9173\nx c #978C6D\ny c #8F8365\nz c #847A5E","v":[{"L":29,"rows":[".gailaaaaaallaaaaaaaaaxiaaaa.","zjjjjjjjjjjjjjiiiiiiiiihhhhhy","tnnnnnnnnnnnnmmmmmmmmmmmmmmms","osrrrrrrqqqqqqpppppppppooooom","uwwwwwvvvvvuuuuutttttttsssssp","zzzzzzzzzzyyyyyyyxxxxxxwwwvvu"]},{"L":39,"rows":[".gailaaaaaallaaaaaaaaaxiaaaaaaaaalgaaa.","zjjjjjjjjjjjjjjjjjiiiiiiiiiiiihhhhhhhhy","tnnnnnnnnnnnnnnnnmmmmmmmmmmmmmmmmmmmmks","osrrrrrrrrqqqqqqqqqppppppppppppooooooom","uwwwwwwwvvvvvvuuuuuuuuttttttttsssssssrp","zzzzzzzzzzzzzzyyyyyyyyyxxxxxxxwwwwwvvvu"]}],"face":["","e","cf","beg","bdfg","bcefg","bcdefg"],"plain":1,"tint":["#FFFFF6FF","#B0A88CFF"],"cr":"#FFFFF6"},{"n":"SUSHI ROLL","h":6,"k":27,"pal":"a c #FFFFF8\nb c #BDD9CB\nc c #B9AF9C\nd c #619E8A\ne c #8A9986\nf c #659285\ng c #4C947C\nh c #FF8442\ni c #B27746\nj c #608474\nk c #41866F\nl c #1A6854\nm c #1A5949\nn c #185445\no c #175042\np c #164D3F\nq c #11483A\nr c #0F4336\ns c #0F4134\nt c #0E3D31\nu c #0D382D\nv c #0C362C\nw c #0B3229\nx c #0A2C24\ny c #092A22\nz c #092820","v":[{"L":41,"rows":[".bkggkgkgkkgkgkggkgkggkgkgkggkgkggkdkggb.","cbjfjffjdjffjdjdjffjdjffjdjdffdjdjfdjdjbc","hippqoppopopoopnpnoonpnonnomonnnmomnnmnih","hitttttsttstsssssrsrrsrsrrrrrqrqqrqrqqqih","eewwwwwwvwvvvvvvvvvvvvuuuuuuuuuuuuuututee",".ezyzyzzyzxzyyzxzxyyxzxyxxyxyxxxxxxxxxxe."]},{"L":59,"rows":[".bkggkgkgkkgkgkggkgkggkgkgkkgkgkggkgkggkgkgkggkgkggkgkgggb.","cbjfjffjdjffjdjfjffjdjffjdjffjdjdjffjdjffjdjdffdjdjffjdjdbc","hippqpppppoppppopoppopnpoopnpnoonpnonnomonnomomnnmomnmmnmih","hittttttttststsststsssssrssrsrsrrrrsrrrrrqrrqrqrqqrqrqqqqih","eewwwwwwwwwwwvwvvvvvvvvvvvvvvvvvuuuuuuuuuuuuuuuuuuuuututtee",".ezyzyzzyzyzyyzxzyzzxzxzyyzxzxyyxyxyxxyxyxxxxyxxxxxxxxxxwe."]}],"face":["","h","aa","aha","lhhl","lahal","lahhal"],"plain":1,"tint":["#60BE96FF","#165C4AFF"],"cr":"#FFFFF8"}],"times":[5,6,7,8,9,10,12],"crumbs":[[[-1,-3,0],[1,-3,1],[-2,-2,0],[2,-2,1],[-1,-3,0],[1,-2,1]],[[-3,-3,0],[3,-4,1],[-5,-2,0],[4,-1,1],[-1,-4,0],[1,-2,1]]],"chop":{"P":["####.","##.##","##.##","####.","##...","##..."],"E":["#####","##...","####.","##...","##...","#####"],"R":["####.","##.##","##.##","####.","##.##","##.##"],"F":["#####","##...","####.","##...","##...","##..."],"C":[".####","##...","##...","##...","##...",".####"],"T":["######","..##..","..##..","..##..","..##..","..##.."],"L":["##...","##...","##...","##...","##...","#####"],"A":[".###.","##.##","##.##","#####","##.##","##.##"],"N":["##..##","###.##","######","##.###","##..##","##..##"],"D":["####.","##.##","##.##","##.##","##.##","####."],"O":[".###.","##.##","##.##","##.##","##.##",".###."],"U":["##.##","##.##","##.##","##.##","##.##",".###."],"G":[".####","##...","##...","##.##","##.##",".####"],"H":["##.##","##.##","#####","##.##","##.##","##.##"],"I":["##","##","##","##","##","##"],"0":[".###.","##.##","##.##","##.##","##.##",".###."],"1":[".##","###",".##",".##",".##",".##"],"2":["####.","...##","..##.",".##..","##...","#####"],"3":["####.","...##",".###.","...##","...##","####."],"4":["##.##","##.##","##.##","#####","...##","...##"],"5":["#####","##...","####.","...##","...##","####."],"6":[".###.","##...","####.","##.##","##.##",".###."],"7":["#####","...##","..##.","..##.",".##..",".##.."],"8":[".###.","##.##",".###.","##.##","##.##",".###."],"9":[".###.","##.##","##.##",".####","...##",".###."]},"tones":{"PERFECT":["#FFF4D6","#FFE3AE","#FFD48B","#FFC56B","#FFB74B","#FFAA2C"],"CLEAN":["#DEFFE2","#B6F2C5","#93E7AD","#73DC95","#53D27E","#34C868"],"DECENT":["#FFFFFF","#E9EEF7","#D5DFF0","#C3D1E9","#B1C3E2","#A0B6DC"],"ROUGH":["#FFDEBA","#FFC695","#FFB075","#FF9C56","#FF8939","#FF761C"],"RUINED":["#FFB0A0","#FA9384","#F57A6B","#F06254","#EC4B3E","#E83428"],"GOLD":["#FFF4D6","#FFE3AE","#FFD48B","#FFC56B","#FFB74B","#FFAA2C"]},"walls":[{"pale":"#DEDEDDFF","sh":"#1C1C1D","hole":"#141414","col":["#2C2C2CFF","#2C2C2AFF","#323130FF","#28282AFF","#2E2E2EFF","#3A3832FF","#383530FF","#28282AFF","#29292AFF","#2F2E2EFF","#363430FF","#322F2BFF","#252526FF","#282726FF","#212120FF","#131313FF"],"p":"wall_0"},{"pale":"#DADCE0FF","sh":"#0E142A","hole":"#090D1B","col":["#252A41FF","#232840FF","#1F2640FF","#1C243FFF","#19223FFF","#17203EFF","#151F3EFF","#141E3EFF","#141E3EFF","#141E3DFF","#131D3CFF","#131D3BFF","#111A35FF","#0F1730FF","#0E152BFF","#0E0F16FF"],"p":"wall_1"},{"pale":"#DCDEDDFF","sh":"#1B2221","hole":"#0F1312","col":["#202828FF","#202828FF","#212929FF","#222B2AFF","#242D2CFF","#262F2EFF","#27312FFF","#283230FF","#283230FF","#27312FFF","#262F2DFF","#242C2BFF","#1F2726FF","#1A2121FF","#171C1CFF","#111313FF"],"p":"wall_2"},{"pale":"#E0E2DDFF","sh":"#2A311E","hole":"#202416","col":["#3D472BFF","#394329FF","#3B452AFF","#3C462BFF","#3A442AFF","#374128FF","#3A442AFF","#3F492DFF","#3E482CFF","#3A442AFF","#394329FF","#3D462BFF","#3D452BFF","#363E26FF","#2D3420FF","#1A1B14FF"],"p":"wall_3"},{"pale":"#DADDDEFF","sh":"#0C151B","hole":"#0A1115","col":["#13222AFF","#182830FF","#22323AFF","#16262EFF","#26363EFF","#17262EFF","#111F27FF","#101E26FF","#111F27FF","#13222AFF","#15252DFF","#16262DFF","#142128FF","#101C23FF","#0E181EFF","#0C0F13FF"],"p":"wall_4"},{"pale":"#DDE0DEFF","sh":"#1A251E","hole":"#121A15","col":["#27372DFF","#29392FFF","#2A3B30FF","#2B3C31FF","#2B3C31FF","#2A3B30FF","#29392FFF","#27372DFF","#26362CFF","#26352CFF","#25352BFF","#25342AFF","#212F26FF","#1D2A22FF","#1B261FFF","#131613FF"],"p":"wall_5"},{"pale":"#D9E0DDFF","sh":"#0B2E21","hole":"#04130E","col":["#124937FF","#124837FF","#124836FF","#124736FF","#0A291FFF","#114532FF","#104532FF","#104431FF","#104331FF","#09261CFF","#114635FF","#104334FF","#0E3C2EFF","#0D3529FF","#061B15FF","#141A18FF"],"p":"wall_6"},{"pale":"#DDE0DEFF","sh":"#17251D","hole":"#1D1F1B","col":["#263B2EFF","#253A2DFF","#253A2DFF","#263B2EFF","#40443BFF","#25382CFF","#213529FF","#213529FF","#22372AFF","#23382BFF","#25392CFF","#253A2DFF","#223428FF","#1D2D23FF","#19271EFF","#111613FF"],"p":"wall_7"},{"pale":"#DDDDDCFF","sh":"#171718","hole":"#161513","col":["#222224FF","#222224FF","#222224FF","#222224FF","#222224FF","#222224FF","#222224FF","#222224FF","#222224FF","#222224FF","#212123FF","#202022FF","#1D1D1FFF","#1A1A1CFF","#171719FF","#0C0C0EFF"],"p":"wall_8"},{"pale":"#DCDBDBFF","sh":"#191514","hole":"#16120F","col":["#251F1DFF","#251F1DFF","#251F1DFF","#251F1DFF","#251F1DFF","#251F1DFF","#251F1DFF","#251F1DFF","#251F1DFF","#251F1DFF","#241E1CFF","#241E1CFF","#201B19FF","#1D1816FF","#1A1514FF","#0C0A0AFF"],"p":"wall_9"}],"house":{"pale":"#DDDCDCFF","sh":"#101011","hole":"#14110E","col":["#1E1E21FF","#1E1E21FF","#1E1E21FF","#1E1E21FF","#1E1E21FF","#1E1E21FF","#1E1E21FF","#3F362BFF","#171719FF","#1E1E21FF","#1E1E20FF","#1E1E20FF","#1C1C1DFF","#1A191BFF","#181718FF","#0C0C0EFF"],"p":"wall_h"},"curtain":"#201F20FF","chopOut":225,"ruined":1900,"flash":367,"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4,"#":5},"smallGap":1,"xl":{"0":7,"1":4,"2":7,"3":7,"4":7,"5":7,"6":7,"7":7,"8":7,"9":7},"bold":{"A":6,"B":6,"C":6,"D":6,"E":5,"F":5,"G":6,"H":6,"I":4,"J":5,"K":6,"L":5,"M":9,"N":7,"O":6,"P":6,"Q":6,"R":6,"S":6,"T":6,"U":6,"V":7,"W":10,"X":6,"Y":6,"Z":6,"0":6,"1":6,"2":6,"3":6,"4":6,"5":6,"6":6,"7":6,"8":6,"9":6,"+":6,"-":3," ":4,"'":1,".":2},"normal":{"0":5,"1":5,"2":5,"3":5,"4":5,"5":5,"6":5,"7":5,"8":5,"9":5},"sd":{"w":[5,3,5,5,5,5,5,5,5,5],"r":[[14,27,27,27,27,27,14],[3,7,3,3,3,3,7],[14,27,3,6,12,24,31],[30,3,3,14,3,3,30],[3,7,11,19,31,3,3],[31,24,30,3,3,27,14],[14,24,24,30,27,27,14],[31,3,3,6,6,12,12],[14,27,27,14,27,27,14],[14,27,27,15,3,3,14]],"t":{"w":["#FFFFFF","#FFFCF7","#FFF7ED","#FFF2E1","#FFEDD5","#FFE8C8","#FFE2BA"],"d":["#6E6E70","#6D6C6C","#6C6A67","#6B6762","#6A645C","#696156","#685E50"],"g":["#FFECA0","#FDE492","#FADA7F","#F7CE6A","#F3C254","#F0B53C","#ECA824"],"l":["#96783A","#927437","#8C6E33","#85682E","#7F6229","#775B24","#70541E"]}},"cd":{"w":[7,5,7,7,7,7,7,7,7,7],"r":[[62,127,99,99,99,99,99,99,99,127,62],[6,14,30,6,6,6,6,6,6,31,31],[62,127,99,3,7,30,56,112,96,127,127],[62,127,99,3,30,30,3,3,99,127,62],[6,14,30,54,102,102,127,127,6,6,6],[127,127,96,96,126,127,3,3,99,127,62],[62,127,99,96,126,127,99,99,99,127,62],[127,127,3,6,6,12,12,24,24,24,24],[62,127,99,99,62,127,99,99,99,127,62],[62,127,99,99,99,127,63,3,99,127,62]],"t":["#FFF4DE","#FEF1D6","#FEECCB","#FDE6BF","#FCDFB0","#FBD8A1","#F9D191","#F8C980","#F7C16E","#F5B95B","#F4B048"]}};
 // ===== core.js =====
 const APP = D.app;
 const API = "http://localhost/api/";
@@ -16,6 +16,13 @@ const OFF = 300;                    // where elements wait off-screen
 const T = 20, STILL = 120;          // seconds an element lives without being sent again: moving parts, still parts
 const WHITE = "#FFFFFFFF", SOFT = "#FFFFFFB0", FAINT = "#FFFFFF66";
 const DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+function dayLabel(lt, today) {
+const a = Date.UTC(lt.getUTCFullYear(), lt.getUTCMonth(), lt.getUTCDate());
+const b = Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate());
+const ahead = Math.round((a - b) / 86400000);
+if (ahead === 0) return "Today";
+return ahead >= 7 ? lt.getUTCMonth() + 1 + "/" + lt.getUTCDate() : DAYS[lt.getUTCDay()];
+}
 const MONTHS = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
 let stopped = false;
 let busy = false;                   // a change of page or of game is running: no internet request starts meanwhile
@@ -427,13 +434,14 @@ for (let i = 0; i < els.length; i++) els[i].z_index -= 40;   // lifted one band 
 band -= 40;
 const whole = (await postAll(inOrder(els, 1).map((el) => wire(el, OFF, 0)))) && (await postAll(els.map((el) => wire(el))));
 const t0 = Date.now();
+const ms = /^side/.test(way) ? Math.round(D.roll * 11 / 6) : D.roll;    // (the curtain sideways has 11 frames, up / down 6)
 await post([cardAnim("zz_c1", way + "_in", 0)]);
-await sleep(D.roll - 30 - (Date.now() - t0));     // the request below needs about that long to take effect
+await sleep(ms - 30 - (Date.now() - t0));         // the request below needs about that long to take effect
 await drop(olds);
 if (whole) remember(els);
 else await show(els, true);
 await post([cardAnim("zz_c2", way + "_out", 0), cardAnim("zz_c1", way + "_in", OFF)]);
-await sleep(D.roll + 50);
+await sleep(ms + 50);
 await call("DELETE", "display/draw", JSON.stringify({ application_name: APP, element_ids: ["zz_c1", "zz_c2"] }));
 } finally {
 busy = false;
@@ -537,7 +545,7 @@ if (wake) wake();
 });
 // ===== slice.js =====
 (function () {
-const AMBER = "#FFC24AFF", GREY = "#969CAAFF", STEELC = "#C8CCD6FF", DARK = "#5A5E68FF";
+const AMBER = "#FFC24AFF", STEELC = "#C8CCD6FF";
 const SLOW = D.slow || 1;           // test builds: a round's time is this many times as long
 const TOP_Z = 2000000000;           // above every page
 const TEST = D.seed || D.food !== undefined;    // test builds write each round to the log
@@ -657,7 +665,7 @@ let w = -1;
 for (let i = 0; i < s.length; i++) w += D.chop[s[i]][0].length + 1;
 return w;
 }
-function chopXpm(s, tone, glint, word) {
+function chopXpm(s, tone, glint, word, sh) {
 const t = D.tones[tone], w = chopWidth(s), sq = word === "squash", n = sq ? 5 : 6, top = sq ? 1 : 0, lit = [];
 for (let r = 0; r < n; r++) lit.push([]);
 let x0 = 0;
@@ -667,12 +675,13 @@ for (let r = 0; r < n; r++) for (let k = 0; k < rows[0].length; k++) lit[r][x0 +
 x0 += rows[0].length + 1;
 }
 const grid = [];
-for (let y = 0; y < (word ? 7 : 8); y++) grid.push(new Array(w).fill(null));
+for (let y = 0; y < 8; y++) grid.push(new Array(w + 1).fill(null));
 for (let x = 0; x < w; x++) {
-for (let e = 0; e < (word ? 1 : 2); e++) {     // the light above (from the top row) and below (from the foot)
-const src = lit[e ? n - 1 : 0], c = 2 * (src[x] ? 1 : 0) + (src[x - 1] ? 1 : 0) + (src[x + 1] ? 1 : 0);
-if (c >= 1) grid[e ? 7 : top][x] = t[6 + 2 * e + (c >= 3 ? 0 : 1)];
+for (let gy = 0; gy < n; gy++) {
+if (sh && lit[gy][x] && !(lit[gy + 1] && lit[gy + 1][x + 1])) grid[top + gy + 2][x + 1] = sh;
 }
+}
+for (let x = 0; x < w; x++) {
 for (let gy = 0; gy < n; gy++) {
 if (!lit[gy][x]) continue;
 let c = t[sq ? SQ_TONE[gy] : gy];
@@ -701,7 +710,9 @@ function tag(els, p) {
 for (let i = 0; i < els.length; i++) els[i].id = p + "_" + els[i].id;
 return els;
 }
-const black = () => rect("bg", 0, 0, 72, 16, "#000000FF", 0);
+const wallEl = (w) => film("wl", w.p, 0, 0, 0, false);
+const foodWall = () => D.walls[R.at];
+const onWall = (els, w) => [wallEl(w)].concat(els);
 const startMark = (id) => film(id, "start", 33, 0, 4, true);
 function hints(els, guide) {
 els.push(startMark("u1"));
@@ -745,12 +756,12 @@ return '{"id":"' + id + '","type":"animation","path":"animations/' + name + '.an
 }
 const COVER_Z = 2147481000;
 function cover(h) {
-return ['{"id":"zz_k1","type":"rectangle","x":0,"y":0,"width":72,"height":' + Math.max(1, h) + ',"fill":"solid","fill_colors":["#000000FF"],' +
+return ['{"id":"zz_k1","type":"rectangle","x":0,"y":0,"width":72,"height":' + Math.max(1, h) + ',"fill":"solid","fill_colors":["' + D.curtain + '"],' +
 '"border_width":0,"timeout":' + STILL + ',"z_index":' + COVER_Z + "}",
 '{"id":"zz_k2","type":"rectangle","x":' + (h < 16 ? 0 : OFF) + ',"y":' + Math.min(15, h) + ',"width":72,"height":1,"fill":"solid",' +
 '"fill_colors":["#ECF4FFFF"],"border_width":0,"timeout":' + STILL + ',"z_index":' + (COVER_Z + 1) + "}"];
 }
-const coverOff = () => ['{"id":"zz_k1","type":"rectangle","x":' + OFF + ',"y":0,"width":72,"height":16,"fill":"solid","fill_colors":["#000000FF"],' +
+const coverOff = () => ['{"id":"zz_k1","type":"rectangle","x":' + OFF + ',"y":0,"width":72,"height":16,"fill":"solid","fill_colors":["' + D.curtain + '"],' +
 '"border_width":0,"timeout":' + STILL + ',"z_index":' + COVER_Z + "}", cover(16)[1]];
 async function fall() {
 await send(cover(3));
@@ -765,6 +776,24 @@ await sleep(D.chopOut + 40);
 await wipe(["zz_c2"]);
 }
 let onPage = "boot";
+let keptAt = 0;
+function fresh(els) {
+const out = [], now = Date.now();
+keptAt = 0;
+for (let i = 0; i < els.length; i++) {
+const s = wire(els[i]), old = live.get(els[i].id);
+if (els[i].id === "wl" && old && old.s === s && now - old.t < 400 * STILL) {
+keptAt = old.t;
+continue;
+}
+out.push(s);
+}
+return out;
+}
+function remembered(els) {
+remember(els);
+if (keptAt && live.has("wl")) live.get("wl").t = keptAt;
+}
 async function draw(key, els, made) {
 if (key === onPage) return show(els);
 onPage = key;
@@ -774,10 +803,10 @@ const olds = [], mine = {};
 await fall();
 for (let i = 0; i < els.length; i++) mine[els[i].id] = 1;
 for (const id of live.keys()) if (!mine[id]) olds.push(id);
-const sent = await postAll(els.map((el) => wire(el)));
+const sent = await postAll(fresh(els));
 if (made) made();
 await drop(olds);
-if (sent) remember(els);
+if (sent) remembered(els);
 else await show(els, true);
 await part();
 } finally {
@@ -790,18 +819,19 @@ async function putUnder(key, els) {
 const olds = [], mine = {};
 for (let i = 0; i < els.length; i++) mine[els[i].id] = 1;
 for (const id of live.keys()) if (!mine[id]) olds.push(id);
-const sent = await postAll(els.map((el) => wire(el)));
+const sent = await postAll(fresh(els));
 await drop(olds);
-if (sent) remember(els);
+if (sent) remembered(els);
 else await show(els, true);
 onPage = key;
 }
 function titleEls() {
-return tag(hints([film("bg", "title", 0, 0, 0, false), film("gl", "glint", 0, 0, 2)], true), "t");
+return onWall(tag(hints([film("bg", "title", 0, 0, 1, false), film("gl", "glint", 0, 0, 2)], true), "t"), D.house);
 }
-function wordsEls(top, word) {
-return tag([black(), small("c1", top, 36 - (smallWidth(top) >> 1), -1, GREY),
-big("c2", word, 36 - (textWidth(word, "bold") >> 1), 5, AMBER)], "q");
+function wordsEls(top, word, w) {
+w = w || D.house;
+return onWall(tag([small("c1", top, 36 - (smallWidth(top) >> 1), -1, w.pale),
+big("c2", word, 36 - (textWidth(word, "bold") >> 1), 5, AMBER)], "q"), w);
 }
 const GUIDE = 5;
 let gpage = 0;
@@ -879,8 +909,8 @@ busy = false;
 }
 keys();
 }
-async function card(top, word, ms) {
-await draw("card " + word, wordsEls(top, word));
+async function card(top, word, ms, w) {
+await draw("card " + word, wordsEls(top, word, w));
 await sleep(ms || 1000);
 }
 function cutsEls(n, shown) {
@@ -889,9 +919,14 @@ const x0 = 36 - ((wn + 4 + wc) >> 1), p = Math.floor((41 - n) / (n + 1)), w = (n
 const strip = rect("st", sx, 11, w, 3, R.food.tint[0], 1);
 strip.fill = "gradient_v";
 strip.fill_colors = R.food.tint;
-const els = [black(), big("n", "" + n, x0, 0, AMBER), big("w", word, x0 + wn + 4, 0, WHITE), strip];
-for (let i = 0; i < 6; i++) els.push(rect("k" + i, i < shown ? sx + (i + 1) * p + i : OFF, 11, 1, 3, "#000000FF", 2));
-return tag(els, "c");
+const wl = foodWall(), els = [big("n", "" + n, x0, 0, AMBER), big("w", word, x0 + wn + 4, 0, WHITE), strip];
+for (let i = 0; i < 6; i++) {                    // a notch shows the wall through the strip
+const k = rect("k" + i, i < shown ? sx + (i + 1) * p + i : OFF, 11, 1, 3, wl.col[11], 2);
+k.fill = "gradient_v";
+k.fill_colors = [wl.col[11], wl.col[13]];
+els.push(k);
+}
+return onWall(tag(els, "c"), wl);
 }
 async function cutsCard() {
 await draw("cuts", cutsEls(R.N, 0));
@@ -972,12 +1007,19 @@ function pieceData(a, b) {
 const rows = R.rows, w = b - a;
 const fl = a > 0 ? spanAt(a) : null, fr = b < R.L && w > 1 ? spanAt(b - 1) : null;
 const fa = fl ? R.food.face[fl[1] - fl[0] + 1] : "", fb = fr ? R.food.face[fr[1] - fr[0] + 1] : "";
-let out = "! XPM2\n" + w + " " + rows.length + " " + R.food.k + " 1\n. c none\n" + R.food.pal;
+let out = "! XPM2\n" + (w + 1) + " " + rows.length + " " + (R.food.k + 1) + " 1\n. c none\n" + R.food.pal + "\n~ c " + foodWall().sh;
+let prev = null;
 for (let r = 0; r < rows.length; r++) {
 let s = rows[r].slice(a, b);
 if (fl && r >= fl[0] && r <= fl[1] && s.charAt(0) !== ".") s = fa.charAt(r - fl[0]) + s.slice(1);
 if (fr && r >= fr[0] && r <= fr[1] && s.charAt(w - 1) !== ".") s = s.slice(0, w - 1) + fb.charAt(r - fr[0]);
-out += "\n" + s;
+let line = "";
+for (let x = 0; x <= w; x++) {
+const c = x < w ? s.charAt(x) : ".";
+line += c === "." && prev && x > 0 && prev.charAt(x - 1) !== "." ? "~" : c;
+}
+out += "\n" + line;
+prev = s;
 }
 return out;
 }
@@ -1045,10 +1087,10 @@ return el;
 function pipsEl() {
 let rows = "";
 for (let i = R.N - 1; i >= 0; i--) rows += "\n" + (i < R.N - R.cuts.length ? "aa" : "bb") + (i > 0 ? "\n.." : "");
-return bitmap("g_pp", "! XPM2\n2 " + (2 * R.N - 1) + " 3 1\n. c none\na c #C8D6EC\nb c #343A46" + rows, 68, 12 - 2 * R.N, 4);
+return bitmap("g_pp", "! XPM2\n2 " + (2 * R.N - 1) + " 3 1\n. c none\na c #C8D6EC\nb c " + foodWall().hole + rows, 68, 12 - 2 * R.N, 4);
 }
 function playEls() {
-const els = [rect("g_bg", 0, 0, 72, 16, "#000000FF", 0), rect("g_bb", 3, 12, 66, 1, "#7A4A24FF", 1), boardEl(0), pipsEl()];
+const els = [wallEl(foodWall()), rect("g_bb", 3, 12, 66, 1, "#7A4A24FF", 1), boardEl(0), pipsEl()];
 for (let i = 0; i < R.pieces.length; i++) els.push(pieceEl(R.pieces[i], 0));
 els.push(fxOff(), timeEl(R.from));
 return els.concat(knifeEls());
@@ -1115,8 +1157,9 @@ return "time";
 }
 function pauseEls() {
 const quit = "BACK: QUIT";
-return tag([black(), startMark("u"), small("a", "RESUME", 21, 3, AMBER),
-small("b", quit, 36 - (smallWidth(quit) >> 1), 9, GREY)], "z");
+const wl = foodWall();
+return onWall(tag([startMark("u"), small("a", "RESUME", 21, 3, AMBER),
+small("b", quit, 36 - (smallWidth(quit) >> 1), 9, wl.pale)], "z"), wl);
 }
 async function pauseCard() {
 while (!stopped) {
@@ -1178,13 +1221,16 @@ const wn = textWidth("" + pct, "bold"), x0 = 36 - ((wn + 1 + 4 + 5 + smallWidth(
 return { n: x0 + wn + 1, p: x0 + wn + 1, l: x0 + wn + 10 };
 }
 function resultEls(pct, line, lay, word, at, run) {
-const els = [black(), still(text("n", "" + pct, "bold", lay.n, 6, WHITE, "top_right", 4)), small("p", "%", lay.p, 8, GREY),
-small("l", line, lay.l, 8, run ? AMBER : GREY)];
+const wl = foodWall();
+const els = [still(text("n", "" + pct, "bold", lay.n, 6, WHITE, "top_right", 4)), small("p", "%", lay.p, 8, wl.pale),
+small("l", line, lay.l, 8, run ? AMBER : wl.pale)];
 const w = chopWidth(word), vx = 36 - ((w + 1) >> 1), edge = at === 2 || at === 4;
-els.push(bitmap("v", chopXpm(word, word, undefined, at === 8 ? "squash" : word), at < 0 ? OFF : vx, 0, 3),
-rect("vc", edge ? vx - 2 : OFF, at + 1, w + 4, Math.max(1, 7 - at), "#000000FF", 4),
-rect("ve", edge ? vx - 2 : OFF, at + 1, w + 4, 1, "#ECF4FFFF", 5));
-return tag(els, "r");
+const vc = rect("vc", edge ? vx - 2 : OFF, at + 1, w + 4, Math.max(1, 7 - at), wl.col[Math.max(0, at + 1)], 4);
+vc.fill = "gradient_v";                          // (the cover is the wall's own colours: it hides what is under it)
+vc.fill_colors = [wl.col[Math.max(0, at + 1)], wl.col[7]];
+els.push(bitmap("v", chopXpm(word, word, undefined, at === 8 ? "squash" : word, wl.sh), at < 0 ? OFF : vx, 0, 3),
+vc, rect("ve", edge ? vx - 2 : OFF, at + 1, w + 4, 1, "#ECF4FFFF", 5));
+return onWall(tag(els, "r"), wl);
 }
 async function showResult(got, timeUp) {
 const word = verdict(got), steps = [0.3, 0.55, 0.75, 0.88, 0.96, 1];
@@ -1219,9 +1265,9 @@ await sleep(Math.max(250, 1000 - cut));
 return true;
 }
 function overEls(total, line, colour, glint) {
-const els = hints([black()]);
-els.push(bitmap("n", chopXpm("" + total, "GOLD", glint), 1, 8, 3), small("l", line, 72, 8, colour || GREY, "top_right"));
-return tag(els, "o");
+const els = hints([]);
+els.push(bitmap("n", chopXpm("" + total, "GOLD", glint, undefined, D.house.sh), 1, 8, 3), small("l", line, 72, 8, colour || D.house.pale, "top_right"));
+return onWall(tag(els, "o"), D.house);
 }
 async function shine(line) {
 const w = chopWidth("" + game.total);
@@ -1234,9 +1280,9 @@ await show(overEls(game.total, line[0], line[1]));
 }
 function overLines() {
 const n = game.round - 1;
-const rounds = [n + (n === 1 ? " ROUND" : " ROUNDS"), GREY];
+const rounds = [n + (n === 1 ? " ROUND" : " ROUNDS"), D.house.pale];
 if (!newBest && prevBest === 0) return [rounds, rounds];     // (nothing scored yet, ever: no best to show)
-return [rounds, newBest ? ["NEW BEST", AMBER] : ["BEST " + prevBest, GREY]];
+return [rounds, newBest ? ["NEW BEST", AMBER] : ["BEST " + prevBest, D.house.pale]];
 }
 async function gameOver() {
 if (TEST) console.log(APP + " ruin");
@@ -1254,13 +1300,14 @@ const lines = overLines();
 busy = true;
 try {
 await send([topFilm("zz_ru", "ruined", 0, TOP_Z)]);
-await sleep(D.ruined + 150);
-await putUnder("over", overEls(0, lines[0][0], lines[0][1]));
-await send([topFilm("zz_ro", "ruined_out", 0, TOP_Z + 1)]);      // (the same picture for its first 0.4 s)
-await sleep(200);
+const t0 = Date.now(), away = [];
+for (const [id, v] of live) if (id.startsWith("r_")) away.push(wire(v.el, OFF - v.el.x + 1, 0));
+await send(away);
+await sleep(D.ruined + 150 - (Date.now() - t0));
+await fall();                                  // then a page change, as everywhere, to the end on the house wall
 await wipe(["zz_ru"]);
-await sleep(D.ruinedOut - 200 + 60);
-await wipe(["zz_ro"]);
+await putUnder("over", overEls(0, lines[0][0], lines[0][1]));
+await part();
 } finally {
 busy = false;
 }
@@ -1286,7 +1333,7 @@ newRound();
 if (!R.food.plain && !st.hint) {               // the first food whose shape misleads: the rule, once
 st.hint = 1;
 save();
-await card("EQUAL", "LENGTH", 1300);
+await card("EQUAL", "LENGTH", 1300, foodWall());
 }
 await cutsCard();
 let how = "pause";
@@ -1307,21 +1354,21 @@ game.round++;
 where = "title";                                 // ("Start over": the game is dropped, the next step clears)
 }
 function scoresEls(top, off) {
-const els = [black()], n = st.best.length;
+const els = [], n = st.best.length, pale = D.house.pale;
 if (!n) {
-els.push(small("no", "NO GAMES YET", 36 - (smallWidth("NO GAMES YET") >> 1), 3, GREY));
-return tag(els, "b");
+els.push(small("no", "NO GAMES YET", 36 - (smallWidth("NO GAMES YET") >> 1), 3, pale));
+return onWall(tag(els, "b"), D.house);
 }
 for (let i = Math.max(0, top - 1); i < Math.min(n, top + 3); i++) {
 const e = st.best[i], y = 7 * (i - top) + off, day = local(e.t), fresh = e.t === st.last;
 if (y < -6 || y > 13) continue;
-els.push(small("s" + i, "" + e.s, 18, y, fresh ? AMBER : WHITE, "top_right"), small("r" + i, "RD " + e.r, 23, y, fresh ? AMBER : GREY),
-small("d" + i, MONTHS[day.getUTCMonth()] + " " + day.getUTCDate(), 69, y, GREY, "top_right"));
+els.push(small("s" + i, "" + e.s, 18, y, fresh ? AMBER : WHITE, "top_right"), small("r" + i, "RD " + e.r, 23, y, fresh ? AMBER : pale),
+small("d" + i, MONTHS[day.getUTCMonth()] + " " + day.getUTCDate(), 69, y, pale, "top_right"));
 }
 if (n > 2) {
-els.push(rect("tr", 70, 2, 1, 12, "#282C36FF", 1), rect("th", 70, 2 + Math.round(top * 8 / (n - 2)), 1, 4, STEELC, 2));
+els.push(rect("tr", 70, 2, 1, 12, D.house.hole + "FF", 1), rect("th", 70, 2 + Math.round(top * 8 / (n - 2)), 1, 4, STEELC, 2));
 }
-return tag(els, "b");
+return onWall(tag(els, "b"), D.house);
 }
 async function scores() {
 where = "scores";
