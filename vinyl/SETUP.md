@@ -1,11 +1,11 @@
 # Vinyl: setting it up, step by step
 
-Vinyl shows the song you are listening to as a record player on your BUSY Bar, with the lyrics beside it.
+Vinyl shows the song you are listening to as a record player on your BUSY Bar, with the song's name beside it.
 
 The bar cannot hear music. Something has to tell it what is playing. Nothing is downloaded by itself when you
 install Vinyl: this page is everything you need. Every command on it is shown in full and does only what the
 sentence beside it says. No command asks for your password, and nothing is sent anywhere except between your own
-Mac, your own bar and (for the lyrics) lrclib.net, or (way 2) Spotify.
+Mac and your own bar, or (way 2) between your bar and Spotify.
 
 ## Which way is yours?
 
@@ -139,7 +139,7 @@ from step 4 into **Vinyl for Mac address** and **Vinyl for Mac code**.
 The bar will ask Spotify itself what your account is playing. For that, Spotify wants you to register a small "app"
 of your own, free, once. You do all of it in your phone's browser and in the BUSY app.
 
-What you get: the song, the record and the lyrics for whatever your Spotify account plays, on any device. Pause,
+What you get: the song and its record for whatever your Spotify account plays, on any device. Pause,
 play and volume from the bar need **Spotify Premium**. An iPhone does not let its volume be set from outside.
 
 Keep two things open on your phone: the browser, and the BUSY app.
@@ -246,7 +246,6 @@ While nothing is set up, the bar shows four notes that you turn with Start or th
 | It worked yesterday, not today | Your Mac may have got another address from the router. Plug the cable in once (it pairs again by itself). |
 | A Terminal window says `I cannot open port 8765` | Vinyl for Mac is already running (installed, or in another window). One is enough. |
 | The wrong thing is shown (a video instead of your music) | Pause the other player. Music wins over a video, and of two music players the one that started last. |
-| No lyrics for a song | See "Lyrics" below. |
 | Start on the bar does not pause the music | A few players do not listen to the Mac's play / pause key. Nothing to do. |
 | You typed the address and code by hand and it does not connect | Check both. After eight wrong tries Vinyl for Mac ignores that bar for a minute. |
 
@@ -255,41 +254,31 @@ While nothing is set up, the bar shows four notes that you turn with Start or th
 - The app opens on its **main screen**: its name, a mark under Start and the word GUIDE at the knob. **Start**
   enters. Pressing the knob (**OK**) opens the guide to the controls. **Back** leaves. Left alone, it enters by itself
   after four seconds.
-- **Start** (the big button on top): play / pause. The record and the arm stop at once; the lyrics stay where they
-  are.
+- **Start** (the big button on top): play / pause. The record and the arm stop at once; the song's name stays where
+  it is.
 - **Turn the knob**: the volume. (If it feels the wrong way round, change **Volume knob** in the settings.)
-- **OK** (press the knob): the next view. LYRICS, SONG INFO (title, artist, album, one at a time) or WAVES (a ribbon
-  of light; an animation, the bar cannot hear the music). The view stays until you press OK again.
+- **OK** (press the knob): the next view. SONG INFO (title, artist, album, one at a time) or WAVES (a ribbon of
+  light; an animation, the bar cannot hear the music). The view stays until you press OK again.
 - **Back**: leave the app.
 - Each album has its own record: the same album always gets the same one. A video on the Mac becomes a film
   projector.
 
-## Lyrics
+## Names
 
-Lyrics come from [lrclib.net](https://lrclib.net), a free public service. There is no account and nothing to set up.
-The bar needs Wi-Fi for them. lrclib.net is filled in by its users: it has timed lyrics for many songs, well-known
-ones above all, but not for every song. For a song it does not have (or has only without timing), the view LYRICS
-says NO LYRICS FOUND for a moment and then shows the song's title, artist and album in turn; the next song with
-lyrics shows them again. LYRICS OFFLINE means lrclib.net could not be reached: the bar asks again later.
 A name too long for two rows scrolls up, a row at a time.
 
 The bar's small letters are Latin capitals only. It cannot show Chinese, Japanese or Korean characters, nor
-Cyrillic, Greek or Arabic. A song with such lyrics says CAN'T SHOW THIS SCRIPT and shows its names instead; a title
-in such letters is replaced by the artist or the album if those are in Latin letters.
-
-The lyrics of the last twenty songs are kept on the bar, so a song you play again has them at once.
+Cyrillic, Greek or Arabic. A title in such letters is replaced by the artist or the album if those are in Latin
+letters.
 
 ## Settings
 
 - **Spotify client ID, Spotify client secret, Spotify code** (and **Spotify code, the rest**): way 2.
 - **Spotify refresh token**: only if you already have one.
 - **Vinyl for Mac address, Vinyl for Mac code**: only if you never plug the bar into the Mac.
-- **Lyrics**: on. Off: title and artist only.
-- **Words timing**: Normal. Earlier or Later moves the lyrics by 0.15 seconds if they feel late or early.
 - **Volume knob**: Normal. Reversed: the knob turns the volume the other way round.
-- **Karaoke colour**: off. On: the line being sung fills with the record's colour.
-- **Start over**: flip this switch, either way, to clear everything the app has kept (the stored lyrics, the chosen
-  view, what it got from Spotify for your code) and see the guide again. The pairing with the Mac stays.
+- **Start over**: flip this switch, either way, to clear everything the app has kept (the chosen view, what it got
+  from Spotify for your code) and see the guide again. The pairing with the Mac stays.
 
 ## What Vinyl for Mac does, exactly
 

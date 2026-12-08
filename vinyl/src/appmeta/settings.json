@@ -26,12 +26,6 @@
       "max_length": 255,
       "description": "Only if you already have one. Otherwise leave it empty and use Spotify code."
     },
-    "lyrics": {
-      "label": "Lyrics",
-      "type": "boolean",
-      "default": true,
-      "description": "Synced lyrics from lrclib.net (free, no account). Off: title and artist only."
-    },
     "helper_addr": {
       "label": "Vinyl for Mac address",
       "type": "string",
@@ -64,26 +58,6 @@
       "max_length": 255,
       "description": "Only if the first field did not take the whole address: what was left over."
     },
-    "timing": {
-      "label": "Words timing",
-      "type": "enum",
-      "default": "normal",
-      "options": [
-        {
-          "value": "earlier",
-          "label": "Earlier"
-        },
-        {
-          "value": "normal",
-          "label": "Normal"
-        },
-        {
-          "value": "later",
-          "label": "Later"
-        }
-      ],
-      "description": "When the lyrics change. Normal: a quarter of a second before the voice. Earlier and Later move it by 0.15 s."
-    },
     "knob": {
       "label": "Volume knob",
       "type": "enum",
@@ -99,12 +73,6 @@
         }
       ],
       "description": "Which way the knob turns the volume up. Reversed: the other way round."
-    },
-    "colour": {
-      "label": "Karaoke colour",
-      "type": "boolean",
-      "default": false,
-      "description": "The line being sung fills with the record's colour from left to right. The words' times are known line by line only, so the colour runs evenly."
     },
     "start_over": {
       "label": "Start over",

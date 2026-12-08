@@ -2,7 +2,7 @@
   "name": "vinyl",
   "private": true,
   "version": "1.0.0",
-  "description": "What is playing, as a record player on the BUSY Bar, with the lyrics in two rows, karaoke style.",
+  "description": "What is playing, as a record player on the BUSY Bar: the song's names or a ribbon of light beside a turning record.",
   "author": "Dennis Zhang",
   "license": "MIT",
   "type": "module",

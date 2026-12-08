@@ -1,19 +1,20 @@
 // Vinyl: what you are listening to, as a record player on the BUSY Bar. A record turns while the music plays, the
-// arm comes down on it and lifts again; beside it the lyrics in two rows, karaoke style, over a thin line that shows
-// how far the song is. A video becomes a film projector. Start plays and pauses, turning the knob is the volume.
+// arm comes down on it and lifts again; beside it the song's title, artist and album, or a ribbon of light in the
+// record's colours, over a thin line that shows how far the song is. A video becomes a film projector. Start plays
+// and pauses, turning the knob is the volume, OK changes the view.
 // What is playing comes from Vinyl for Mac, a small program on the listener's Mac (helper/vinyl_helper.py: it writes
 // now.json into the app's storage while the bar is on its cable, and answers the app over Wi-Fi after that), or from
-// the listener's own Spotify keys in the app's settings; the words come from lrclib.net. See SETUP.md.
+// the listener's own Spotify keys in the app's settings. See SETUP.md.
 //
 // This file is generated from the author's working sources (one file, so that the bar has one script to read):
 // D = generated data (the records' colours, lengths of the films, widths of the bar's letters), then the bar
 // (its API, controls, drawing: shared with the author's other apps, not all of it is used here), then the app:
-// texts and how they are cut to the rows, drawing, the pages of words, the two sources (helper, Spotify), the
-// words and their store, the karaoke rows, the line of the song's time, the volume, the ribbon of waves, the signs of
+// texts and how they are cut to the rows, drawing, the pages of words, the two sources (helper, Spotify), a song's
+// end, the line of the song's time, the volume, the ribbon of waves, the signs of
 // the connection, the guide to the controls (a book of pages the listener turns), the main screen, the set-up notes,
 // the turntable and the projector, the controls, the settings and "Start over", the start (the author's mark first).
 
-const D = {"app":"io.github.windagh.vinyl","name":"Vinyl","setup":4,"recs":[["#FF7064FF"],["#FFC648FF"],["#7ABCFFFF"],["#78E8BEFF"],["#FF6870FF"],["#7CA4FFFF"],["#FFBE54FF"],["#CC9CFFFF"],["#FF7C80FF"],["#60E2D6FF"],["#96D6FFFF"],["#9CE878FF"],["#FF9278FF"],["#FF92B2FF"],["#FFAC5CFF"],["#FFBE5AFF"],["#C4E0FFFF"],["#FFCE78FF"],["#DCBEFFFF"],["#FF8068FF"],["#96AAFFFF"],["#82C8FAFF"],["#FF8096FF"]],"ms":{"up":2600,"down":2250,"in":500,"out":650,"armIn":2700,"armOut":2100,"armInQ":900,"armOutQ":750,"reel":3000,"veilIn":400,"veilOut":650,"dimIn":150,"dimOut":250,"titleOut":1000,"splash":1500},"arms":5,"guide":{"pages":5,"next":[52,0],"setup":4,"setupNext":[69,0],"code":[84,8]},"waves":["gentle","flowing","lively"],"words":{"setup":[["GET THE VINYL","APP FOR MAC"],["PAIR BY USB","JUST ONCE"],["NO MAC?","USE SPOTIFY"],["HOW TO SET UP","ON BACK SCREEN"]],"found":["MAC","CONNECTED"],"guide":["PLAY","VOLUME","VIEW","EXIT","ENJOY!"],"name":"VINYL","guidecue":"GUIDE","play":"PLAY","pause":"PAUSE","lyrics":"LYRICS","info":"SONG INFO","waves":"WAVES","offline":"OFFLINE","online":"BACK ONLINE","nomac":["MAC","NOT FOUND"],"nowifi":["NO WI-FI",""],"nothing":["NOTHING","PLAYING"],"paused":"PAUSED","volume":"VOLUME","badkey":["CHECK YOUR","SPOTIFY KEY"],"spotify":["SPOTIFY","CONNECTING","NO INTERNET"],"linking":["SPOTIFY","LINKING"],"linked":["SPOTIFY","LINKED"],"newcode":["GET A","NEW CODE"],"badclient":["CHECK ID","AND SECRET"],"cleared":["EVERYTHING","CLEARED"],"premium":["NEEDS","PREMIUM"],"noplayer":["NO PLAYER","IS OPEN"],"fixedvol":["THIS DEVICE","SETS ITS OWN"],"onmac":["CONTROL IT","ON YOUR MAC"],"notoplay":["NOTHING","TO PLAY"],"ctlmac":["CONTROL ON","YOUR MAC"],"ctlspotify":["CONTROL ON","SPOTIFY"],"volmac":["VOLUME ON","YOUR MAC"],"novol":["NO VOLUME","FROM HERE"],"nolyrics":["NO LYRICS","FOUND"],"lyrscript":["CAN'T SHOW","THIS SCRIPT"],"lyroff":["LYRICS","OFFLINE"],"music":"MUSIC","nowplaying":"NOW PLAYING","video":"VIDEO","nowshowing":"NOW SHOWING","back":["VINYL","Scan to set up","github.com/","windAGH/","busybar-apps"]},"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4,"#":5,"'":1,"!":1,"?":3,"(":2,")":2,"\"":3,";":2,"*":3,"$":3,"@":4,"=":3,"_":3,"<":3,">":3},"smallGap":1,"tagw":{"PLAY":22,"PAUSE":29,"LYRICS":32,"SONG":23,"INFO":21,"WAVES":31,"OFFLINE":38,"BACK":23,"ONLINE":32},"clip":1};
+const D = {"app":"io.github.windagh.vinyl","name":"Vinyl","setup":4,"recs":[["#FF7064FF"],["#FFC648FF"],["#7ABCFFFF"],["#78E8BEFF"],["#FF6870FF"],["#7CA4FFFF"],["#FFBE54FF"],["#CC9CFFFF"],["#FF7C80FF"],["#60E2D6FF"],["#96D6FFFF"],["#9CE878FF"],["#FF9278FF"],["#FF92B2FF"],["#FFAC5CFF"],["#FFBE5AFF"],["#C4E0FFFF"],["#FFCE78FF"],["#DCBEFFFF"],["#FF8068FF"],["#96AAFFFF"],["#82C8FAFF"],["#FF8096FF"]],"ms":{"up":2600,"down":2250,"in":500,"out":650,"armIn":2700,"armOut":2100,"armInQ":900,"armOutQ":750,"reel":3000,"veilIn":400,"veilOut":650,"dimIn":150,"dimOut":250,"titleOut":1000,"splash":1500},"arms":5,"guide":{"pages":5,"next":[52,0],"setup":4,"setupNext":[69,0],"code":[84,8]},"waves":["gentle","flowing","lively"],"words":{"setup":[["GET THE VINYL","APP FOR MAC"],["PAIR BY USB","JUST ONCE"],["NO MAC?","USE SPOTIFY"],["HOW TO SET UP","ON BACK SCREEN"]],"found":["MAC","CONNECTED"],"guide":["PLAY","VOLUME","VIEW","EXIT","ENJOY!"],"name":"VINYL","guidecue":"GUIDE","play":"PLAY","pause":"PAUSE","info":"SONG INFO","waves":"WAVES","offline":"OFFLINE","online":"BACK ONLINE","nomac":["MAC","NOT FOUND"],"nowifi":["NO WI-FI",""],"nothing":["NOTHING","PLAYING"],"paused":"PAUSED","volume":"VOLUME","badkey":["CHECK YOUR","SPOTIFY KEY"],"spotify":["SPOTIFY","CONNECTING","NO INTERNET"],"linking":["SPOTIFY","LINKING"],"linked":["SPOTIFY","LINKED"],"newcode":["GET A","NEW CODE"],"badclient":["CHECK ID","AND SECRET"],"cleared":["EVERYTHING","CLEARED"],"premium":["NEEDS","PREMIUM"],"noplayer":["NO PLAYER","IS OPEN"],"fixedvol":["THIS DEVICE","SETS ITS OWN"],"onmac":["CONTROL IT","ON YOUR MAC"],"notoplay":["NOTHING","TO PLAY"],"ctlmac":["CONTROL ON","YOUR MAC"],"ctlspotify":["CONTROL ON","SPOTIFY"],"volmac":["VOLUME ON","YOUR MAC"],"novol":["NO VOLUME","FROM HERE"],"music":"MUSIC","nowplaying":"NOW PLAYING","video":"VIDEO","nowshowing":"NOW SHOWING","back":["VINYL","Scan to set up","github.com/","windAGH/","busybar-apps"]},"small":{"A":4,"B":4,"C":4,"D":4,"E":4,"F":4,"G":4,"H":4,"I":1,"J":3,"K":4,"L":3,"M":5,"N":4,"O":4,"P":4,"Q":4,"R":4,"S":4,"T":3,"U":4,"V":3,"W":5,"X":3,"Y":3,"Z":3,"a":3,"b":3,"c":3,"d":3,"e":3,"f":2,"g":3,"h":3,"i":1,"j":2,"k":3,"l":1,"m":5,"n":3,"o":3,"p":3,"q":3,"r":2,"s":3,"t":2,"u":3,"v":3,"w":5,"x":3,"y":3,"z":3,"0":3,"1":2,"2":3,"3":3,"4":3,"5":3,"6":3,"7":3,"8":3,"9":3,",":1,":":1,".":1,"%":4,"/":2,"-":2,"+":3," ":1,"&":4,"#":5,"'":1,"!":1,"?":3,"(":2,")":2,"\"":3,";":2,"*":3,"$":3,"@":4,"=":3,"_":3,"<":3,">":3},"smallGap":1,"tagw":{"PLAY":22,"PAUSE":29,"SONG":23,"INFO":21,"WAVES":31,"OFFLINE":38,"BACK":23,"ONLINE":32}};
 // ===== core.js =====
 const APP = D.app;
 const API = "http://localhost/api/";
@@ -21,6 +22,13 @@ const OFF = 300;                    // where elements wait off-screen
 const T = 20, STILL = 120;          // seconds an element lives without being sent again: moving parts, still parts
 const WHITE = "#FFFFFFFF", SOFT = "#FFFFFFB0", FAINT = "#FFFFFF66";
 const DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+function dayLabel(lt, today) {
+const a = Date.UTC(lt.getUTCFullYear(), lt.getUTCMonth(), lt.getUTCDate());
+const b = Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate());
+const ahead = Math.round((a - b) / 86400000);
+if (ahead === 0) return "Today";
+return ahead >= 7 ? lt.getUTCMonth() + 1 + "/" + lt.getUTCDate() : DAYS[lt.getUTCDay()];
+}
 const MONTHS = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
 let stopped = false;
 let busy = false;                   // a change of page or of game is running: no internet request starts meanwhile
@@ -432,13 +440,14 @@ for (let i = 0; i < els.length; i++) els[i].z_index -= 40;   // lifted one band 
 band -= 40;
 const whole = (await postAll(inOrder(els, 1).map((el) => wire(el, OFF, 0)))) && (await postAll(els.map((el) => wire(el))));
 const t0 = Date.now();
+const ms = /^side/.test(way) ? Math.round(D.roll * 11 / 6) : D.roll;    // (the curtain sideways has 11 frames, up / down 6)
 await post([cardAnim("zz_c1", way + "_in", 0)]);
-await sleep(D.roll - 30 - (Date.now() - t0));     // the request below needs about that long to take effect
+await sleep(ms - 30 - (Date.now() - t0));         // the request below needs about that long to take effect
 await drop(olds);
 if (whole) remember(els);
 else await show(els, true);
 await post([cardAnim("zz_c2", way + "_out", 0), cardAnim("zz_c1", way + "_in", OFF)]);
-await sleep(D.roll + 50);
+await sleep(ms + 50);
 await call("DELETE", "display/draw", JSON.stringify({ application_name: APP, element_ids: ["zz_c1", "zz_c2"] }));
 } finally {
 busy = false;
@@ -592,7 +601,7 @@ jot(what + " " + got.status + " " + got.text.replace(/\s+/g, " ").slice(0, 150),
 }
 }
 async function logSave(now) {
-if (now >= lg.powDue && (!changing(now, 0.3) || now >= lg.powDue + 700)) {      // the cable: looked at once a second (between two lines of the lyrics), written down when it changes
+if (now >= lg.powDue) {                          // the cable: looked at once a second, written down when it changes
 lg.powDue = now + 1000;
 const got = await call("GET", "status/power");
 const mv = /"usb_voltage"\s*:\s*(\d+)/.exec(got.text), st = /"state"\s*:\s*"([a-z_]+)"/i.exec(got.text);
@@ -624,7 +633,7 @@ lg.pass = lg.held = 0;
 }
 if (!lg.dirty) return;
 const due = lg.now ? Math.min(lg.due, lg.wrote + 400) : lg.dirty > 1 ? lg.due : lg.wrote + 20000;
-if (now < due || !(lg.now || now >= due + 6000 || !(changing(now, 0.6) || dimBusy() || deck.busy || deck.posting))) return;
+if (now < due || !(lg.now || now >= due + 6000 || !(dimBusy() || deck.busy || deck.posting))) return;
 lg.due = now + 5000;
 lg.wrote = now;
 lg.dirty = 0;
@@ -837,11 +846,6 @@ const idsOf = (pg, set) => pg.items.map((it) => "w" + set + it.k);
 let dimUntil = 0, dimOn = false;
 const dimFilm = (name, x) => film("wq", name, x, 105, false, LONG);
 const dimBusy = () => dimOn || Date.now() < dimUntil;
-async function idle(ms) {
-do {
-await sleep(ms || 1);
-} while (dimBusy());
-}
 async function setWords(pg) {
 const old = txt.page;
 if (old && old.key === pg.key) return;
@@ -902,7 +906,7 @@ if (card.length === 1) pg.items.push({ k: "tm", s: card[0][0], x: x || TXT, y: r
 else for (let i = 0; i < card.length; i++) pg.items.push({ k: "t" + (i + 1), s: card[i][0], x: x || TXT, y: rowY(1) + 7 * i, c: card[i][1] });
 if (card.length > 2) {     // (end: when the card goes - a card that takes turns keeps its time even if it is seen late; one alone has its span from when it is seen)
 const t0 = turn.t0 + (cards.length > 1 ? k * CARD_MS : 0);
-pg.sc = { t0: t0, end: cards.length > 1 ? t0 + CARD_MS : 0, hard: cards.length > 1, span: span || CARD_MS, rows: card.length, off: 0, open: !!span && !alone };
+pg.sc = { t0: t0, end: cards.length > 1 ? t0 + CARD_MS : 0, hard: cards.length > 1, span: span || CARD_MS, rows: card.length, off: 0 };
 }
 return pg;
 }
@@ -924,20 +928,9 @@ const nearRows = (pg, set, a, b) => pg.items.filter((it) => (it.y - a > -7 && it
 async function scrollTick() {
 const pg = txt.page;
 if (!pg || !pg.sc || dimBusy()) return;
-if (pg.sc.open && pg.sc.off === 0 && view === "lyrics" && lyr.state === "ok" && lyr.key === cur.key && cur.state === "playing") {
-let f = 0;
-while (f < lyr.t.length && !lyr.s[f]) f++;
-const pos = posNow(Date.now()), due = Date.now() + 1000 * (f < lyr.t.length ? lyr.t[f] - lead1() - pos : 1e6) - 150;
-if (f < lyr.t.length && lyr.t[f] > pos) pg.sc.due = due;
-if (f < lyr.t.length && lyr.t[f] > pos && due < pg.sc.end) {
-pg.sc.end = Math.max(pg.sc.t0 + OPEN_MIN_MS, due);
-pg.sc.unit = unitOf(pg.sc);
-pg.sc.hard = true;                            // (it goes then: no slide that could not end before)
-}
-}
 for (let guard = 0; guard < 60 && txt.page === pg && !stopped; guard++) {
 const now = Date.now(), at = scrollAt(pg.sc, now - pg.sc.t0);
-if (wantFace(now) !== "book" || (pg.sc.off % 7 === 0 && at.off > pg.sc.off && ((pg.sc.hard && now + SCROLL_MS > pg.sc.end) || (pg.sc.due && now + SCROLL_MS + 100 > pg.sc.due)))) return;     // (the lyrics are due, or the card goes before a slide could end: no slide begun)
+if (wantFace(now) !== "book" || (pg.sc.off % 7 === 0 && at.off > pg.sc.off && pg.sc.hard && now + SCROLL_MS > pg.sc.end)) return;     // (the card goes before a slide could end: no slide begun)
 if (at.off > pg.sc.off) {                       // (one picture of the slide at a time, however late: never a jump)
 const row = Math.floor(pg.sc.off / 7) * 7, inRow = pg.sc.off - row, was = pg.sc.off;
 let next = row + 7;
@@ -959,9 +952,8 @@ const words = (key, one, two, c1, c2, now) => book(key, [[one, c1], [two, c2 || 
 const NOTHING = { kind: "none", key: "none" };
 let cur = { kind: "nosrc", key: "nosrc" };
 let src = "none";                   // "helper" | "spotify" | "none"
-const VIEWS = ["lyrics", "info", "waves"], VIEW_NAME = { lyrics: W.lyrics, info: W.info, waves: W.waves };
-let view = "lyrics", viewSave = false;
-const nolyr = { key: "", off: "", miss: "" };
+const VIEWS = ["info", "waves"], VIEW_NAME = { info: W.info, waves: W.waves };
+let view = "info", viewSave = false;
 const tag = { text: "", until: 0, on: false, sent: "" };
 const setTag = (text, now) => {
 tag.text = text;
@@ -969,10 +961,9 @@ tag.until = now + 950;
 jot("label " + text);
 };
 let note = null;                    // a short answer to a control, in place of the words: { one, two, until }
-let lyricsOn = true, colourOn = false, knobOld = false;
-let coming = [];                    // the songs that come next, if the source says (their words are fetched ahead)
+let knobOld = false;
+let coming = [];                    // the songs that come next, if the source says (the next record and name are ready at the end)
 let hold = null;                    // Start was pressed: what the app shows until the source has followed
-let resumed = false;                // the song that plays was paused and goes on: its words where it is - the name card is for a NEW song
 function latin(raw) {
 const t = tidy(raw);
 return 4 * t.replace(/[^A-Z0-9]/g, "").length >= 3 * raw.replace(/[\s.,:;!?'"()&+%\/\[\]-]/g, "").length ? t : "";
@@ -1013,13 +1004,6 @@ return h;
 function recordOf(c) {
 if (c.rec === undefined) c.rec = sum((c.rawAlbum || c.rawTitle) + "|" + c.rawArtist, 5381, 1000003) % NREC;
 return c.rec;
-}
-function wordsKey(c) {
-if (c.wk === undefined) {
-const s = c.rawTitle + "|" + c.rawArtist + "|" + Math.round(c.dur);
-c.wk = sum(s, 5381, 1000003).toString(36) + sum(s, 7919, 999983).toString(36);
-}
-return c.wk;
 }
 const GONE_MS = 15000;
 const PUSH_WRITE_MS = 50;           // what a write into the bar's storage takes Vinyl for Mac when it does not say (45-60 ms measured on a bar)
@@ -1344,7 +1328,7 @@ await sleep(readGap(Date.now()));
 try {
 let now = Date.now();
 await logSave(now);
-if (!(changing(now, 0.25) || (deck.posting && tail(now) > 0.4)) || now - helper.asked > 600) {
+if (!(deck.posting && tail(now) > 0.4) || now - helper.asked > 600) {
 helper.asked = now;
 await readHelper();
 if (now >= wifi.pairDue) {                             // has the cable been in? (looked for every 5 s)
@@ -1359,7 +1343,7 @@ wifi.statDue = now + 1000;
 await barWifi();
 now = Date.now();
 }
-if (list && now >= wifi.due && !(changing(now, 0.3) && now - wifi.due < 500)) {
+if (list && now >= wifi.due) {
 if (!wifi.up) wifi.due = now + 1000;                   // (no Wi-Fi: nothing is sent, and nothing counts as lost)
 else if (!wifiFree(now)) {
 wifi.due = now + 500;
@@ -1592,8 +1576,7 @@ sp.due = Date.now() + (sp.song && sp.song.kind === "music" && sp.song.state === 
 if (sp.song && sp.nextFor !== sp.song.key && sp.nextDue < Date.now() - 60000) sp.nextDue = Date.now() + 6000;
 return true;
 }
-if (changing(now, 1.5)) return false;            // what comes next: asked once a song, a few seconds into it
-sp.nextFor = sp.song.key;
+sp.nextFor = sp.song.key;                        // what comes next: asked once a song, a few seconds into it
 sp.next = [];
 if (sp.song.kind !== "music") return false;
 const got = await spAsk("GET", "/queue");
@@ -1604,241 +1587,9 @@ sp.next = [];
 }
 return true;
 });
-const WORDS_KEPT = 20;
-const store = { list: [], mem: {}, save: [], tried: {} };
-const lyr = { key: "", state: "", t: null, s: null, e: null, w: null, since: 0, why: "" };  // state: "want" | "asking" | "ok" | "none"; why (none): "none" | "script"
-async function lrc(query) {
-const res = await askNet("https://lrclib.net/api/get?" + query, { method: "GET", headers: { "Lrclib-Client": "Vinyl for BUSY Bar 0.3" } }, "lrc");
-const text = res.text;
-if (res.status === 404 || res.status === 400) return "";
-if (!res.ok) throw new Error("lrclib " + (res.status ? "HTTP " + res.status : text));
-await idle();                                     // (an answer can be 40 000 letters long: the page gets its turn before it is searched - and no plate is at work)
-const a = text.indexOf('"syncedLyrics":"');
-if (a < 0) return "";
-let b = a + 16;
-while (b < text.length) {                        // (to the quote that ends it: one that has no backslash before it)
-b = text.indexOf('"', b);
-if (b < 0) return "";
-let k = b - 1, esc = 0;
-while (text[k] === "\\") {
-esc++;
-k--;
-}
-if (esc % 2 === 0) break;
-b++;
-}
-return JSON.parse(text.slice(a + 15, b + 1));
-}
-async function cutLyrics(text) {
-const raw = text.replace(/<[^>]*>/g, "").split("\n");
-let all = "";
-for (let i = 0; i < raw.length; i += 12) {       // (a dozen lines at a time: folding the letters takes the bar a while)
-all += (i ? "\n" : "") + plain(raw.slice(i, i + 12).join("\n"));
-await idle();
-}
-if (all.replace(/[^A-Z]/g, "").length < 0.5 * text.replace(/[\s\d\[\]:.,'"!?()-]/g, "").length) return "script";      // (mostly letters the bar has not got)
-const lines = all.split("\n"), t = [], s = [];
-for (let i = 0; i < lines.length; i++) {
-let line = lines[i], at = -1;
-while (line[0] === "[") {
-const end = line.indexOf("]");
-if (end < 0) break;
-const tag = line.slice(1, end).split(":");
-if (tag.length >= 2 && at < 0) {
-const v = Number(tag[0]) * 60 + Number(tag[1]);
-if (v >= 0) at = Math.round(v * 100) / 100;
-}
-line = line.slice(end + 1);
-}
-if (at >= 0) {
-t.push(at);
-s.push(line.replace(/\[/g, "(").replace(/\]/g, ")").replace(/^ +| +$/g, ""));
-}
-if (i % 8 === 7) await idle();                  // (the bar is slow: the page goes on between two handfuls of lines)
-}
-for (let i = 1; i < t.length; i++) if (t[i] < t[i - 1]) return null;    // not in order: not a file to trust
-return t.length < 2 ? null : { t: t, s: s };
-}
-async function askWords(c) {
-if (D.demo) {                                    // TEST builds (--demo-lyrics): made-up songs, no request
-const made = D.demo[c.rawTitle + "|" + c.rawArtist], w = made ? await cutLyrics(made) : null;
-return w === "script" ? -1 : w || 0;
-}
-const who = "artist_name=" + enc(c.rawArtist.split(",")[0]), len = c.dur ? "&duration=" + Math.round(c.dur) : "";
-let text = await lrc(who + "&track_name=" + enc(c.rawTitle) + (c.rawAlbum ? "&album_name=" + enc(c.rawAlbum) : "") + len);
-const bare = c.rawTitle.replace(/\s+[-(\[].*$/, "");                    // "Song - Remastered 2011", "Song (Live)" -> "Song"
-if (!text) text = await lrc(who + "&track_name=" + enc(bare) + len);
-if (!text && len) text = await lrc(who + "&track_name=" + enc(bare));
-const w = text ? await cutLyrics(text) : null;
-return w === "script" ? -1 : w || 0;              // (-1: words there are, in a script the bar cannot draw)
-}
-function keep(h, w) {
-const want = {};
-want[h] = 1;
-if (cur.kind === "music") want[wordsKey(cur)] = 1;
-for (let i = 0; i < coming.length; i++) want[wordsKey(coming[i])] = 1;
-store.mem[h] = w;
-for (const k in store.mem) if (!want[k]) delete store.mem[k];
-}
-const listed = (h) => (store.list.indexOf(h) >= 0 ? 1 : store.list.indexOf(h + "-") >= 0 || store.list.indexOf(h + "~") >= 0 ? -1 : 0);
-const keptFile = (x) => x.slice(-1) !== "-" && x.slice(-1) !== "~";
-async function wordsOf(c) {
-const h = wordsKey(c);
-if (store.mem[h] !== undefined) return store.mem[h];
-let w;
-if (!(c.title && c.artist) || listed(h) < 0) w = store.list.indexOf(h + "~") >= 0 ? -1 : 0;     // (no name to ask by, or known to have none)
-else if (listed(h) > 0) {
-const got = await call("GET", "storage/read?path=/ext/data/w" + h + ".json");
-try {
-const j = got.ok ? JSON.parse(got.text) : null;
-if (j && j.t && j.s && j.t.length === j.s.length && j.t.length > 1) w = j;
-} catch (err) {
-w = undefined;                               // a file that cannot be read: asked for anew
-}
-}
-if (w === undefined) {
-w = await askWords(c);
-store.save.push([h, w]);
-}
-keep(h, w);
-return w;
-}
-const KROOM = EDGE - TXT;           // a row's room beside the turntable: columns 23 ... 70
-const PIECE_MIN = 0.6, PIECE_FAST = 0.4;          // seconds a piece gets at least; in a line with too many words for that
-const SPACE = (D.small[" "] || 4) + 2 * D.smallGap;   // what a space adds between two words
-function cutPieces(text) {
-const words = text.split(" "), n = words.length, w = [];
-let all = -SPACE;
-for (let i = 0; i < n; i++) {
-w.push(smallWidth(words[i]));
-if (w[i] > KROOM) return wrap(text, KROOM);      // (a word too long for a row: the slow way, with a hyphen)
-all += w[i] + SPACE;
-}
-if (all <= KROOM) return [text];
-const fill = (room) => {
-const rows = [];
-let row = "", width = 0;
-for (let i = 0; i < n; i++) {
-if (row && width + SPACE + w[i] > room) {
-rows.push(row);
-row = "";
-}
-width = row ? width + SPACE + w[i] : w[i];
-row = row ? row + " " + words[i] : words[i];
-}
-rows.push(row);
-return rows;
-};
-const most = fill(KROOM);
-for (let room = Math.ceil(all / most.length) + 2; room < KROOM; room += 5) {     // the narrowest room that needs no more rows
-const rows = fill(room);
-if (rows.length <= most.length) return rows;
-}
-return most;
-}
-async function setLyr(w, key) {
-if (!w || w === -1) {
-if (lyr.key !== key) return;
-lyr.t = lyr.s = lyr.e = lyr.w = null;
-lyr.state = "none";
-lyr.why = w === -1 ? "script" : "none";         // (said once, then the song's names: see noWords)
-return;
-}
-const t = [], s = [], e = [];
-for (let i = 0; i < w.t.length; i++) {
-const start = w.t[i], end = Math.min(i + 1 < w.t.length ? w.t[i + 1] : start + 6, start + 14);
-if (!w.s[i]) {
-t.push(start);
-s.push("");
-e.push(end);
-continue;
-}
-const rows = cutPieces(w.s[i]), n = rows.length, part = [];
-let all = 0;
-for (let k = 0; k < n; k++) {
-part.push(Math.max(1, rows[k].replace(/ /g, "").length));
-all += part[k];
-}
-const span = Math.min(end - start, Math.max(2.4, 1 + 0.14 * all));       // the time the line is sung in
-let at = start;
-for (let k = 0; k < n; k++) {
-if (k > 0 && at > end - 0.2) break;          // (no time left for it: the next line is here)
-t.push(at);
-s.push(rows[k]);
-e.push(end);
-if (k > 0) e[e.length - 2] = at;
-at += n * PIECE_MIN >= span ? Math.max(PIECE_FAST, span / n) : PIECE_MIN + (span - n * PIECE_MIN) * part[k] / all;
-}
-if (i % 3 === 2) {                              // a few lines at a time: measuring takes the bar a while, and the
-await idle(4);                                // turntable's films, the keys and the clock get their turn between
-while (deck.posting && lyr.key === key) await sleep(30);       // (never while a film is on its way to the bar)
-}
-}
-if (lyr.key !== key) return;                     // (another song has come meanwhile)
-lyr.t = t;
-lyr.s = s;
-lyr.e = e;
-lyr.w = [];
-lyr.state = "ok";
-}
-feeds.push(async (now) => {                        // the words of the song that plays
-if (lyr.state !== "want" || cur.kind !== "music" || cur.key !== lyr.key) return false;
-const c = cur, key = lyr.key, h = wordsKey(c), net = store.mem[h] === undefined && listed(h) === 0 && !!(c.title && c.artist) && !D.demo;
-if (net && now < netPause) return false;
-lyr.state = "asking";
-while ((deck.posting || (net && deck.hold)) && Date.now() - lyr.since < (net ? 1200 : 600) && lyr.key === key && !stopped) await sleep(50);
-try {
-const w = await wordsOf(c);
-if (lyr.key === key) await setLyr(w, key);
-} catch (err) {
-if (lyr.key === key) {
-lyr.state = "want";                           // no connection: asked again when the internet is back -
-nolyr.miss = key;                             // ... and said once for this song (see wordsNote; the names stay meanwhile)
-}
-throw err;
-}
-return net;
-});
-feeds.push(async (now) => {                        // the words of the songs that come next: ahead of time, one request at a time
-if (cur.kind !== "music" || !lyricsOn || lyr.state === "want" || lyr.state === "asking" || changing(now, 1.5) || deck.busy || deck.posting) return false;
-for (let i = 0; i < coming.length; i++) {
-const c = coming[i], h = wordsKey(c);
-if (store.mem[h] !== undefined || store.tried[h] > now - 120000) continue;
-const net = listed(h) === 0 && !!(c.title && c.artist) && !D.demo;
-if (net && now < netPause) return false;
-store.tried = {};
-store.tried[h] = now;
-await wordsOf(c);
-return net;
-}
-return false;
-});
-feeds.push(async (now) => {                        // new words go into the app's storage, when no line is about to change
-if (store.save.length === 0 || changing(now, 1.5) || deck.busy || deck.posting || dimBusy() || tag.on || vol.on) return false;    // (nor while the turntable is being changed, a plate or the label is at work: a write holds the bar up)
-const pair = store.save.shift(), h = pair[0], w = pair[1];
-if (w && w !== -1) await call("POST", "storage/write?path=/ext/data/w" + h + ".json", JSON.stringify(w), "application/octet-stream");
-store.list = store.list.filter((x) => x !== h && x !== h + "-" && x !== h + "~");
-store.list.push(w === -1 ? h + "~" : w ? h : h + "-");
-while (store.list.length > WORDS_KEPT) {
-const old = store.list.shift();
-if (keptFile(old)) await call("DELETE", "storage/remove?path=/ext/data/w" + old + ".json");
-}
-await call("POST", "storage/write?path=/ext/data/words.json", JSON.stringify({ v: 1, list: store.list }), "application/octet-stream");
-return false;
-});
-async function loadWordsList() {
-if (D.fresh) return;                             // TEST builds (--fresh): nothing kept is read
-const got = await call("GET", "storage/read?path=/ext/data/words.json");
-try {
-const j = got.ok ? JSON.parse(got.text) : null;
-store.list = j && j.list && j.list.filter ? j.list.filter((x) => typeof x === "string" && /^[0-9a-z]{2,16}[-~]?$/.test(x)).slice(-WORDS_KEPT) : [];
-} catch (err) {
-store.list = [];                               // rubbish in the file: a clean start
-}
-}
 let calm = 0;                       // until then the page of names stands (the app has just come up: the turntable is being laid)
 let songSince = 0;                  // when the song that plays was first seen: its name is shown for a moment
-const END_S = 3.0, OPEN_MS = 2600, OPEN_MIN_MS = 1000, CLOSE_S = 2.3, OVER_MS = 2500;
+const END_S = 3.0, OPEN_MS = 2600, OPEN_MIN_MS = 1000, OVER_MS = 2500;
 const LAST_S = 0.35, LAST_ROWS_S = 0.12;
 const fin = { key: "", at: 0 };     // when the song that plays reached its length
 const herald = { key: "", at: 0 };  // the next song's name, put up at the very end of this one (the source has told what follows)
@@ -1867,154 +1618,10 @@ if (open > 0) ms = Math.min(ms, open + 5);
 for (let i = 0; left < 1e8 && i < edges.length; i++) {
 if (left > edges[i]) ms = Math.min(ms, 1000 * (left - edges[i]) + 5);
 }
-if (face !== "kara" && view === "lyrics" && lyr.state === "ok" && lyr.key === cur.key && lyr.t) {
-const pos = posNow(now) + lead1(), i = lineAt(pos);
-if (i + 1 < lyr.t.length) ms = Math.min(ms, 1000 * (lyr.t[i + 1] - pos) + 5);
-}
 return Math.max(15, Math.round(ms));
 }
-function lyrLast() {
-for (let i = lyr.t.length - 1; i >= 0; i--) {
-if (lyr.s[i]) return lyr.e[i];
-}
-return -1;
-}
 function newSong(now) {
-lyr.key = cur.kind === "music" ? cur.key : "";
-lyr.since = now;
-lyr.t = lyr.s = lyr.e = lyr.w = null;
-lyr.state = "none";
-lyr.why = "";
 songSince = herald.key === cur.key && now - herald.at < 6000 ? herald.at : now;      // (its name may stand already)
-kar.on = false;
-if (cur.kind !== "music" || !lyricsOn) return;
-const w = store.mem[wordsKey(cur)];
-if (w !== undefined) {                            // fetched ahead: there at once (cut into its pieces first)
-lyr.state = "asking";
-setLyr(w, lyr.key).catch((err) => report("words", err));
-} else lyr.state = "want";
-}
-function lineAt(pos) {
-const t = lyr.t;
-let lo = 0, hi = t.length - 1, at = -1;
-while (lo <= hi) {
-const mid = (lo + hi) >> 1;
-if (t[mid] <= pos) {
-at = mid;
-lo = mid + 1;
-} else {
-hi = mid - 1;
-}
-}
-return at;
-}
-const lineEnd = (i) => lyr.e[i];
-function changing(now, sec) {
-if (face !== "kara" || !lyr.t || cur.state !== "playing" || cur.frozen) return false;     // (frozen: PLAY was pressed and the song's clock waits for the Mac - nothing is about to change)
-const pos = posNow(now) + lead1(), i = lineAt(pos);
-return (i + 1 < lyr.t.length && lyr.t[i + 1] - pos < sec) || (i >= 0 && pos - lyr.t[i] < 0.3);
-}
-const SOFT = 0.42;                  // the waiting row's share of light
-const kar = { on: false, line: [-1, -1], sung: -1, fill: -1, at: 0, wait: 250, old: null };
-const KID = ["ka", "kb"], KY = [RA, RB];
-const lineOf = (i) => (i >= 0 ? lyr.s[i] : " ");
-const rowText = (r, part) => letters(KID[r], lineOf(kar.line[r]), TXT, KY[r], INK, kar.line[r] < 0 ? 0 : part, 2);
-function widthOf(i) {
-if (lyr.w[i] === undefined) lyr.w[i] = smallWidth(lyr.s[i]);
-return lyr.w[i];
-}
-function nextLine(i) {
-for (let j = i + 1; j < lyr.t.length && j < i + 9; j++) {
-if (lyr.s[j]) return j;
-}
-return -1;
-}
-const WORDS_LEAD_MS = 250;
-const BAR_ALLOWANCE_MS = 100;
-let wordsTune = 0;
-const reqs = [60, 60, 60];
-const reqMedian = () => reqs.slice().sort((a, b) => a - b)[reqs.length >> 1];
-const lead1 = () => clamp(WORDS_LEAD_MS + BAR_ALLOWANCE_MS + wordsTune + reqMedian() * (deck.busy ? 1.3 : 1), 0, 1200) / 1000;
-async function karTick(now) {
-if (kar.on && cur.state !== "playing") {           // paused: nothing moves - the rows are only kept alive
-kar.wait = 250;
-if (now - kar.at > 45000) {
-kar.at = now;
-await put([rowText(0, kar.sung === 0 ? 1 : SOFT), rowText(1, kar.sung === 1 ? 1 : SOFT)]);
-}
-return;
-}
-const pos = posNow(now), ahead = pos + lead1();
-const i = lineAt(ahead), accent = D.recs[recordOf(cur)][0].slice(0, 7);
-let S = i >= 0 && lyr.s[i] && ahead < lineEnd(i) ? i : -1;          // the piece being sung (or about to be, by one request)
-const held = kar.sung >= 0 ? kar.line[kar.sung] : -1;
-if (kar.on && held >= 0 && S !== held && lyr.t[held] > ahead && lyr.t[held] - ahead < 0.6) S = held;   // (the position wavers a little: no step back for that)
-const N = nextLine(S >= 0 ? S : i);                                  // the one that comes after it
-const hide = () => (colourOn && have.kc ? [letters("kc", " ", TXT, RA, accent, 0, 3)] : []);
-let top, bot, sung;
-if (S >= 0) {
-sung = kar.on && kar.line[0] === S ? 0 : kar.on && kar.line[1] === S ? 1 : kar.on && held >= 0 && S > held && S <= held + 2 ? 1 - kar.sung : 0;
-top = sung === 0 ? S : N;
-bot = sung === 0 ? N : S;
-} else {                                           // a rest: what was sung is gone, the next piece waits (at the top, if it is new)
-sung = -1;
-const w = kar.on && N >= 0 && kar.line[1] === N ? 1 : 0;
-top = w === 0 ? N : -1;
-bot = w === 1 ? N : -1;
-}
-kar.wait = 250;
-if (!kar.on) {                                     // the rows come up (over the page of names, which goes in the same two steps)
-const old = kar.old;
-kar.old = null;
-kar.line = [top, bot];
-kar.sung = sung;
-kar.fill = -1;
-await put([rowText(0, (sung === 0 ? 1 : SOFT) * 0.45), rowText(1, (sung === 1 ? 1 : SOFT) * 0.45)].concat(hide(), old ? wirePage(old.page, old.set, 0.3) : []));
-await put([rowText(0, sung === 0 ? 1 : SOFT), rowText(1, sung === 1 ? 1 : SOFT)].concat(old ? wirePage(old.page, old.set, 0) : [], old && old.page.sc ? [wmask(null)] : []));
-if (old) await wipe(idsOf(old.page, old.set));
-dbg("LINE " + S + " top, next " + N + " pos " + posNow(Date.now()).toFixed(2) + " lag " + Math.round(lag));
-kar.on = true;
-kar.at = now;
-kar.wait = 30;
-return;
-}
-if (top !== kar.line[0] || bot !== kar.line[1] || sung !== kar.sung) {
-kar.line = [top, bot];
-kar.sung = sung;
-kar.fill = -1;
-const sent = Date.now();
-await put([rowText(0, sung === 0 ? 1 : SOFT), rowText(1, sung === 1 ? 1 : SOFT)].concat(hide()));
-if (Date.now() - sent > 4) reqs.push(Date.now() - sent);         // (nothing new to send: no request, no measure)
-if (reqs.length > 9) reqs.shift();
-dbg("LINE " + S + (sung === 1 ? " bottom" : " top") + ", next " + N + " pos " + posNow(Date.now()).toFixed(2) + " lag " + Math.round(lag) +
-(S >= 0 ? " ON " + Math.round(1000 * (posNow(Date.now()) - lyr.t[S])) : ""));     // ON: on screen this many ms after (-: before) the piece's time
-kar.at = now;
-kar.wait = 30;
-return;
-}
-if (now - kar.at > 45000) {                       // the rows sent again before the bar lets them go
-kar.at = now;
-await put([rowText(0, kar.sung === 0 ? 1 : SOFT), rowText(1, kar.sung === 1 ? 1 : SOFT)]);
-return;
-}
-const due = S >= 0 ? lineEnd(S) - ahead : N >= 0 ? lyr.t[N] - ahead : 60;      // until the next change
-kar.wait = clamp(Math.round(1000 * due), 20, 250);
-if (S < 0 || kar.sung < 0 || cur.state !== "playing") return;
-if (colourOn) {
-const r = kar.sung, fill = Math.round(widthOf(S) * clamp((pos - lyr.t[S]) / Math.max(0.4, lineEnd(S) - lyr.t[S] - 0.15), 0, 1));
-if (fill !== kar.fill) {
-kar.fill = fill;
-await put([letters("kc", lineOf(S), TXT, KY[r], accent, fill < 1 ? 0 : 1, 3, ',"width":' + Math.max(1, fill))]);
-}
-kar.wait = Math.min(kar.wait, 30);
-}
-}
-async function karHide() {
-if (kar.on) await put([rowText(0, kar.sung === 0 ? 0.35 : 0.15), rowText(1, kar.sung === 1 ? 0.35 : 0.15)]);
-await wipe(["ka", "kb", "kc"]);
-kar.on = false;
-kar.line = [-1, -1];
-kar.sung = -1;
 }
 const prog = { on: false, sent: "", at: 0 };
 async function progTick(now) {
@@ -2024,7 +1631,6 @@ prog.on = false;
 prog.sent = "";
 return;
 }
-if (changing(now, 0.3)) return;
 const pos = posNow(now), w = clamp(Math.round(48 * pos / cur.dur), 1, 48), accent = D.recs[recordOf(cur)][0].slice(0, 7);
 const beat = cur.state === "playing" && cur.dur - pos < 10 ? Math.floor(now / 600) % 2 : 0, key = w + accent + beat;
 if (key === prog.sent && now - prog.at < 45000) return;
@@ -2274,6 +1880,7 @@ await post([titleFilm(OFF)]);
 const now = Date.now();
 choose(now);
 calm = now + 1200 + D.ms.titleOut;
+turn.base = "";                                  // (SONG INFO begins with the title, not where its cards had got to under the main screen)
 await guideUnder();
 if (stopped) return;
 await sleep(Math.max(0, D.ms.titleOut + 40 - (Date.now() - t0)));
@@ -2445,24 +2052,6 @@ let said = 0;                       // every answer is a page of its own: the sa
 function say(one, two, ms) {
 note = { one: one, two: two, until: Date.now() + (ms || 1700), n: ++said };
 }
-const noWords = () => cur.kind === "music" && lyricsOn && lyr.key === cur.key && lyr.state === "none" && lyr.why !== "";
-const viewNow = () => (view === "lyrics" && noWords() && nolyr.key === cur.key ? "info" : view);
-function sayNoWords(ms) {
-const w = lyr.why === "script" ? W.lyrscript : W.nolyrics;
-nolyr.key = cur.key;
-say(w[0], w[1], ms);
-jot("no words for this song (" + lyr.why + "): said, then its names");
-}
-function wordsNote(now) {
-if (view !== "lyrics" || cur.kind !== "music" || onPage !== "deck") return;
-if (now - songSince < OPEN_MS || deck.hold || now < calm || (note && now < note.until) || now < tag.until + 300 || now < vol.until) return;
-if (noWords() && nolyr.key !== cur.key) sayNoWords(2600);
-else if (nolyr.miss === cur.key && nolyr.off !== cur.key && lyr.key === cur.key && lyr.state !== "ok" && lyricsOn) {
-nolyr.off = cur.key;                            // lrclib.net not reached: said once a song; asked again later as before
-say(W.lyroff[0], W.lyroff[1], 2500);
-jot("words: lrclib.net not reached - said once");
-}
-}
 function page(now) {
 if (note && now < note.until) return words("note|" + note.one + note.two + "|" + note.n, note.one, note.two, INK, GREY, now);
 note = null;
@@ -2480,7 +2069,7 @@ return words(cur.key, w[0], w[1], INK, GREY, now);
 if (k === "wait") return words(cur.key, W.spotify[0], offline ? W.spotify[2] : cur.key === "linking" ? W.linking[1] : W.spotify[1], GREY, QUIET, now);
 if (k !== "music") return words("none", W.nothing[0], W.nothing[1], QUIET, QUIET, now);
 const accent = D.recs[recordOf(cur)][0].slice(0, 7);
-if (cur.state !== "playing" && viewNow() !== "info") return book("paused|" + cur.key, [[names(cur)[0], GREY], [W.paused, accent]], now);
+if (cur.state !== "playing" && view !== "info") return book("paused|" + cur.key, [[names(cur)[0], GREY], [W.paused, accent]], now);
 const blank = { key: "blank" + (lined ? "L" : ""), items: [{ k: "tm", s: " ", x: TXT, y: rowY(0), c: QUIET }] };
 const left = tail(now);
 if (left <= LAST_S) {                             // the song is over, its record has left: empty until the next song is known ...
@@ -2492,11 +2081,7 @@ herald.at = now;
 }
 return book("title|" + c.key, [[names(c)[0], INK], [names(c)[1], D.recs[recordOf(c)][0].slice(0, 7)]], now, TXT, ROOM, false, OPEN_MS);
 }
-if (view === "lyrics" && cur.dur > 0 && lyr.state === "ok" && lyr.key === cur.key && now - songSince > OPEN_MS) {
-const last = lyrLast();                         // after the last line: the names once more only if there is time for them before the end
-if (last >= 0 && posNow(now) + lead1() + 0.3 >= last && cur.dur - last < CLOSE_S && left < 1e8) return blank;
-}
-if (viewNow() === "info") {                      // the song's three names, one at a time: title white, artist in the record's colour, album dimmer
+if (view === "info") {                      // the song's three names, one at a time: title white, artist in the record's colour, album dimmer
 const title = names(cur)[0], parts = [[title, INK]];
 if (cur.artist && cur.artist !== title) parts.push([cur.artist, accent]);
 if (cur.album && cur.album !== title) parts.push([cur.album, GREY]);
@@ -2504,20 +2089,11 @@ return book("info|" + cur.key, parts, now, TXT, ROOM, true);
 }
 return book("title|" + cur.key, [[names(cur)[0], INK], [names(cur)[1], accent]], now, TXT, ROOM, false, OPEN_MS);
 }
-let face = "";                      // "book" (standing words) | "kara" (the two rows of the lyrics)
+let face = "";                      // "book" (standing words) | "wave" (the ribbon of light)
 function wantFace(now) {
 if ((note && now < note.until) || now < calm) return "book";
 if (cur.kind === "music" && now - songSince < OPEN_MIN_MS) return "book";   // a new song: its name first, always - if only for a second
 if (tail(now) <= (face === "book" ? LAST_S : LAST_ROWS_S)) return "book";      // the song is over: see page()
-if (cur.kind === "music" && cur.state !== "playing" && view === "lyrics" && face === "kara" && kar.on && lyr.state === "ok" && lyr.key === cur.key) return "kara";
-if (cur.kind === "music" && cur.state === "playing" && view === "lyrics" && lyr.state === "ok" && lyr.key === cur.key) {
-const pos = posNow(now), i = lineAt(pos + lead1());
-if (i >= 0 && lyr.s[i] && pos < lineEnd(i) + 2) return "kara";         // a line is being sung (or begins this moment)
-if (now - songSince <= OPEN_MS) return "book";                          // a new song: its name stands for a moment first
-for (let j = i + 1; j < lyr.t.length && j < i + 8; j++) {
-if (lyr.s[j]) return lyr.t[j] - pos < 6 || resumed ? "kara" : "book";      // the next one is near: it waits in its row (after a pause always: no name card then)
-}
-}
 if (view === "waves" && cur.kind === "music" && onPage === "deck" && wav.made === waveKey() && now - songSince > 3200) return "wave";
 return "book";
 }
@@ -2527,12 +2103,8 @@ await volStep(now);
 now = Date.now();
 const want = deck.hold ? face : wantFace(now);
 if (want !== face) {
-if (face === "kara") await karHide();
-else if (face === "wave") await waveHide();
-else if (face === "book" && txt.page && want === "kara") {     // the standing words go together with the first rows of the lyrics
-kar.old = { page: txt.page, set: txt.set };
-txt.page = null;
-} else if (face === "book" && txt.page) {       // ... or make way for the ribbon
+if (face === "wave") await waveHide();
+else if (face === "book" && txt.page) {         // the standing words make way for the ribbon
 await put(wirePage(txt.page, txt.set, 0.3));
 await put(wirePage(txt.page, txt.set, 0).concat(txt.page.sc ? [wmask(null)] : []));
 await wipe(idsOf(txt.page, txt.set));
@@ -2541,7 +2113,6 @@ txt.page = null;
 face = want;
 }
 if (deck.hold) await sleep(0);
-else if (face === "kara") await karTick(now);
 else if (face === "wave") await waveTick(now);
 else {
 await setWords(page(now));
@@ -2859,11 +2430,8 @@ for (let i = 0; i < all.length; i += 8) await wipe(all.slice(i, i + 8));
 }
 txt.page = null;
 face = "book";
-kar.on = vol.on = tag.on = prog.on = wav.on = wav.pre = false;
+vol.on = tag.on = prog.on = wav.on = wav.pre = false;
 wav.made = "";
-kar.line = [-1, -1];
-kar.sung = -1;
-kar.old = null;
 prog.sent = "";
 deck.state = proj.state = "off";
 if (!first) await post(to === "deck" ? deckBase(OFF) : [film("p_st", "reel_still", OFF, 30, false, STILL)]);
@@ -2968,7 +2536,6 @@ view = VIEWS[(VIEWS.indexOf(view) + 1) % VIEWS.length];
 setTag(VIEW_NAME[view], now);
 viewSave = true;
 turn.base = "";                                 // (the names begin with the title)
-if (view === "lyrics" && noWords()) sayNoWords(950 + 1500);       // (under the label first; then 1.5 s of its own)
 }
 if (start) {
 vol.until = 0;
@@ -3068,8 +2635,6 @@ const changed = next.key !== cur.key;
 if (!changed && cur.kind === "music" && next.kind === "music" && next.state !== cur.state && !(tag.text === (next.state === "playing" ? W.play : W.pause) && now < tag.until)) {
 setTag(next.state === "playing" ? W.play : W.pause, now);
 }
-if (changed) resumed = false;
-else if (cur.kind === "music" && cur.state === "paused" && next.state === "playing") resumed = true;
 if (changed || next.state !== cur.state) jot("src " + src + ": " + next.kind + (next.state ? " " + next.state : "") + (next.key === "nowifi" ? " (no Wi-Fi)" : ""));
 cur = next;
 if (changed) newSong(now);
@@ -3082,7 +2647,7 @@ if (!stopped) setTimeout(() => forever(loop, name), 1000);
 }
 async function readSetup() {
 const v = await loadSettings();
-if (v.start_over === undefined && v.lyrics === undefined) return;     // (the bar did not answer: nothing is known - above all no flip of "Start over")
+if (v.start_over === undefined && v.knob === undefined) return;     // (the bar did not answer: nothing is known - above all no flip of "Start over")
 const id = String(v.client_id || "").replace(/\s/g, ""), secret = String(v.client_secret || "").replace(/\s/g, ""),
 typed = String(v.refresh_token || "").replace(/\s/g, ""), code = codeOf(String(v.spotify_code || "") + String(v.spotify_code2 || ""));
 if (sp.kept === undefined) {                       // what an earlier trade of a code has left (once)
@@ -3114,9 +2679,6 @@ sp.bad = false;
 sp.song = null;
 sp.wait = sp.due = 0;
 }
-lyricsOn = v.lyrics !== false;
-wordsTune = v.timing === "earlier" ? 150 : v.timing === "later" ? -150 : 0;
-colourOn = v.colour === true && !!D.clip;
 knobOld = v.knob === "reversed";
 const addr = String(v.helper_addr || "").replace(/\s|^https?:\/\//g, "").replace(/\/.*$/, ""), pin = String(v.helper_code || "").replace(/\s/g, "");
 wifi.set = addr && pin ? { addr: addr.indexOf(":") < 0 ? addr + ":8765" : addr, code: pin } : null;
@@ -3136,10 +2698,6 @@ await call("POST", "storage/write?path=/ext/data/reset.json", JSON.stringify({ o
 }
 if (on === reset.was) return;
 reset.was = on;
-for (let i = 0; i < store.list.length; i++) {
-if (keptFile(store.list[i])) await call("DELETE", "storage/remove?path=/ext/data/w" + store.list[i] + ".json");
-}
-await call("DELETE", "storage/remove?path=/ext/data/words.json");
 await call("DELETE", "storage/remove?path=/ext/data/cmd.json");
 await call("DELETE", "storage/remove?path=/ext/data/seen.json");
 await call("DELETE", "storage/remove?path=/ext/data/view.json");
@@ -3147,16 +2705,12 @@ await call("DELETE", "storage/remove?path=/ext/data/sp.json");     // (what Spot
 sp.kept = null;
 sp.link = sp.tried = "";
 await call("POST", "storage/write?path=/ext/data/reset.json", JSON.stringify({ on: on }), "application/octet-stream");
-store.list = [];
-store.mem = {};
-store.save = [];
-store.tried = {};
 order.vol = -1;
 vol.target = -1;
-view = "lyrics";
+view = "info";
 hold = null;
 if (guide.state === "done") guide.state = "wait";  // the guide again (after the card)
-if (cur.kind === "music") newSong(Date.now());     // the song that plays gets its words anew
+if (cur.kind === "music") newSong(Date.now());     // the song that plays shows its name again
 say(W.cleared[0], W.cleared[1], 1600);
 dbg("START OVER, the switch now " + on);
 }
@@ -3174,7 +2728,6 @@ if (viewKept.text.indexOf('"' + VIEWS[i] + '"') >= 0) view = VIEWS[i];
 const seen = await call("GET", "storage/read?path=/ext/data/seen.json");
 if (seen.ok && seen.text.indexOf("guide") >= 0) guide.state = "done";      // the guide has been read: it does not come by itself again
 const book = post((guide.state === "wait" ? guideAll(false) : [guideNext(OFF), guidePage(0, OFF)]).concat([titleFilm(OFF), titleOut("arm_rest", OFF)]));
-await loadWordsList();
 await readSetup();
 await readHelper();
 await readPair();
@@ -3220,7 +2773,7 @@ while (!stopped) {
 try {
 let now = Date.now();
 const top = now;
-if (now >= setupDue && !changing(now, 0.5)) {
+if (now >= setupDue) {
 setupDue = now + 6000;                      // (the settings are read again every few seconds: one small request)
 lg.step = "settings";
 await readSetup();
@@ -3273,7 +2826,7 @@ await post([dimFilm("dim_out", OFF)]);
 }
 now = Date.now();
 }
-if (viewSave && now > tag.until + 600 && !changing(now, 1) && !deck.busy) {        // which view: kept for the next start (written in a quiet moment)
+if (viewSave && now > tag.until + 600 && !deck.busy) {        // which view: kept for the next start (written in a quiet moment)
 viewSave = false;
 await call("POST", "storage/write?path=/ext/data/view.json", JSON.stringify({ v: view }), "application/octet-stream");
 }
@@ -3283,7 +2836,6 @@ if (now - lg.clock > 1000 && cur.kind === "music") {       // (for the stand-in:
 lg.clock = now;
 dbg("CLOCK " + posNow(Date.now()).toFixed(3) + " " + cur.state);
 }
-wordsNote(now);
 await linkStep(now);
 await pauseStep(now);
 await waveReady();
@@ -3295,13 +2847,13 @@ now = Date.now();
 if (onPage === "deck") deckStep(now);          // (again: a page of names that dissolved has taken a moment)
 if (!deck.hold) await progTick(now);
 volSend(now);
-if (now >= freshDue && !changing(now, 0.5)) {
+if (now >= freshDue) {
 freshDue = now + 5000;
 await refresh(now);
 }
 lg.pass = Math.max(lg.pass, Date.now() - top);
 lg.step = "rest";
-await nap(Math.max(5, Math.min(face === "kara" ? kar.wait : vol.on ? 80 : 250, soon(Date.now()), scrollWait())));
+await nap(Math.max(5, Math.min(vol.on ? 80 : 250, soon(Date.now()), scrollWait())));
 } catch (err) {
 report("vinyl", err);
 await sleep(500);
