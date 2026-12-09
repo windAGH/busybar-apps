@@ -1330,20 +1330,43 @@ function playSeq(g) {
 function setBall(g, before, fresh, lp, lastBy) {
   g.ball = before ? before.ball : null;
   g.back = 0;
+  // the game clock when a technical foul was last seen: its free throw is a point that does not change who has the
+  // ball, and it is often filed behind the substitutions, never the last play (5 games of 11, 6-7 Dec 2026)
+  g.techClock = before && before.period === g.period ? before.techClock : null;
+  if (fresh && /technical/i.test(g.last)) g.techClock = g.clock;
   if (g.state !== "in") return;
+  let scorer = null, rose = null;
   if (before) {
     const da = g.as - before.as, dh = g.hs - before.hs;
-    // a basket (two points or more; one is a free throw, and after the first of two the shooters keep the ball: the
-    // free throw's own play decides that). The score often comes before its play (seen live, 28 Nov 2026): the ball's
-    // time then counts from this look, not from the last play seen - else a possession that took long had used it up
-    // already and the line stayed in both colours after the basket
-    if ((da >= 2 && dh <= 0) || (dh >= 2 && da <= 0)) {
-      g.ball = da > 0 ? "home" : "away";
+    rose = { away: da > 0, home: dh > 0 };
+    // Only one side's score has gone up since the last look: the other side brings the ball in. The score often
+    // comes before its play (seen live, 28 Nov 2026): the ball's time then counts from this look, not from the last
+    // play seen - else a possession that took long had used it up already and the line stayed in both colours after
+    // the basket. One point is a free throw: after the first of two the shooters keep the ball, but the free throw's
+    // own play, when the feed has it, decides that below (and while free throws are shot the clock stands and the
+    // line is in both colours anyway). The feed does not always show it: a free throw can be filed late, behind
+    // the substitutions that followed it, and is then never the last play (seen live, 8 Dec 2026: the third of three
+    // made, the last play still a substitution, and the line stayed with the shooters' team for twenty seconds).
+    const tech = g.techClock !== null && g.techClock === g.clock;          // (the clock has not run since)
+    if ((da >= 2 && dh <= 0) || (dh >= 2 && da <= 0) || (!tech && ((da === 1 && dh <= 0) || (dh === 1 && da <= 0)))) {
+      scorer = da > 0 ? "away" : "home";
+      g.ball = scorer === "away" ? "home" : "away";
       g.playAt = g.at; g.playClock = g.clock;
     }
   }
   if (!fresh) return;
   const b = ballAfter(g.last, String(lp.text || ""), lp.scoreValue, lastBy);
+  // A new play that scores (a basket, a free throw made) while that side's score has not gone up at this look: its
+  // points were counted at an earlier look - a free throw filed late arrives as the last play after the other side
+  // has scored since (8 Dec 2026) - or they come at the next one, which then decides. The score decides either way.
+  if (rose && lastBy && / makes /.test(String(lp.text || "")) && !rose[lastBy]) return;
+  // A new play of the side that has just scored, by which that side has the ball (its offensive rebound, its miss,
+  // its steal) and which arrives together with the points: it came before the basket, the score has overtaken it
+  // (8 Dec 2026: a putback dunk's points with the offensive rebound before it as the last play, the line stayed with
+  // the scorers for twenty seconds). Not when the scorers were at the line (a shooting foul or a free throw was the
+  // last play before): the points are free throws then, and a rebound of the last one, missed, comes after them.
+  if (b && scorer && b === scorer && lastBy === scorer && !/free throw/i.test(g.last) &&
+    !/shooting|free throw|flagrant|technical/i.test(before.last)) return;
   if (b) g.ball = b;
   else if (before && playSeq(g) > playSeq(before) + 1 && playSeq(before) > 0) g.back = playSeq(before) + 1;
 }
